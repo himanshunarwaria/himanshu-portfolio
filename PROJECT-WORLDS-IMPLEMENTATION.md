@@ -1,5 +1,7 @@
 # Project Worlds implementation record
 
+Historical record: the homepage was subsequently redesigned. See [PORTFOLIO-IMPLEMENTATION.md](PORTFOLIO-IMPLEMENTATION.md) for the current source files, behavior, and verification.
+
 Last updated: 2026-07-23
 
 ## Architecture audit

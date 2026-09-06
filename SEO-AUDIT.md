@@ -103,6 +103,7 @@ Current role update, 6 September 2026: the owner identified the [Xavik Labs team
 Service copy lives in `content/services.json`; the shared identity and canonical origin live in `scripts/seo-config.mjs`. Generated pages are committed as ordinary static HTML. Edit those sources, then run:
 
 ```powershell
+node scripts/build-portfolio.mjs
 node scripts/build-seo-pages.mjs
 node scripts/refresh-search-assets.mjs
 node scripts/audit-seo.mjs --check --report artifacts/seo/after.json
@@ -114,3 +115,5 @@ Update the content date in `scripts/seo-config.mjs` only after a substantive con
 Validation performed after syncing the AI Film portfolio: 76 HTML documents, 71 indexable sitemap URLs reachable through static links from the homepage, all 3,508 repository validation checks, and no findings from the local metadata/schema/anchor audit. Earlier browser validation covered 27 page/viewport checks across the homepage and eight new pages. The service directory also passed a JavaScript-disabled rendering check. Rebuilding the generated pages reproduced the reviewed HTML without changes. These checks do not replace production URL inspection or a field performance assessment.
 
 Local evidence: `artifacts/seo/before.json`, `artifacts/seo/after.json`, `artifacts/seo/live-routes.json`, `artifacts/seo/browser-report.json`, and the screenshots in `artifacts/seo/`.
+
+The subsequent editorial homepage redesign is documented in [PORTFOLIO-IMPLEMENTATION.md](PORTFOLIO-IMPLEMENTATION.md). Its project content lives in `content/portfolio.json`; regenerate the homepage before the SEO pages and search assets as shown above. The redesigned static homepage retains routes to all 71 indexable URLs, the same verified profile identity, and all six service pages.

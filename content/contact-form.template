@@ -1,0 +1,46 @@
+<form class="contact-form" id="contactForm" action="mailto:himanshunarwaria@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameError" required>
+            <p class="field-error" id="nameError" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="emailError" required>
+            <p class="field-error" id="emailError" hidden></p>
+          </div>
+          <div class="field field--wide">
+            <label for="company">Company / brand <span class="field-note">Optional</span></label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field field--wide">
+            <label for="projectType">Project type <span aria-hidden="true">*</span></label>
+            <select id="projectType" name="projectType" aria-describedby="projectTypeError" required>
+              <option value="">Select a project type</option>
+              <option>Brand identity or campaign</option>
+              <option>Website or digital product</option>
+              <option>Frontend development</option>
+              <option>Social or performance creative</option>
+              <option>Amazon or e-commerce design</option>
+              <option>Video editing</option>
+              <option>AI video production</option>
+              <option>Social media management</option>
+              <option>Something else</option>
+            </select>
+            <p class="field-error" id="projectTypeError" hidden></p>
+          </div>
+          <div class="field field--wide">
+            <label for="message">Project brief <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required minlength="20" aria-describedby="messageHelp messageError"></textarea>
+            <p class="field-note" id="messageHelp">Include the problem, desired outcome, timeline, and any launch date.</p>
+            <p class="field-error" id="messageError" hidden></p>
+          </div>
+          <div class="contact-form-footer">
+            <p class="form-status" id="formStatus" role="status" aria-live="polite">No data is sent to a server from this page.</p>
+            <button class="button button--light button--solid" id="contactSubmit" type="submit">Prepare Email</button>
+          </div>
+        </form>

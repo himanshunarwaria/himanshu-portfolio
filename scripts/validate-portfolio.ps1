@@ -4,7 +4,6 @@ param(
 
 $ErrorActionPreference = "Stop"
 Add-Type -AssemblyName System.Web
-Add-Type -AssemblyName System.Drawing
 
 $root = Split-Path -Parent $PSScriptRoot
 $errors = New-Object System.Collections.Generic.List[string]
@@ -53,46 +52,52 @@ foreach ($file in $htmlFiles) {
     }
 }
 
-# Canonical project data validation.
-$dataPath = Join-Path $root 'scripts\project-worlds-data.js'
-Add-Check (Test-Path -LiteralPath $dataPath) 'Canonical Project Worlds data file is missing.'
+# Validate the catalog used to generate the homepage and its interactive media.
+$dataPath = Join-Path $root 'content\portfolio.json'
+Add-Check (Test-Path -LiteralPath $dataPath) 'Portfolio catalog is missing.'
 if (Test-Path -LiteralPath $dataPath) {
-    $dataSource = [System.IO.File]::ReadAllText($dataPath, [System.Text.Encoding]::UTF8)
-    $dataMatch = [regex]::Match($dataSource, 'Object\.freeze\((\[[\s\S]*?\])\);')
-    Add-Check $dataMatch.Success 'Project Worlds data could not be parsed as JSON.'
-    if ($dataMatch.Success) {
-        $projects = $dataMatch.Groups[1].Value | ConvertFrom-Json
-        Add-Check ($projects.Count -eq 4) "Expected 4 Project Worlds; found $($projects.Count)."
-        Add-Check (($projects.number | Sort-Object -Unique).Count -eq $projects.Count) 'Project numbers are not unique.'
-        Add-Check (($projects.slug | Sort-Object -Unique).Count -eq $projects.Count) 'Project slugs are not unique.'
-
-        foreach ($project in $projects) {
-            $label = "$($project.number) $($project.title)"
-            Add-Check (-not [string]::IsNullOrWhiteSpace($project.description)) "$label has an empty description."
-            Add-Check ($project.roles.Count -gt 0) "$label has no role/status detail."
-            if ($project.status -eq 'published') {
-                Add-Check (-not [string]::IsNullOrWhiteSpace($project.caseStudy)) "$label has no case-study route."
-                Add-Check (-not [string]::IsNullOrWhiteSpace($project.poster)) "$label has no poster."
-                $uri = $null
-                $validUri = [System.Uri]::TryCreate([string]$project.live, [System.UriKind]::Absolute, [ref]$uri) -and $uri.Scheme -eq 'https'
-                Add-Check $validUri "$label has an invalid live URL."
-
-                if ($project.caseStudy) { Add-Check (Test-Path -LiteralPath (Join-Path $root $project.caseStudy)) "$label case-study route is missing: $($project.caseStudy)" }
-                if ($project.poster) {
-                    $posterPath = Join-Path $root $project.poster
-                    Add-Check (Test-Path -LiteralPath $posterPath) "$label poster is missing: $($project.poster)"
-                    if (Test-Path -LiteralPath $posterPath) {
-                        $image = [System.Drawing.Image]::FromFile($posterPath)
-                        try {
-                            Add-Check ($image.Width -eq [int]$project.posterWidth -and $image.Height -eq [int]$project.posterHeight) "$label declared poster dimensions do not match the file."
-                        } finally { $image.Dispose() }
-                    }
-                }
-            } elseif ($project.status -eq 'private') {
-                Add-Check (-not $project.caseStudy -and -not $project.live) "$label is private but exposes an unverified public link."
-            } else {
-                Add-Check $false "$label has an unsupported status: $($project.status)"
+    $catalog = [System.IO.File]::ReadAllText($dataPath, [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+    $projects = $catalog.projects
+    Add-Check ($projects.Count -gt 0) 'Portfolio catalog has no projects.'
+    Add-Check (($projects.id | Sort-Object -Unique).Count -eq $projects.Count) 'Portfolio project IDs are not unique.'
+    Add-Check (($catalog.categories.id | Sort-Object -Unique).Count -eq $catalog.categories.Count) 'Portfolio category IDs are not unique.'
+    Add-Check (@($projects | Where-Object { $_.curated }).Count -gt 0) 'No initial curated selection is configured.'
+    foreach ($category in $catalog.categories) {
+        if ($category.id -eq 'all') { continue }
+        Add-Check (@($projects | Where-Object { $_.categories -contains $category.id }).Count -gt 0) "Category $($category.id) has no real work."
+    }
+    $sourceFile = Get-Item (Join-Path $root 'index.html')
+    foreach ($project in @($projects) + @($catalog.films)) {
+        $label = $project.title
+        Add-Check (-not [string]::IsNullOrWhiteSpace($project.summary)) "$label has an empty summary."
+        Add-Check (-not [string]::IsNullOrWhiteSpace($project.discipline)) "$label has no discipline."
+        Add-Check (-not [string]::IsNullOrWhiteSpace($project.caseStudy)) "$label has no case-study route."
+        if ($project.caseStudy) {
+            $route = Resolve-LocalPath -SourceFile $sourceFile -Link $project.caseStudy
+            if (Test-Path -LiteralPath $route -PathType Container) { $route = Join-Path $route 'index.html' }
+            Add-Check (Test-Path -LiteralPath $route -PathType Leaf) "$label case study is missing: $($project.caseStudy)"
+            $anchor = ($project.caseStudy -split '#', 2)[1]
+            if ($anchor -and (Test-Path -LiteralPath $route -PathType Leaf)) {
+                $caseContent = [System.IO.File]::ReadAllText($route, [System.Text.Encoding]::UTF8)
+                Add-Check ($caseContent -match ('\bid="' + [regex]::Escape($anchor) + '"')) "$label points to a missing case-study anchor: $anchor"
             }
+        }
+        if ($project.live) {
+            $uri = $null
+            $validUri = [System.Uri]::TryCreate([string]$project.live, [System.UriKind]::Absolute, [ref]$uri) -and $uri.Scheme -eq 'https'
+            Add-Check $validUri "$label has an invalid live URL."
+        }
+        foreach ($asset in @($project.image, $project.secondary) + @($project.gallery) | Where-Object { $_ }) {
+            Add-Check (-not [string]::IsNullOrWhiteSpace($asset.alt)) "$label artwork is missing descriptive alt text."
+            Add-Check ($asset.width -gt 0 -and $asset.height -gt 0) "$label artwork has no intrinsic dimensions."
+            Add-Check (Test-Path -LiteralPath (Resolve-LocalPath -SourceFile $sourceFile -Link $asset.src) -PathType Leaf) "$label artwork is missing: $($asset.src)"
+        }
+        if ($project.video) {
+            Add-Check ($project.video.width -gt 0 -and $project.video.height -gt 0) "$label film has no aspect ratio."
+            Add-Check (Test-Path -LiteralPath (Resolve-LocalPath -SourceFile $sourceFile -Link $project.video.src) -PathType Leaf) "$label film is missing: $($project.video.src)"
+        }
+        foreach ($category in $project.categories) {
+            Add-Check ($catalog.categories.id -contains $category) "$label has an unknown category: $category"
         }
     }
 }
@@ -104,10 +109,15 @@ Add-Check ($homeContent -match '<html lang="en">') 'Homepage is missing a valid 
 Add-Check ($homeContent -match '<main\b[^>]*\bid="main-content"[^>]*>') 'Homepage is missing its main landmark.'
 Add-Check ([regex]::Matches($homeContent, '<h1\b').Count -eq 1) 'Homepage must contain exactly one H1.'
 Add-Check ($homeContent -match 'class="skip-link"') 'Homepage is missing a skip link.'
-Add-Check ($homeContent -notmatch '<video\b|<canvas\b') 'Homepage must not depend on video or canvas/WebGL.'
+Add-Check ($homeContent -notmatch '<canvas\b') 'Homepage must not depend on canvas/WebGL.'
+foreach ($videoTag in [regex]::Matches($homeContent, '<video\b[^>]*>')) {
+    Add-Check ($videoTag.Value -notmatch '\b(?:src|autoplay)\b' -and $videoTag.Value -match 'preload="none"') 'Homepage video must load only after an explicit play action.'
+    Add-Check ($videoTag.Value -match '\bcontrols\b' -and $videoTag.Value -match '\bplaysinline\b') 'The film player needs visible controls and inline mobile playback.'
+}
 Add-Check ($homeContent -notmatch 'class="cursor"') 'Homepage still contains a custom cursor.'
 
 foreach ($imageTag in [regex]::Matches($homeContent, '<img\b[^>]*>', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
+    if ($imageTag.Value -match '\bid="gallery-image"') { continue } # The dialog reserves its viewport; dimensions are set with the chosen artwork.
     Add-Check ($imageTag.Value -match '\balt="[^"]*"') "Homepage image is missing alt text: $($imageTag.Value)"
     Add-Check ($imageTag.Value -match '\bwidth="\d+"' -and $imageTag.Value -match '\bheight="\d+"') "Homepage image is missing intrinsic dimensions: $($imageTag.Value)"
 }
@@ -120,14 +130,16 @@ foreach ($field in $requiredFields) {
     Add-Check ($homeContent -match $idPattern) "Contact field $field is missing."
 }
 
-$cssPath = Join-Path $root 'styles\project-worlds.css'
+$cssPath = Join-Path $root 'styles\portfolio.css'
 $css = [System.IO.File]::ReadAllText($cssPath, [System.Text.Encoding]::UTF8)
-Add-Check ($css -match '@media \(prefers-reduced-motion:reduce\)') 'Reduced-motion CSS is missing.'
+Add-Check ($css -match '@media\s*\(prefers-reduced-motion:reduce\)') 'Reduced-motion CSS is missing.'
 Add-Check ($css -match ':focus-visible') 'Visible focus styling is missing.'
 
 # Transfer-size budgets for files directly referenced by the homepage.
 $referenced = New-Object System.Collections.Generic.HashSet[string]
-foreach ($match in [regex]::Matches($homeContent, '(?:href|src)="([^"]+)"')) {
+foreach ($tag in [regex]::Matches($homeContent, '<(?:img|script|link)\b[^>]*>')) {
+    $match = [regex]::Match($tag.Value, '(?:href|src)="([^"]+)"')
+    if (-not $match.Success) { continue }
     $link = $match.Groups[1].Value
     if ($link -match '^(https?:|mailto:|tel:|#)' -or $link -eq '') { continue }
     $resolved = Resolve-LocalPath -SourceFile (Get-Item $homePath) -Link $link

@@ -1,0 +1,50 @@
+# Editorial portfolio
+
+Updated 6 September 2026.
+
+## Diagnosis and result
+
+The previous homepage gave its oversized hero and four website projects most of the attention. Social, advertising, and product-listing work lived in separate sections, films were several clicks away, and the service directories repeated similar introductions. The decorative portrait treatment competed with the work.
+
+The homepage now follows one sequence: introduction, selected work, films, four services, personal background and credits, a small notebook section, then contact. The real portrait, off-white and lime palette, and existing typography remain. The verified **Co-founder at Xavik Labs** role links to the team page; earlier brand work remains clearly historical.
+
+## Content and interactions
+
+- Seven initial projects, expandable to twelve, with six categories backed by actual work. The first matching project is featured; remaining projects form a responsive grid.
+- Website cards show real secondary screens with pointer, keyboard, and explicit touch controls. Case studies and live websites have separate labelled links.
+- Design galleries display uncropped artwork. Films open a native modal player with controls and their original aspect ratios. Escape closes the modal, focus returns to its trigger, and closing releases the media immediately.
+- Three existing films appear on the homepage. Posters load first; video files are requested only after a play action. Scene studies are labelled separately from client work. The film and clips collections retain their existing URLs and order.
+- Filter, scroll, and project focus are restored when returning from a case study. Existing homepage fragment links remain usable.
+- Four service groups retain links to all six service pages and representative work. All former “View All Work” links in the four website case studies now accurately read “View all websites.”
+- Contact retains the existing mail-app workflow and local draft storage. Project-type buttons populate the enquiry, and Copy email confirms success or selects the address as a fallback. No message-sent claim or submission backend was added.
+- Interaction timings use 180ms feedback, 240ms changes, and 420ms entrances, with at most 70ms hero staggering. Reduced motion disables animations. Static HTML remains useful if JavaScript is unavailable.
+
+## Source files and regeneration
+
+`content/portfolio.json` contains the project order, category membership, curated flags, case-study/live URLs, artwork dimensions and descriptions, secondary screens, galleries, and films. Only use verified assets and project claims when extending it.
+
+`scripts/build-portfolio.mjs` generates the homepage body, preserving the existing head metadata and shared navigation. `content/contact-form.template` is the form source. `styles/portfolio.css` controls the homepage; `scripts/portfolio.js` provides work/media enhancements. The retained `scripts/project-worlds.js` handles navigation and the existing enquiry workflow.
+
+Identity and current employment are sourced from `scripts/seo-config.mjs`. Service content remains in `content/services.json`. Generated HTML is committed and served directly by Vercel, with no framework or runtime build dependency.
+
+Run in this order after editing source content:
+
+```powershell
+node scripts/build-portfolio.mjs
+node scripts/build-seo-pages.mjs
+node scripts/refresh-search-assets.mjs
+node scripts/audit-seo.mjs --check --report artifacts/editorial/seo-report.json
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/validate-portfolio.ps1
+```
+
+The old Project Worlds data and style files are historical assets, no longer loaded by the homepage. Their previous implementation record is retained for context.
+
+## Verification and limits
+
+Chrome interaction checks cover 390px, 768px, and 1440px layouts: categories, secondary screens, artwork navigation, keyboard focus, Escape, actual film playback, immediate cleanup, menu inertness, enquiry validation, saved drafts, clipboard success/failure, and case-study return state. Additional checks cover a complete static homepage with JavaScript disabled, reduced motion, and Selected Work appearing at the 1280×720 and 1440×800 laptop fold.
+
+The local SEO audit covers 76 HTML documents and 71 indexable sitemap URLs. Repository validation checks local routes, anchors, metadata-related structure, image dimensions, the real media catalog, and a conservative 3MB homepage asset budget. The homepage references approximately 1.91MB of local rendering assets, including lazy images; this is not a measured first-load transfer or a field performance score.
+
+Screenshots and browser reports are in the ignored `artifacts/editorial/` directory. The browser checks use desktop Chrome viewport emulation; physical-device Safari testing and field Core Web Vitals are outside this verification.
+
+No standalone showreel was identified, so individual films keep their own titles. Existing video encodes are reused and may be large, but they never download automatically. The enquiry still needs the visitor's email app and final Send action. Existing search metadata, canonical URLs, profile/service schema, and crawlable content are preserved; search or AI placement is not guaranteed.

@@ -1,0 +1,470 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "websites",
+      "label": "Websites"
+    },
+    {
+      "id": "branding",
+      "label": "Branding"
+    },
+    {
+      "id": "social",
+      "label": "Social & Ads"
+    },
+    {
+      "id": "ecommerce",
+      "label": "E-commerce"
+    },
+    {
+      "id": "films",
+      "label": "Films"
+    }
+  ],
+  "projects": [
+    {
+      "id": "nafume",
+      "title": "NAFUME",
+      "type": "website",
+      "categories": [
+        "websites",
+        "ecommerce"
+      ],
+      "discipline": "Web design & development",
+      "summary": "A perfume storefront built around scent, story, and a clear path to discovery.",
+      "image": {
+        "src": "images/web/nafume-hd.png",
+        "width": 2545,
+        "height": 1354,
+        "alt": "NAFUME website — premium perfume e-commerce homepage"
+      },
+      "secondary": {
+        "src": "images/web/nafume-products-hd.png",
+        "width": 2545,
+        "height": 1354,
+        "alt": "NAFUME product grid with ratings, pricing and add-to-cart"
+      },
+      "detailLabel": "Product collection",
+      "caseStudy": "nafume.html",
+      "live": "https://www.nafume.com/",
+      "curated": true
+    },
+    {
+      "id": "nomme",
+      "title": "Nomme",
+      "type": "design",
+      "categories": [
+        "branding",
+        "social"
+      ],
+      "discipline": "Brand identity & social creative",
+      "summary": "A considered visual identity, carried through the restaurant’s everyday communication.",
+      "image": {
+        "src": "images/social-media/nomme/image-13.webp",
+        "width": 900,
+        "height": 1126,
+        "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/social-media/nomme/image-13.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/nomme/image-37.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/nomme/image-60.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "nomme.html",
+      "curated": true
+    },
+    {
+      "id": "xavik-labs",
+      "title": "Xavik Labs",
+      "type": "website",
+      "categories": [
+        "websites"
+      ],
+      "discipline": "Web design & development",
+      "summary": "A studio website connecting media, technology, and design in one clear experience.",
+      "image": {
+        "src": "images/web/xavik-labs-hd.png",
+        "width": 2556,
+        "height": 1360,
+        "alt": "Xavik Labs homepage — dark immersive pixel-field hero"
+      },
+      "secondary": {
+        "src": "images/web/xavik-inner-hd.png",
+        "width": 1916,
+        "height": 1020,
+        "alt": "Xavik Labs section view"
+      },
+      "detailLabel": "Inside the studio",
+      "caseStudy": "xavik-labs.html",
+      "live": "https://xaviklabs.com/",
+      "curated": true
+    },
+    {
+      "id": "umai",
+      "title": "UMAI",
+      "type": "design",
+      "categories": [
+        "ecommerce"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Product benefits, materials, and everyday use, organised for a confident purchase.",
+      "image": {
+        "src": "images/listing/umai/Picture1.webp",
+        "width": 563,
+        "height": 562,
+        "alt": "UMAI listing design"
+      },
+      "gallery": [
+        {
+          "src": "images/listing/umai/Picture1.webp",
+          "width": 563,
+          "height": 562,
+          "alt": "UMAI listing design"
+        },
+        {
+          "src": "images/listing/umai/Picture2.webp",
+          "width": 563,
+          "height": 562,
+          "alt": "UMAI listing design"
+        }
+      ],
+      "caseStudy": "listing/listing-umai.html",
+      "curated": true
+    },
+    {
+      "id": "dr-foot",
+      "title": "DrFoot",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "A clear product story for specialist footcare, designed for the social feed.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/dr-foot.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Dr. Foot Meta ad creative by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/meta-ads/dr-foot/03_Option-03.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/dr-foot/7.Drfoot_Performance_Pedicure%20Callus%20Remover_.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/dr-foot/8.%20Dr%20Foot%20Silicone%20Socks_.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "meta-ads/meta-dr-foot.html",
+      "curated": true
+    },
+    {
+      "id": "kavya-pay",
+      "title": "Kavya Pay — The Counter",
+      "type": "film",
+      "categories": [
+        "films"
+      ],
+      "discipline": "AI film direction, editing & sound",
+      "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
+      "image": {
+        "src": "AI-FILM/assets/posters/kavya-store.jpg",
+        "width": 720,
+        "height": 1280,
+        "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Kavya%20(4).mp4",
+        "width": 9,
+        "height": 16
+      },
+      "caseStudy": "AI-FILM/#campaign",
+      "curated": true
+    },
+    {
+      "id": "dub",
+      "title": "Dravida Utkala Banga",
+      "type": "design",
+      "categories": [
+        "branding",
+        "social"
+      ],
+      "discipline": "Visual direction & campaigns",
+      "summary": "A bold visual language for a restaurant rooted in regional food and culture.",
+      "image": {
+        "src": "images/social-media/dub/image-02.webp",
+        "width": 900,
+        "height": 1200,
+        "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/social-media/dub/image-02.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/dub/image-06.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/dub/image-14.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "dub.html",
+      "curated": true
+    },
+    {
+      "id": "padma-shree-travels",
+      "title": "Padma Shree Travels",
+      "type": "website",
+      "categories": [
+        "websites"
+      ],
+      "discipline": "Web design & development",
+      "summary": "Routes, fares, and booking brought into one straightforward travel experience.",
+      "image": {
+        "src": "images/web/padma-shree-travels-hd.png",
+        "width": 2545,
+        "height": 1354,
+        "alt": "Padma Shree Travels website — fixed-fare Agra taxi booking homepage"
+      },
+      "secondary": {
+        "src": "images/web/pst-booking-hd.png",
+        "width": 1920,
+        "height": 1065,
+        "alt": "Booking page with round-trip and one-way fare widget"
+      },
+      "detailLabel": "Booking experience",
+      "caseStudy": "padma-shree-travels.html",
+      "live": "https://padmashreetravels.in/",
+      "curated": false
+    },
+    {
+      "id": "pankhuri",
+      "title": "Pankhuri",
+      "type": "website",
+      "categories": [
+        "websites"
+      ],
+      "discipline": "Web design & development",
+      "summary": "A restaurant website that brings the menu, atmosphere, and ordering options together.",
+      "image": {
+        "src": "images/web/pankhuri-hd.png",
+        "width": 1585,
+        "height": 900,
+        "alt": "Pankhuri restaurant website — emerald and gold homepage with live open status"
+      },
+      "secondary": {
+        "src": "images/web/pankhuri-menu.webp",
+        "width": 1280,
+        "height": 800,
+        "alt": "Pankhuri menu category cards with food photography"
+      },
+      "detailLabel": "Explore the menu",
+      "caseStudy": "pankhuri.html",
+      "live": "https://pankhuri-mu.vercel.app/",
+      "curated": false
+    },
+    {
+      "id": "gourmet-baklava",
+      "title": "Gourmet Baklava",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Campaign & ad design",
+      "summary": "Product-led creative for gifting occasions and a Mediterranean dessert brand.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/gourmet-baklava.webp",
+        "width": 640,
+        "height": 854,
+        "alt": "Gourmet Baklava Meta ad creative by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-1.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-2.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-3.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "meta-ads/meta-gourmet-baklava.html",
+      "curated": false
+    },
+    {
+      "id": "mush",
+      "title": "MUSH",
+      "type": "design",
+      "categories": [
+        "ecommerce"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "A visual product story for bamboo towels, from material to daily use.",
+      "image": {
+        "src": "images/listing/mush/Picture86.webp",
+        "width": 1080,
+        "height": 716,
+        "alt": "MUSH listing design"
+      },
+      "gallery": [
+        {
+          "src": "images/listing/mush/Picture86.webp",
+          "width": 1080,
+          "height": 716,
+          "alt": "MUSH listing design"
+        },
+        {
+          "src": "images/listing/mush/Picture87.webp",
+          "width": 1080,
+          "height": 716,
+          "alt": "MUSH listing design"
+        }
+      ],
+      "caseStudy": "listing/listing-mush.html",
+      "curated": false
+    },
+    {
+      "id": "market-street",
+      "title": "Market Street",
+      "type": "film",
+      "categories": [
+        "films"
+      ],
+      "discipline": "Self-initiated AI scene study",
+      "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",
+      "image": {
+        "src": "AI-FILM/assets/posters/market-street.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "A man walking toward camera through a crowded market street at golden hour, faces and stalls falling out of focus behind him."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Action%20(1).mp4",
+        "width": 16,
+        "height": 9
+      },
+      "caseStudy": "AI-FILM/#work",
+      "curated": false
+    }
+  ],
+  "films": [
+    {
+      "id": "kavya-pay",
+      "title": "Kavya Pay — The Counter",
+      "type": "film",
+      "categories": [
+        "films"
+      ],
+      "discipline": "AI film direction, editing & sound",
+      "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
+      "image": {
+        "src": "AI-FILM/assets/posters/kavya-store.jpg",
+        "width": 720,
+        "height": 1280,
+        "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Kavya%20(4).mp4",
+        "width": 9,
+        "height": 16
+      },
+      "caseStudy": "AI-FILM/#campaign",
+      "curated": true
+    },
+    {
+      "id": "in-the-app",
+      "title": "In the App",
+      "type": "film",
+      "categories": [
+        "films"
+      ],
+      "discipline": "Kavya Pay · 0:50 · Client work",
+      "summary": "A home-set narrative with the payment journey held inside the frame.",
+      "image": {
+        "src": "AI-FILM/assets/posters/kavya-app.jpg",
+        "width": 720,
+        "height": 1280,
+        "alt": "Hands holding a phone showing the Kavya Pay payment screen mid-transaction, in a warm home interior."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Kavya%20(3).mp4",
+        "width": 9,
+        "height": 16
+      },
+      "caseStudy": "AI-FILM/#campaign",
+      "curated": false
+    },
+    {
+      "id": "market-street",
+      "title": "Market Street",
+      "type": "film",
+      "categories": [
+        "films"
+      ],
+      "discipline": "Self-initiated AI scene study",
+      "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",
+      "image": {
+        "src": "AI-FILM/assets/posters/market-street.jpg",
+        "width": 1280,
+        "height": 720,
+        "alt": "A man walking toward camera through a crowded market street at golden hour, faces and stalls falling out of focus behind him."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Action%20(1).mp4",
+        "width": 16,
+        "height": 9
+      },
+      "caseStudy": "AI-FILM/#work",
+      "curated": false
+    }
+  ]
+}
