@@ -18,11 +18,11 @@ for(const project of [...data.projects,...data.films]){
   }
   if(project.video&&!fs.existsSync(path.join(root,decodeURIComponent(project.video.src))))throw Error('Missing film: '+project.id);
 }
-const projectCard=(p,i)=>`<article class="work-card work-card--${p.type}${i===0?' is-featured':''}" id="world-${p.id}" data-work-card="${p.id}" data-categories="${p.categories.join(' ')}" data-curated="${!!p.curated}">
+const projectCard=(p,i)=>`<article class="work-card work-card--${p.type}${p.type==='design'&&p.gallery?.[1]?' work-card--paired':''}${i===0?' is-featured':''}" id="world-${p.id}" data-work-card="${p.id}" data-categories="${p.categories.join(' ')}" data-curated="${!!p.curated}">
   <div class="work-media">
-    <a class="work-image-link" href="${e(p.type==='film'?p.video.src:p.caseStudy)}" ${p.type==='film'?`data-play="${p.id}"`:''} aria-label="${e(p.type==='film'?'Play '+p.title:'View '+p.title+' case study')}">${img(p.image)}${p.secondary?img({...p.secondary,alt:''},'class="work-secondary" aria-hidden="true"'):''}${p.type==='film'?'<span class="play-mark" aria-hidden="true">▶</span>':''}</a>
-    ${p.secondary?`<button class="preview-toggle" type="button" data-preview-toggle aria-pressed="false" aria-label="Show detail view of ${e(p.title)}" hidden><span data-preview-label>Homepage</span><span aria-hidden="true">⇄</span></button>`:''}
+    <a class="work-image-link" href="${e(p.type==='film'?p.video.src:p.caseStudy)}" ${p.type==='film'?`data-play="${p.id}"`:''} aria-label="${e(p.type==='film'?'Play '+p.title:'View '+p.title+' case study')}">${img(p.image)}${p.type==='design'&&p.gallery?.[1]?img(p.gallery[1],'class="work-companion"'):''}${p.secondary?img({...p.secondary,alt:''},'class="work-secondary" aria-hidden="true"'):''}${p.type==='film'?'<span class="play-mark" aria-hidden="true">▶</span>':''}</a>
   </div>
+  ${p.secondary?`<button class="preview-toggle" type="button" data-preview-toggle aria-pressed="false" aria-label="Show detail view of ${e(p.title)}" hidden><span data-preview-label>View second screen</span><span aria-hidden="true">⇄</span></button>`:''}
   <div class="work-caption"><p class="work-discipline">${e(p.discipline)}</p><h3>${e(p.title)}</h3><p class="work-summary">${e(p.summary)}</p><div class="work-actions">
     ${link(p.caseStudy,p.type==='film'?'Explore the film project':'View case study','data-project-link')}
     ${p.live?link(p.live,'Visit live website',external):p.type==='design'?link(p.image.src,'Inspect artwork',`data-gallery="${p.id}"`):link(p.video.src,'Play film',`data-play="${p.id}"`)}
@@ -55,12 +55,12 @@ const main=`<main id="main-content" tabindex="-1">
   </div></section>
 
   <section class="section selected-work" id="work" aria-labelledby="work-title"><div class="container">
-    <div class="section-heading-row"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Different mediums.<br>A considered approach.</h2></div><p>A selection of websites, identities, campaigns, and films. Find the work closest to what you have in mind.</p></div>
-    <div class="work-toolbar"><div class="work-filters" role="group" aria-label="Filter work by discipline" hidden>${data.categories.map(c=>`<button type="button" data-filter="${c.id}" aria-pressed="${c.id==='all'}" aria-controls="work-grid">${e(c.label)}<span>${c.id==='all'?data.projects.length:data.projects.filter(p=>p.categories.includes(c.id)).length}</span></button>`).join('')}</div><p id="work-status" role="status" aria-live="polite" aria-atomic="true">${data.projects.length} selected projects</p></div>
+    <div class="section-heading-row"><div><p class="eyebrow">01 / The portfolio</p><h2 id="work-title">Selected work<span class="work-title-dot" aria-hidden="true">.</span></h2></div><p>From the first impression to the final detail.<br>Explore websites, social content, product visuals, and campaigns.</p></div>
+    <div class="work-toolbar"><div class="work-filters" role="group" aria-label="Filter work by discipline" hidden>${data.categories.map(c=>`<button type="button" data-filter="${c.id}" aria-pressed="${c.id==='all'}" aria-controls="work-grid"><span class="filter-label">${e(c.label)}</span><span class="filter-count">${c.id==='all'?data.projects.length:data.projects.filter(p=>p.categories.includes(c.id)).length}</span></button>`).join('')}</div><div class="work-toolbar-detail"><p id="work-status" role="status" aria-live="polite" aria-atomic="true">${data.projects.length} selected projects</p><a class="work-collection-link" id="work-collection-link" href="#work-collections">Browse collections ${arrow}</a></div></div>
     <span id="selected-social" class="anchor-alias" aria-hidden="true"></span><span id="selected-ads" class="anchor-alias" aria-hidden="true"></span><span id="selected-listings" class="anchor-alias" aria-hidden="true"></span>
     <div class="work-grid" id="work-grid">${data.projects.map(projectCard).join('\n')}</div>
     <div class="work-more"><button type="button" class="button" id="work-show-more" hidden>Show all ${data.projects.length} projects ${arrow}</button><p>Looking for more?<br>Explore the complete collections.</p></div>
-    <nav class="collection-links" aria-label="Complete work collections">${collections.map(([href,label])=>link(href,label)).join('')}</nav>
+    <nav class="collection-links" id="work-collections" aria-label="Complete work collections">${collections.map(([href,label])=>link(href,label)).join('')}</nav>
   </div></section>
 
   <section class="section films-section" id="films" aria-labelledby="films-title"><div class="container">

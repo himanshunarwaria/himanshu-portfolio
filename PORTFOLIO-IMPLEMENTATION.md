@@ -12,6 +12,7 @@ The homepage now follows one sequence: introduction, selected work, films, four 
 
 - Seven initial projects, expandable to twelve. After All, work follows Websites → Social Media → E-commerce → Visual Experiments → Ads across filters, project order, collection links, and footer navigation. Social design and advertising are separate categories; client campaign films remain in Ads and self-initiated scene studies in Visual Experiments. The first matching project is featured; remaining projects form a responsive grid.
 - Website cards show real secondary screens with pointer, keyboard, and explicit touch controls. Case studies and live websites have separate labelled links.
+- Selected Work uses open captions and larger website screenshots instead of an enclosing featured card. Design previews pair two real pieces from the project gallery. The underlined filters show counts, use a three-column layout on phones, and provide a direct link to the complete collection for the active category. Website preview controls sit below the image so they do not cover the work.
 - Design galleries display uncropped artwork. Films open a native modal player with controls and their original aspect ratios. Escape closes the modal, focus returns to its trigger, and closing releases the media immediately.
 - Three existing films appear on the homepage. Posters load first; video files are requested only after a play action. Scene studies are labelled separately from client work. The film and clips collections retain their existing URLs and order.
 - Filter, scroll, and project focus are restored when returning from a case study. Existing homepage fragment links remain usable.
@@ -43,7 +44,7 @@ The old Project Worlds data and style files are historical assets, no longer loa
 
 Chrome interaction checks cover 390px, 768px, and 1440px layouts: categories, secondary screens, artwork navigation, keyboard focus, Escape, actual film playback, immediate cleanup, menu inertness, enquiry validation, saved drafts, clipboard success/failure, and case-study return state. Additional checks cover a complete static homepage with JavaScript disabled, reduced motion, and Selected Work appearing at the 1280×720 and 1440×800 laptop fold.
 
-The local SEO audit covers 76 HTML documents and 71 indexable sitemap URLs. Repository validation checks local routes, anchors, metadata-related structure, image dimensions, the real media catalog, and a conservative 3MB homepage asset budget. The homepage references approximately 1.91MB of local rendering assets, including lazy images; this is not a measured first-load transfer or a field performance score.
+The local SEO audit covers 76 HTML documents and 71 indexable sitemap URLs. Repository validation checks local routes, anchors, metadata-related structure, image dimensions, the real media catalog, and a conservative 3MB homepage asset budget. The homepage references approximately 2.23MB of local rendering assets, including lazy images; this is not a measured first-load transfer or a field performance score.
 
 Screenshots and browser reports are in the ignored `artifacts/editorial/` directory. The browser checks use desktop Chrome viewport emulation; physical-device Safari testing and field Core Web Vitals are outside this verification.
 

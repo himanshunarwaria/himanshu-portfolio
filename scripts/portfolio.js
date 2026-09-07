@@ -45,6 +45,10 @@
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     const label = data.categories.find(item => item.id === category).label;
     status.textContent = category === 'all' ? `${visible.length} of ${cards.length} projects · ${expanded ? 'All projects' : 'Curated selection'}` : `${visible.length} ${visible.length === 1 ? 'project' : 'projects'} · ${label}`;
+    const collection = document.getElementById('work-collection-link');
+    const selectedCategory = data.categories.find(item => item.id === category);
+    collection.href = selectedCategory.collection || '#work-collections';
+    collection.firstChild.textContent = selectedCategory.collection ? `Explore all ${label.toLowerCase()} ` : 'Browse collections ';
     more.hidden = category !== 'all';
     more.textContent = expanded ? 'Show curated selection ↑' : `Show all ${cards.length} projects ↗`;
     if (updateURL) {
@@ -126,7 +130,7 @@
         card.classList.toggle('is-previewing', visible);
         toggle.setAttribute('aria-pressed', String(visible));
         toggle.setAttribute('aria-label', `${visible ? 'Show homepage' : 'Show detail view'} of ${project.title}`);
-        toggle.querySelector('[data-preview-label]').textContent = visible ? project.detailLabel : 'Homepage';
+        toggle.querySelector('[data-preview-label]').textContent = visible ? 'Back to homepage' : 'View second screen';
       };
       toggle.addEventListener('click', () => setPreview(!card.classList.contains('is-previewing')));
       card.querySelector('.work-media').addEventListener('pointerenter', event => { if (event.pointerType !== 'touch' && finePointer.matches) setPreview(true); });
