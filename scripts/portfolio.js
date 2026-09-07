@@ -19,7 +19,7 @@
   let expanded = false;
   let animations = [];
   let scrollTimer;
-  const alias = { '#selected-social': 'social', '#selected-ads': 'social', '#selected-listings': 'ecommerce' };
+  const alias = { '#selected-social': 'social', '#selected-ads': 'ads', '#selected-listings': 'ecommerce' };
   const motion = (element, duration = 240) => {
     if (reduced.matches || !element.animate) return;
     const animation = element.animate([{ opacity: .4, transform: 'translateY(7px)' }, { opacity: 1, transform: 'none' }], { duration, easing: 'cubic-bezier(.22,1,.36,1)' });

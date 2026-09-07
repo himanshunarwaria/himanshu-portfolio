@@ -1,6 +1,6 @@
 # Editorial portfolio
 
-Updated 6 September 2026.
+Updated 7 September 2026.
 
 ## Diagnosis and result
 
@@ -10,7 +10,7 @@ The homepage now follows one sequence: introduction, selected work, films, four 
 
 ## Content and interactions
 
-- Seven initial projects, expandable to twelve, with six categories backed by actual work. The first matching project is featured; remaining projects form a responsive grid.
+- Seven initial projects, expandable to twelve. After All, work follows Websites → Social Media → E-commerce → Visual Experiments → Ads across filters, project order, collection links, and footer navigation. Social design and advertising are separate categories; client campaign films remain in Ads and self-initiated scene studies in Visual Experiments. The first matching project is featured; remaining projects form a responsive grid.
 - Website cards show real secondary screens with pointer, keyboard, and explicit touch controls. Case studies and live websites have separate labelled links.
 - Design galleries display uncropped artwork. Films open a native modal player with controls and their original aspect ratios. Escape closes the modal, focus returns to its trigger, and closing releases the media immediately.
 - Three existing films appear on the homepage. Posters load first; video files are requested only after a play action. Scene studies are labelled separately from client work. The film and clips collections retain their existing URLs and order.
@@ -21,7 +21,7 @@ The homepage now follows one sequence: introduction, selected work, films, four 
 
 ## Source files and regeneration
 
-`content/portfolio.json` contains the project order, category membership, curated flags, case-study/live URLs, artwork dimensions and descriptions, secondary screens, galleries, and films. Only use verified assets and project claims when extending it.
+`content/portfolio.json` contains category order and collection routes, project membership, curated flags, case-study/live URLs, artwork dimensions and descriptions, secondary screens, galleries, and films. The builder groups projects by their earliest matching category, preserving their relative order within each category. Filters and primary collection/footer links share this category source. Only use verified assets and project claims when extending it.
 
 `scripts/build-portfolio.mjs` generates the homepage body, preserving the existing head metadata and shared navigation. `content/contact-form.template` is the form source. `styles/portfolio.css` controls the homepage; `scripts/portfolio.js` provides work/media enhancements. The retained `scripts/project-worlds.js` handles navigation and the existing enquiry workflow.
 

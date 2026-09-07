@@ -6,23 +6,28 @@
     },
     {
       "id": "websites",
-      "label": "Websites"
-    },
-    {
-      "id": "branding",
-      "label": "Branding"
+      "label": "Websites",
+      "collection": "websites.html"
     },
     {
       "id": "social",
-      "label": "Social & Ads"
+      "label": "Social Media",
+      "collection": "social-media.html"
     },
     {
       "id": "ecommerce",
-      "label": "E-commerce"
+      "label": "E-commerce",
+      "collection": "listings.html"
     },
     {
-      "id": "films",
-      "label": "Films"
+      "id": "visual",
+      "label": "Visual Experiments",
+      "collection": "AI-FILM/clips/"
+    },
+    {
+      "id": "ads",
+      "label": "Ads",
+      "collection": "meta-ads.html"
     }
   ],
   "projects": [
@@ -54,45 +59,6 @@
       "curated": true
     },
     {
-      "id": "nomme",
-      "title": "Nomme",
-      "type": "design",
-      "categories": [
-        "branding",
-        "social"
-      ],
-      "discipline": "Brand identity & social creative",
-      "summary": "A considered visual identity, carried through the restaurant’s everyday communication.",
-      "image": {
-        "src": "images/social-media/nomme/image-13.webp",
-        "width": 900,
-        "height": 1126,
-        "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
-      },
-      "gallery": [
-        {
-          "src": "images/social-media/nomme/image-13.webp",
-          "width": 900,
-          "height": 1126,
-          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/social-media/nomme/image-37.webp",
-          "width": 900,
-          "height": 1126,
-          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/social-media/nomme/image-60.webp",
-          "width": 900,
-          "height": 1126,
-          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
-        }
-      ],
-      "caseStudy": "nomme.html",
-      "curated": true
-    },
-    {
       "id": "xavik-labs",
       "title": "Xavik Labs",
       "type": "website",
@@ -116,138 +82,6 @@
       "detailLabel": "Inside the studio",
       "caseStudy": "xavik-labs.html",
       "live": "https://xaviklabs.com/",
-      "curated": true
-    },
-    {
-      "id": "umai",
-      "title": "UMAI",
-      "type": "design",
-      "categories": [
-        "ecommerce"
-      ],
-      "discipline": "Amazon listing design",
-      "summary": "Product benefits, materials, and everyday use, organised for a confident purchase.",
-      "image": {
-        "src": "images/listing/umai/Picture1.webp",
-        "width": 563,
-        "height": 562,
-        "alt": "UMAI listing design"
-      },
-      "gallery": [
-        {
-          "src": "images/listing/umai/Picture1.webp",
-          "width": 563,
-          "height": 562,
-          "alt": "UMAI listing design"
-        },
-        {
-          "src": "images/listing/umai/Picture2.webp",
-          "width": 563,
-          "height": 562,
-          "alt": "UMAI listing design"
-        }
-      ],
-      "caseStudy": "listing/listing-umai.html",
-      "curated": true
-    },
-    {
-      "id": "dr-foot",
-      "title": "DrFoot",
-      "type": "design",
-      "categories": [
-        "social"
-      ],
-      "discipline": "Performance ad creative",
-      "summary": "A clear product story for specialist footcare, designed for the social feed.",
-      "image": {
-        "src": "images/thumbnail/meta-ads/dr-foot.webp",
-        "width": 640,
-        "height": 640,
-        "alt": "Dr. Foot Meta ad creative by Himanshu Narwaria"
-      },
-      "gallery": [
-        {
-          "src": "images/meta-ads/dr-foot/03_Option-03.webp",
-          "width": 640,
-          "height": 640,
-          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/meta-ads/dr-foot/7.Drfoot_Performance_Pedicure%20Callus%20Remover_.webp",
-          "width": 640,
-          "height": 640,
-          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/meta-ads/dr-foot/8.%20Dr%20Foot%20Silicone%20Socks_.webp",
-          "width": 640,
-          "height": 640,
-          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
-        }
-      ],
-      "caseStudy": "meta-ads/meta-dr-foot.html",
-      "curated": true
-    },
-    {
-      "id": "kavya-pay",
-      "title": "Kavya Pay — The Counter",
-      "type": "film",
-      "categories": [
-        "films"
-      ],
-      "discipline": "AI film direction, editing & sound",
-      "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
-      "image": {
-        "src": "AI-FILM/assets/posters/kavya-store.jpg",
-        "width": 720,
-        "height": 1280,
-        "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
-      },
-      "video": {
-        "src": "AI-FILM/assets/videos/Kavya%20(4).mp4",
-        "width": 9,
-        "height": 16
-      },
-      "caseStudy": "AI-FILM/#campaign",
-      "curated": true
-    },
-    {
-      "id": "dub",
-      "title": "Dravida Utkala Banga",
-      "type": "design",
-      "categories": [
-        "branding",
-        "social"
-      ],
-      "discipline": "Visual direction & campaigns",
-      "summary": "A bold visual language for a restaurant rooted in regional food and culture.",
-      "image": {
-        "src": "images/social-media/dub/image-02.webp",
-        "width": 900,
-        "height": 1200,
-        "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
-      },
-      "gallery": [
-        {
-          "src": "images/social-media/dub/image-02.webp",
-          "width": 900,
-          "height": 1200,
-          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/social-media/dub/image-06.webp",
-          "width": 900,
-          "height": 1200,
-          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
-        },
-        {
-          "src": "images/social-media/dub/image-14.webp",
-          "width": 900,
-          "height": 1126,
-          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
-        }
-      ],
-      "caseStudy": "dub.html",
       "curated": true
     },
     {
@@ -303,42 +137,112 @@
       "curated": false
     },
     {
-      "id": "gourmet-baklava",
-      "title": "Gourmet Baklava",
+      "id": "nomme",
+      "title": "Nomme",
       "type": "design",
       "categories": [
         "social"
       ],
-      "discipline": "Campaign & ad design",
-      "summary": "Product-led creative for gifting occasions and a Mediterranean dessert brand.",
+      "discipline": "Brand identity & social creative",
+      "summary": "A considered visual identity, carried through the restaurant’s everyday communication.",
       "image": {
-        "src": "images/thumbnail/meta-ads/gourmet-baklava.webp",
-        "width": 640,
-        "height": 854,
-        "alt": "Gourmet Baklava Meta ad creative by Himanshu Narwaria"
+        "src": "images/social-media/nomme/image-13.webp",
+        "width": 900,
+        "height": 1126,
+        "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
       },
       "gallery": [
         {
-          "src": "images/meta-ads/gourmet-baklava/image-1.webp",
-          "width": 640,
-          "height": 854,
-          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+          "src": "images/social-media/nomme/image-13.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
         },
         {
-          "src": "images/meta-ads/gourmet-baklava/image-2.webp",
-          "width": 640,
-          "height": 854,
-          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+          "src": "images/social-media/nomme/image-37.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
         },
         {
-          "src": "images/meta-ads/gourmet-baklava/image-3.webp",
-          "width": 640,
-          "height": 854,
-          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+          "src": "images/social-media/nomme/image-60.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
         }
       ],
-      "caseStudy": "meta-ads/meta-gourmet-baklava.html",
-      "curated": false
+      "caseStudy": "nomme.html",
+      "curated": true
+    },
+    {
+      "id": "dub",
+      "title": "Dravida Utkala Banga",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Visual direction & campaigns",
+      "summary": "A bold visual language for a restaurant rooted in regional food and culture.",
+      "image": {
+        "src": "images/social-media/dub/image-02.webp",
+        "width": 900,
+        "height": 1200,
+        "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/social-media/dub/image-02.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/dub/image-06.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/social-media/dub/image-14.webp",
+          "width": 900,
+          "height": 1126,
+          "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "dub.html",
+      "curated": true
+    },
+    {
+      "id": "umai",
+      "title": "UMAI",
+      "type": "design",
+      "categories": [
+        "ecommerce"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Product benefits, materials, and everyday use, organised for a confident purchase.",
+      "image": {
+        "src": "images/listing/umai/Picture1.webp",
+        "width": 563,
+        "height": 562,
+        "alt": "UMAI listing design"
+      },
+      "gallery": [
+        {
+          "src": "images/listing/umai/Picture1.webp",
+          "width": 563,
+          "height": 562,
+          "alt": "UMAI listing design"
+        },
+        {
+          "src": "images/listing/umai/Picture2.webp",
+          "width": 563,
+          "height": 562,
+          "alt": "UMAI listing design"
+        }
+      ],
+      "caseStudy": "listing/listing-umai.html",
+      "curated": true
     },
     {
       "id": "mush",
@@ -377,7 +281,7 @@
       "title": "Market Street",
       "type": "film",
       "categories": [
-        "films"
+        "visual"
       ],
       "discipline": "Self-initiated AI scene study",
       "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",
@@ -394,6 +298,105 @@
       },
       "caseStudy": "AI-FILM/#work",
       "curated": false
+    },
+    {
+      "id": "dr-foot",
+      "title": "DrFoot",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "A clear product story for specialist footcare, designed for the social feed.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/dr-foot.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Dr. Foot Meta ad creative by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/meta-ads/dr-foot/03_Option-03.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/dr-foot/7.Drfoot_Performance_Pedicure%20Callus%20Remover_.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/dr-foot/8.%20Dr%20Foot%20Silicone%20Socks_.webp",
+          "width": 640,
+          "height": 640,
+          "alt": "Dr. Foot Meta Ad design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "meta-ads/meta-dr-foot.html",
+      "curated": true
+    },
+    {
+      "id": "kavya-pay",
+      "title": "Kavya Pay — The Counter",
+      "type": "film",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "AI film direction, editing & sound",
+      "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
+      "image": {
+        "src": "AI-FILM/assets/posters/kavya-store.jpg",
+        "width": 720,
+        "height": 1280,
+        "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
+      },
+      "video": {
+        "src": "AI-FILM/assets/videos/Kavya%20(4).mp4",
+        "width": 9,
+        "height": 16
+      },
+      "caseStudy": "AI-FILM/#campaign",
+      "curated": true
+    },
+    {
+      "id": "gourmet-baklava",
+      "title": "Gourmet Baklava",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Campaign & ad design",
+      "summary": "Product-led creative for gifting occasions and a Mediterranean dessert brand.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/gourmet-baklava.webp",
+        "width": 640,
+        "height": 854,
+        "alt": "Gourmet Baklava Meta ad creative by Himanshu Narwaria"
+      },
+      "gallery": [
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-1.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-2.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        },
+        {
+          "src": "images/meta-ads/gourmet-baklava/image-3.webp",
+          "width": 640,
+          "height": 854,
+          "alt": "Gourmet Baklava Meta Ad design by Himanshu Narwaria"
+        }
+      ],
+      "caseStudy": "meta-ads/meta-gourmet-baklava.html",
+      "curated": false
     }
   ],
   "films": [
@@ -402,7 +405,7 @@
       "title": "Kavya Pay — The Counter",
       "type": "film",
       "categories": [
-        "films"
+        "ads"
       ],
       "discipline": "AI film direction, editing & sound",
       "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
@@ -425,7 +428,7 @@
       "title": "In the App",
       "type": "film",
       "categories": [
-        "films"
+        "ads"
       ],
       "discipline": "Kavya Pay · 0:50 · Client work",
       "summary": "A home-set narrative with the payment journey held inside the frame.",
@@ -448,7 +451,7 @@
       "title": "Market Street",
       "type": "film",
       "categories": [
-        "films"
+        "visual"
       ],
       "discipline": "Self-initiated AI scene study",
       "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",

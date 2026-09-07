@@ -5,6 +5,8 @@ import {fileURLToPath} from 'node:url';
 import {currentRole} from './seo-config.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/portfolio.json'),'utf8'));
+const categoryRank=project=>Math.min(...project.categories.map(id=>data.categories.findIndex(category=>category.id===id)));
+data.projects.sort((a,b)=>categoryRank(a)-categoryRank(b));
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrow='<span aria-hidden="true">↗</span>';
 const img=(m,extra='')=>`<img src="${e(m.src)}" alt="${e(m.alt)}" width="${m.width}" height="${m.height}" loading="lazy" decoding="async" ${extra}>`;
@@ -26,15 +28,17 @@ const projectCard=(p,i)=>`<article class="work-card work-card--${p.type}${i===0?
     ${p.live?link(p.live,'Visit live website',external):p.type==='design'?link(p.image.src,'Inspect artwork',`data-gallery="${p.id}"`):link(p.video.src,'Play film',`data-play="${p.id}"`)}
   </div></div>
 </article>`;
-const collections=[['websites.html','All websites'],['ads.html','Brand & campaign work'],['banners.html','Banners'],['social-media.html','Social media'],['meta-ads.html','Ad creative'],['listings.html','E-commerce'],['AI-FILM/','AI films'],['AI-FILM/clips/','Visual experiments']];
+const workCollections=data.categories.filter(category=>category.collection).map(category=>[category.collection,category.label]);
+const collections=[...workCollections,['ads.html','Brand & campaign work'],['banners.html','Banners'],['AI-FILM/','AI films']];
 const services=[
-  {title:'Brand & Campaign Design',text:'A clear visual identity, carried through launches, campaigns, and the details people remember.',project:'nomme',links:[['graphic-design.html','Graphic design & branding']]},
   {title:'Websites & Development',text:'Thoughtful interfaces and working websites, from the first structure to the final interaction.',project:'nafume',links:[['web-design.html','Web design'],['web-development.html','Development']]},
+  {title:'Social & E-commerce Creative',text:'Campaign assets, social content, and product stories made for the places your customers browse.',project:'umai',links:[['social-media-management.html','Social media'],['listings.html','E-commerce work']]},
   {title:'Video & AI Films',text:'Ideas shaped into moving stories: direction, editing, generated scenes, and a considered finish.',project:'kavya-pay',links:[['video-editing.html','Video editing'],['ai-video-production.html','AI production']]},
-  {title:'Social & E-commerce Creative',text:'Campaign assets, social content, and product stories made for the places your customers browse.',project:'umai',links:[['social-media-management.html','Social media'],['listings.html','E-commerce work']]}
+  {title:'Brand & Campaign Design',text:'A clear visual identity, carried through launches, campaigns, and the details people remember.',project:'nomme',links:[['graphic-design.html','Graphic design & branding']]}
 ];
 let form=fs.readFileSync(path.join(root,'content/contact-form.template'),'utf8').replace(' novalidate','');
-const choices=[['Brand design','Brand identity or campaign'],['Website','Website or digital product'],['Development','Frontend development'],['Social & ads','Social or performance creative'],['E-commerce','Amazon or e-commerce design'],['Video editing','Video editing'],['AI films','AI video production'],['Social management','Social media management'],['Something else','Something else']];
+const choices=[['Website','Website or digital product'],['Development','Frontend development'],['Social media','Social media management'],['E-commerce','Amazon or e-commerce design'],['AI films','AI video production'],['Video editing','Video editing'],['Ads','Social or performance creative'],['Brand design','Brand identity or campaign'],['Something else','Something else']];
+form=form.replace(/(<select id="projectType"[^>]*>)[\s\S]*?<\/select>/,`$1<option value="">Select a project type</option>${choices.map(([,value])=>`<option>${e(value)}</option>`).join('')}</select>`);
 form=form.replace('<select id="projectType"',`<fieldset class="project-type-options" hidden><legend>Project type <span aria-hidden="true">*</span></legend><div>${choices.map(([name,value])=>`<button type="button" data-project-type="${e(value)}" aria-pressed="false" aria-describedby="projectTypeError">${e(name)}</button>`).join('')}</div></fieldset>\n            <select id="projectType"`);
 form=form.replace('No data is sent to a server from this page.','Opens a draft in your email app. You review it and press send.').replace('Prepare Email</button>','Open email draft</button>');
 const main=`<main id="main-content" tabindex="-1">
@@ -90,6 +94,7 @@ html=html.replace(/<link rel="stylesheet" href="styles\/(?:project-worlds|kineti
 if(!html.includes('href="styles/portfolio.css"'))html=html.replace('</head>','<link rel="stylesheet" href="styles/portfolio.css">\n</head>');
 html=html.replace('Co-founder at Xavik Labs</span></span>','Design · Websites · Film</span></span>');
 html=html.replace(/<p class="footer-note">[\s\S]*?<\/p>/,'<p class="footer-note">© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>');
+html=html.replace(/<nav class="footer-links"[^>]*>[\s\S]*?<\/nav>/,`<nav class="footer-links" aria-label="Footer navigation">${[['#top','Back to top'],['about.html','About Himanshu'],['services.html','All services'],...workCollections,['ads.html','Brand case studies'],['blog/social-media-design-process-explained.html','Process'],['mailto:himanshunarwaria@gmail.com','Email']].map(([href,label])=>`<a href="${e(href)}">${e(label)}</a>`).join('')}</nav>`);
 html=html.replace('  <script src="scripts/project-worlds-data.js" defer></script>\n','').replace('  <script src="scripts/project-worlds-data.js" defer></script>\r\n','');
 if(!html.includes('src="scripts/portfolio.js"'))html=html.replace('<script src="scripts/project-worlds.js" defer></script>','<script src="scripts/project-worlds.js" defer></script>\n  <script src="scripts/portfolio.js" defer></script>');
 fs.writeFileSync(file,html.replace(/[ \t]+$/gm,''));
