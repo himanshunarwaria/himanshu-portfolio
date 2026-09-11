@@ -1,154 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="cs-root">
 <head>
-<meta charset="UTF-8">
-<link rel="icon" type="image/png" href="images/Icons/fav.png"><link rel="apple-touch-icon" href="images/Icons/fav.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Xavik Labs — Website Case Study — Himanshu Narwaria</title>
-<meta name="description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
-<link rel="canonical" href="https://www.himanshunarwaria.in/xavik-labs.html">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://www.himanshunarwaria.in/xavik-labs.html">
-<meta property="og:title" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
-<meta property="og:description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
-<meta property="og:image" content="https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg">
-<meta property="og:site_name" content="Himanshu Narwaria">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
-<meta name="twitter:image" content="https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media=&#39;all&#39;">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
-<style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --black:#0f172a;--white:#faf9f6;--surface:#ffffff;--surface-alt:#f1f5f9;--surface-glass:rgba(250,249,246,0.88);
-  --grey:#475569;--grey-light:#64748b;--border:rgba(15,23,42,0.08);--border-hover:rgba(15,23,42,0.15);
-  --shadow-soft:0 12px 40px rgba(15,23,42,0.06);--shadow-hover:0 20px 50px rgba(15,23,42,0.1);
-  --font-display:'Playfair Display',Georgia,serif;--font-body:'Outfit',sans-serif;--font-mono:'Space Mono',monospace;
-  --ease-out-expo:cubic-bezier(.16,1,.3,1);--ease-smooth:cubic-bezier(.25,.46,.45,.94);
-}
-html{scroll-behavior:smooth;font-size:16px}
-body{background:var(--white);color:var(--black);font-family:var(--font-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-::selection{background:var(--black);color:var(--white)}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-body::after{content:'';position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");pointer-events:none;z-index:9990;opacity:.6}
-.cursor{position:fixed;width:16px;height:16px;border:1.5px solid rgba(15,23,42,.3);border-radius:50%;pointer-events:none;z-index:9999;transition:width .3s,height .3s,border-color .3s,background .3s;transform:translate(-50%,-50%)}.cursor.hover{width:60px;height:60px;border-color:var(--black);background:rgba(15,23,42,.06)}@media(pointer:coarse){.cursor{display:none}}
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.8rem 3rem;display:flex;justify-content:space-between;align-items:center;background:var(--surface-glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-nav .logo{font-family:var(--font-display);font-weight:500;font-size:1.15rem;letter-spacing:.02em}
-nav .back-link{font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem;position:relative;padding:.3rem 0}
-nav .back-link::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--black);transition:width .5s var(--ease-out-expo)}
-nav .back-link:hover::after{width:100%}
-
-.cs-hero{padding:10rem 3rem 4rem;position:relative}
-.cs-hero .cs-label{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:2rem;display:flex;align-items:center;gap:1rem;opacity:0;animation:fadeUp .8s var(--ease-out-expo) .1s forwards}
-.cs-hero .cs-label::before{content:'';width:30px;height:1px;background:rgba(15,23,42,.25)}
-.cs-hero h1{font-family:var(--font-display);font-size:clamp(3rem,8vw,6.5rem);line-height:.95;letter-spacing:-.04em;font-weight:400;opacity:0;animation:fadeUp 1s var(--ease-out-expo) .2s forwards}
-.cs-hero .hero-tagline{font-size:clamp(1rem,2vw,1.25rem);color:var(--grey-light);font-weight:300;margin-top:1.5rem;max-width:52ch;line-height:1.65;opacity:0;animation:fadeUp .8s var(--ease-out-expo) .35s forwards}
-.cs-hero .hero-actions{display:flex;gap:1rem;align-items:center;margin-top:2.2rem;flex-wrap:wrap;opacity:0;animation:fadeUp .8s var(--ease-out-expo) .5s forwards}
-.hero-domain{font-family:var(--font-mono);font-size:.62rem;letter-spacing:.08em;color:var(--grey-light)}
-.cs-hero .cs-label,.cs-hero h1,.cs-hero .hero-tagline,.cs-hero .hero-actions{opacity:1;animation:none}
-.status-chip{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);padding:.7rem 1.4rem;border:1px dashed rgba(15,23,42,.25);border-radius:100px}
-@keyframes fadeUp{to{opacity:1;transform:translateY(0)}from{opacity:0;transform:translateY(30px)}}
-
-.intro-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.intro-strip .strip-item{padding:2.2rem 3rem;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:.4rem}
-.intro-strip .strip-item:last-child{border-right:none}
-.strip-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--grey)}
-.strip-value{font-family:var(--font-display);font-size:1.05rem;font-weight:400;letter-spacing:-.01em}
-
-.cs-section{padding:6rem 3rem;max-width:1400px;margin:0 auto}
-.section-divider{height:1px;background:linear-gradient(90deg,transparent,var(--border) 20%,var(--border) 80%,transparent)}
-.sec-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:2.5rem;display:flex;align-items:center;gap:1rem}
-.sec-label::before{content:'';width:24px;height:1px;background:var(--grey-light)}
-.brief-text{font-family:var(--font-display);font-size:clamp(1.3rem,2.6vw,2rem);line-height:1.45;letter-spacing:-.01em;font-weight:400;max-width:32em;color:var(--black)}
-
-.scope-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.scope-card{border:1px solid var(--border);border-radius:12px;padding:2.2rem 1.9rem;background:var(--surface);transition:all .5s ease}
-.scope-card:hover{border-color:var(--border-hover);transform:translateY(-3px);box-shadow:var(--shadow-soft)}
-.scope-num{font-family:var(--font-mono);font-size:.6rem;color:var(--grey-light);letter-spacing:.12em;margin-bottom:1rem}
-.scope-card h2{font-family:var(--font-display);font-size:1.2rem;font-weight:500;margin-bottom:.7rem;letter-spacing:-.01em}
-.scope-card p{font-size:.85rem;color:var(--grey-light);line-height:1.65;font-weight:300}
-
-.shot{margin:0}
-.shot-img{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--surface-alt);box-shadow:var(--shadow-soft)}
-.shot-img img{width:100%;height:auto;image-rendering:auto}
-.shot figcaption{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);padding:1rem .2rem 0}
-.shot-main{margin-bottom:2rem}
-.shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
-.shot-grid .shot{width:100%;max-width:640px;margin-inline:auto}
-.shot-grid .shot-mobile{max-width:390px}
-.dev-panel{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:21/9;display:flex;align-items:center;justify-content:center;border:1px solid var(--border)}
-.dev-panel .panel-bg{position:absolute;inset:0}
-.dev-panel .panel-name{position:relative;z-index:2;font-family:var(--font-display);font-size:clamp(2rem,5vw,3.5rem);color:#fff;letter-spacing:.02em;text-shadow:0 2px 30px rgba(0,0,0,.35)}
-.dev-panel .panel-sub{position:absolute;bottom:1.4rem;left:0;right:0;text-align:center;z-index:2;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.75)}
-
-.build-wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem;align-items:start}
-.build-wrap h2{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;letter-spacing:-.02em;font-weight:400}
-.build-wrap h2 em{font-style:italic}
-.build-list{list-style:none;display:flex;flex-direction:column}
-.build-list li{padding:1.1rem 0;border-bottom:1px solid var(--border);font-size:.92rem;color:var(--grey);font-weight:300;line-height:1.6;display:flex;gap:1rem}
-.build-list li::before{content:'—';color:var(--grey-light);flex-shrink:0}
-.build-list li:last-child{border-bottom:none}
-
-.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.result-card{border:1px solid var(--border);border-radius:14px;padding:2.4rem 2rem;background:var(--surface);transition:all .5s ease}
-.result-card:hover{border-color:var(--border-hover);background:var(--surface-alt)}
-.result-card p{font-size:.92rem;color:var(--grey);line-height:1.7;font-weight:300}
-
-.closing{text-align:center;padding:8rem 3rem;position:relative}
-.closing h2{font-family:var(--font-display);font-size:clamp(2.2rem,5vw,4rem);line-height:1.05;letter-spacing:-.03em;font-weight:400;margin-bottom:1.2rem}
-.closing h2 em{font-style:italic}
-.closing p{color:var(--grey-light);font-size:1rem;margin-bottom:2.6rem;max-width:44ch;margin-left:auto;margin-right:auto;font-weight:300;line-height:1.7}
-.cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 2.4rem;border:1px solid rgba(15,23,42,.3);border-radius:100px;font-family:var(--font-body);font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--black);transition:all .45s var(--ease-smooth);position:relative;overflow:hidden;isolation:isolate}
-.btn::before{content:'';position:absolute;inset:0;background:var(--black);border-radius:100px;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease-out-expo);z-index:-1}
-.btn:hover::before{transform:scaleX(1);transform-origin:left}
-.btn span{position:relative;z-index:1;transition:color .4s ease}.btn:hover span{color:var(--white)}
-.btn svg{position:relative;z-index:1;transition:all .4s ease}.btn:hover svg{stroke:var(--white)}
-.btn-filled{background:var(--black);color:var(--white);border-color:var(--black)}.btn-filled::before{background:var(--white)}.btn-filled:hover span{color:var(--black)}.btn-filled:hover svg{stroke:var(--black)}
-
-.project-nav{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--border)}
-.project-nav a{padding:2.4rem 3rem;display:flex;flex-direction:column;gap:.4rem;transition:background .3s ease}
-.project-nav a:hover{background:var(--surface)}
-.project-nav a:first-child{border-right:1px solid var(--border)}
-.project-nav .pn-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--grey-light)}
-.project-nav .pn-name{font-family:var(--font-display);font-size:1.2rem;letter-spacing:-.01em}
-.project-nav a:last-child{text-align:right}
-
-.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s var(--ease-out-expo)}.reveal.visible{opacity:1;transform:translateY(0)}
-.r-d1{transition-delay:.1s}.r-d2{transition-delay:.2s}
-footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--grey);font-weight:300}footer a{transition:color .3s}footer a:hover{color:var(--black)}
-.skip-link{position:fixed;z-index:3000;left:1rem;top:1rem;transform:translateY(-180%);background:var(--black);color:#fff;padding:.75rem 1rem;border-radius:.25rem}.skip-link:focus{transform:translateY(0)}
-:focus-visible{outline:3px solid #0b63ce;outline-offset:4px}
-
-@media(max-width:1024px){.scope-grid{grid-template-columns:1fr 1fr}.results-grid{grid-template-columns:1fr}.build-wrap{grid-template-columns:1fr;gap:2rem}}
-@media(max-width:768px){
-  nav{padding:1.2rem 1.5rem}.cs-hero{padding:8rem 1.5rem 3rem}
-  .intro-strip{grid-template-columns:1fr 1fr}.intro-strip .strip-item{padding:1.4rem 1.5rem}.intro-strip .strip-item:nth-child(2){border-right:none}
-  .cs-section{padding:4rem 1.5rem}.scope-grid{grid-template-columns:1fr}.shot-grid{grid-template-columns:1fr;gap:1.5rem}
-  .closing{padding:5rem 1.5rem}.cta-buttons{flex-direction:column;align-items:center}
-  .project-nav{grid-template-columns:1fr}.project-nav a:first-child{border-right:none;border-bottom:1px solid var(--border)}.project-nav a:last-child{text-align:left}
-  .project-nav a{padding:1.6rem 1.5rem}
-  footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem}
-}
-
-/* Reduced motion */
-@media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;transition-duration:.01ms !important}
-  html{scroll-behavior:auto}
-  .reveal{opacity:1 !important;transform:none !important}
-}
-</style>
-<noscript><style>.reveal{opacity:1;transform:none}.cs-label,.cs-hero h1,.hero-tagline,.hero-actions{opacity:1;animation:none}</style></noscript>
-<link rel="stylesheet" href="styles/accessibility-baseline.css">
-<meta property="og:image:alt" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
-<meta name="twitter:description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
-<meta name="author" content="Himanshu Narwaria">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<script type="application/ld+json">{
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xavik Labs — Website Case Study — Himanshu Narwaria</title>
+  <meta name="description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
+  <meta name="author" content="Himanshu Narwaria">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#f4f4ef">
+  <link rel="canonical" href="https://www.himanshunarwaria.in/xavik-labs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.himanshunarwaria.in/xavik-labs.html">
+  <meta property="og:site_name" content="Himanshu Narwaria">
+  <meta property="og:title" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
+  <meta property="og:description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
+  <meta property="og:image" content="https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg">
+  <meta property="og:image:alt" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Xavik Labs — Website Case Study — Himanshu Narwaria">
+  <meta name="twitter:description" content="Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.">
+  <meta name="twitter:image" content="https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg">
+  <link rel="icon" type="image/png" href="images/Icons/fav.png">
+  <link rel="apple-touch-icon" href="images/Icons/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Outfit:wght@400;500;600&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/case-study.css">
+  <link rel="stylesheet" href="styles/site-footer.css">
+  <link rel="stylesheet" href="styles/accessibility-baseline.css">
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "CreativeWork",
   "@id": "https://www.himanshunarwaria.in/xavik-labs.html#work",
@@ -168,140 +49,118 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
   }
 }</script>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<nav>
-  <a href="index.html" class="logo">Himanshu Narwaria</a>
-  <a href="websites.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>View all websites</a>
-</nav>
-<main id="main-content" tabindex="-1">
-
-<section class="cs-hero">
-  <div class="cs-label">Co-founder’s studio · Website case study</div>
-  <h1>Xavik Labs</h1>
-  <p class="hero-tagline">The studio I co-founded, and the website I designed and developed to connect our work across media, technology, and design.</p>
-  <div class="hero-actions"><a class="btn btn-filled" href="https://xaviklabs.com/" target="_blank" rel="noopener"><span>Visit Live Website</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a><a class="hero-domain" href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer">Meet the team ↗</a></div>
-</section>
-
-<div class="intro-strip reveal">
-  <div class="strip-item"><span class="strip-label">Industry</span><span class="strip-value">Studio / Agency</span></div>
-  <div class="strip-item"><span class="strip-label">My Role</span><span class="strip-value">Co-founder · Design &amp; Development</span></div>
-  <div class="strip-item"><span class="strip-label">Stack</span><span class="strip-value">Next.js &middot; Design System &middot; Dark UI</span></div>
-  <div class="strip-item"><span class="strip-label">Status</span><span class="strip-value">Live</span></div>
-</div>
-
-<section class="cs-section">
-  <div class="sec-label reveal">The Brief</div>
-  <p class="brief-text reveal">As co-founder of Xavik Labs, I help shape the studio’s operations, execution, and long-term direction. For our website, I designed the identity and built the Next.js experience around three connected areas: media, technology, and design. The brief was to explain that structure clearly, show the work, and make it easy to start a project.</p>
-</section>
-
-<div class="section-divider"></div>
-
-<section class="cs-section">
-  <div class="sec-label reveal">What I Delivered — All of It</div>
-  <div class="scope-grid">
-    <div class="scope-card reveal">
-      <div class="scope-num">01</div>
-      <h2>Design</h2>
-      <p>A dark, immersive identity: pixel-field hero, wide monospace navigation, and restrained neon accents. It reads like a lab bench, not a brochure.</p>
+<body class="case-study-page" id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="cs-header">
+    <div class="cs-header-inner">
+      <a class="cs-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <nav class="cs-nav" aria-label="Primary navigation">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="services.html">Services</a>
+        <a href="blog/">Blog</a>
+        <a href="about.html">About</a>
+        <a class="cs-nav-cta" href="index.html#contact">Start a project</a>
+      </nav>
     </div>
-    <div class="scope-card reveal r-d1">
-      <div class="scope-num">02</div>
-      <h2>Development</h2>
-      <p>Built on Next.js with a reusable component system — lab pages, work showcase, team, and an insights section the studio can keep publishing into.</p>
+  </header>
+  <main class="cs-shell" id="main-content" tabindex="-1">
+    <nav class="cs-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="websites.html">Websites</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Xavik Labs</span>
+    </nav>
+
+    <div class="cs-open">
+      <div>
+        <p class="cs-eyebrow">Website — designed and built</p>
+        <h1>Xavik Labs<span class="cs-h1-sub">Studio website — my own company</span></h1>
+        <p class="cs-summary">The website for the studio I co-founded, built to explain a three-part structure — media, technology, design — without making a visitor read an org chart.</p>
+        <p class="cs-role"><b>Co-founder. Identity and front-end build</b>Next.js · design system · dark interface</p>
+        <div class="cs-open-links"><a class="cs-link" href="https://xaviklabs.com/" target="_blank" rel="noopener noreferrer">Visit the live website <span aria-hidden="true">↗</span></a><a class="cs-link" href="#screens">See the screens <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <figure class="cs-open-figure">
+        <img src="images/web/xavik-labs-hd.png" alt="Xavik Labs homepage — a dark hero built from a shifting pixel field with the studio name over it" width="2556" height="1360" style="--nat:2556px" sizes="(max-width:1000px) 100vw, 52vw" fetchpriority="high" decoding="async">
+      </figure>
     </div>
-    <div class="scope-card reveal r-d2">
-      <div class="scope-num">03</div>
-      <h2>Copywriting</h2>
-      <p>Positioning distilled to one line: "Built like a lab. Operated like a studio. Evolving like a product company." Section copy written to sell systems, not services.</p>
+    <dl class="cs-facts">
+      <div class="cs-fact"><dt>Company</dt><dd>Xavik Labs</dd></div>
+      <div class="cs-fact"><dt>My role</dt><dd>Co-founder · design and development</dd></div>
+      <div class="cs-fact"><dt>Build</dt><dd>Next.js</dd></div>
+      <div class="cs-fact"><dt>Interface</dt><dd>Dark, with a shared design system</dd></div>
+      <div class="cs-fact"><dt>Status</dt><dd>Live</dd></div>
+    </dl>
+    <section class="cs-section"><p class="cs-lede">As co-founder I help shape the studio’s operations, execution and direction. For the site itself the brief was narrow: explain that the studio runs as <b>three connected areas</b>, show the work, and make starting a project easy.</p></section>
+
+    <section class="cs-section" aria-labelledby="screens">
+      <div class="cs-section-head">
+        <h2 id="screens">The site, as it ships</h2>
+        <p>Screens from the live build.</p>
+      </div>
+      <div class="cs-screens">
+        <figure class="cs-figure"><img src="images/web/xavik-labs-hd.png" alt="Xavik Labs homepage — dark pixel-field hero with the studio name and navigation" width="2556" height="1360" style="--nat:2556px" loading="lazy" decoding="async"><figcaption>The hero is atmosphere doing positioning work: a dark, moving field that says *media and technology studio* before a single line of copy has to.</figcaption></figure>
+        <figure class="cs-figure"><img src="images/web/xavik-mobile.webp" alt="Xavik Labs on a phone — the dark hero and navigation holding their proportions on a small screen" width="390" height="844" style="--nat:390px" loading="lazy" decoding="async"><figcaption>The atmosphere survives the small screen rather than being swapped for a flat colour.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-2">
+      <div class="cs-section-head">
+        <h2 id="s-2">Three labs, one system</h2>
+        
+      </div>
+      <figure class="cs-figure">
+        <img src="images/web/xavik-inner-hd.png" alt="Xavik Labs inner section — the three practice areas presented in one consistent layout" width="1916" height="1020" style="--nat:1916px" loading="lazy" decoding="async">
+        <figcaption>The three areas share a single section pattern, so the difference between them reads as <b>content rather than decoration</b>. One system, repeated, is what makes a small studio look coherent.</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-3">
+      <div class="cs-section-head">
+        <h2 id="s-3">Look closer</h2>
+        
+      </div>
+      <ul class="cs-links"><li><a href="https://xaviklabs.com/" target="_blank" rel="noopener noreferrer"><span class="cs-link-label">xaviklabs.com <span aria-hidden="true">↗</span></span><span class="cs-link-note">Live site</span></a></li><li><a href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer"><span class="cs-link-label">The Xavik Labs team page <span aria-hidden="true">↗</span></span><span class="cs-link-note">My role</span></a></li><li><a href="websites.html"><span class="cs-link-label">Other websites <span aria-hidden="true">↗</span></span><span class="cs-link-note">Collection</span></a></li></ul>
+    </section>
+
+    <section class="cs-invite" aria-labelledby="invite-title">
+      <h2 id="invite-title">Need a site that explains how your company is actually organised?</h2>
+      <p>Structure is usually the hard part, not the styling. If your offer keeps needing a paragraph to explain, that is a layout problem worth solving.</p>
+      <div class="cs-invite-links"><a class="cs-link" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a><a class="cs-link" href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a></div>
+      <div class="cs-next">
+        <div style="grid-column:1/-1"><p class="cs-next-label">Related work</p></div>
+        <a href="nafume.html"><img src="images/web/nafume-hd.png" alt="NAFUME storefront homepage" width="2545" height="1354" style="--nat:2545px" loading="lazy" decoding="async"><h3>NAFUME</h3><p>D2C perfume storefront</p></a>
+        <a href="padma-shree-travels.html"><img src="images/web/padma-shree-travels-hd.png" alt="Padma Shree Travels homepage" width="2545" height="1354" style="--nat:2545px" loading="lazy" decoding="async"><h3>Padma Shree Travels</h3><p>Taxi booking without an app</p></a>
+      </div>
+    </section>
+  </main>
+<footer class="global-footer">
+    <div class="global-footer-inner">
+      <div class="footer-identity">
+        <p class="footer-brand">Himanshu Narwaria</p>
+        <p class="footer-role">Co-founder at <a href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer">Xavik Labs</a></p>
+        <p class="footer-place">Agra, India · Working worldwide</p>
+      </div>
+      <nav class="footer-group" aria-labelledby="footer-group-work">
+        <h2 class="footer-group-title" id="footer-group-work">Work</h2>
+        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-services">
+        <h2 class="footer-group-title" id="footer-group-services">Services</h2>
+        <ul><li><a href="services.html">All services</a></li><li><a href="web-design.html">Web design</a></li><li><a href="social-media-management.html">Social media management</a></li><li><a href="graphic-design.html">Graphic design</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-blog">
+        <h2 class="footer-group-title" id="footer-group-blog">Blog</h2>
+        <ul><li><a href="blog/">All articles</a></li><li><a href="blog/amazon-listing-design-guide-increase-conversions.html">Amazon listing design guide</a></li><li><a href="blog/social-media-design-increase-sales-case-studies.html">Social media design &amp; sales</a></li><li><a href="blog/social-media-design-process-explained.html">The social media design process</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-connect">
+        <h2 class="footer-group-title" id="footer-group-connect">Connect</h2>
+        <ul><li><a href="about.html">About Himanshu</a></li><li><a href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a></li><li><a href="https://www.linkedin.com/in/himanshunarwaria" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://www.instagram.com/himanshunarwaria" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul>
+      </nav>
     </div>
-    <div class="scope-card reveal">
-      <div class="scope-num">04</div>
-      <h2>SEO</h2>
-      <p>Semantic structure, unique metadata across labs, work and insights, and an insights section designed to compound organic reach over time.</p>
+    <div class="global-footer-base">
+      <p>© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>
+      <a href="#top">Back to top</a>
     </div>
-    <div class="scope-card reveal r-d1">
-      <div class="scope-num">05</div>
-      <h2>Responsive</h2>
-      <p>The immersive hero and three-lab navigation collapse cleanly to mobile without losing the atmosphere.</p>
-    </div>
-    <div class="scope-card reveal r-d2">
-      <div class="scope-num">06</div>
-      <h2>Deployment</h2>
-      <p>Live in production on a custom domain, with the insights pipeline ready for the studio’s publishing cadence.</p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<section class="cs-section">
-  <div class="sec-label reveal">The Work, Live</div>
-  <figure class="shot shot-main reveal">
-    <div class="shot-img"><img src="images/web/xavik-labs-hd.png" alt="Xavik Labs homepage — dark immersive pixel-field hero" loading="lazy" width="2556" height="1360" decoding="async"></div>
-    <figcaption>Homepage — atmosphere as positioning</figcaption>
-  </figure>
-  <div class="shot-grid">
-    <figure class="shot reveal">
-      <div class="shot-img"><img src="images/web/xavik-inner-hd.png" alt="Xavik Labs section view" loading="lazy" width="1916" height="1020" decoding="async"></div>
-      <figcaption>Three labs, one system</figcaption>
-    </figure>
-    <figure class="shot shot-mobile reveal">
-      <div class="shot-img"><img src="images/web/xavik-mobile.webp" alt="Xavik Labs mobile view" loading="lazy" width="390" height="844" decoding="async"></div>
-      <figcaption>The atmosphere survives the small screen</figcaption>
-    </figure>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<section class="cs-section">
-  <div class="build-wrap">
-    <h2 class="reveal">Under the <em>hood</em></h2>
-    <ul class="build-list reveal r-d1">
-      <li>Next.js build with a component-driven design system</li>
-      <li>Three-lab information architecture: Media Lab, Tech Lab, Design Lab</li>
-      <li>Work showcase and team pages structured for growth</li>
-      <li>Insights/articles section for long-term organic authority</li>
-      <li>"Start a project" conversion path from every page</li>
-      <li>Dark UI executed with accessibility-conscious contrast</li>
-    </ul>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<section class="cs-section">
-  <div class="sec-label reveal">Where It Stands</div>
-  <div class="results-grid">
-    <div class="result-card reveal"><p>The site is live and serves as the studio’s primary pitch — every enquiry starts here.</p></div>
-    <div class="result-card reveal r-d1"><p>Three service lines that used to need a founder’s explanation now explain themselves.</p></div>
-    <div class="result-card reveal r-d2"><p>A publishing-ready insights section gives the studio a compounding content engine.</p></div>
-  </div>
-</section>
-
-<section class="closing">
-  <h2 class="reveal">One person.<br><em>The whole build.</em></h2>
-  <p class="reveal r-d1">Design, code, copy, SEO, and launch — handled end to end, so nothing gets lost between a designer, a developer, and an agency. Your project could be next.</p>
-  <div class="cta-buttons reveal r-d2">
-    <a href="mailto:himanshunarwaria@gmail.com" class="btn btn-filled"><span>Start a Project</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    <a href="https://wa.me/917089271701" class="btn" target="_blank" rel="noopener"><span>WhatsApp Me</span></a>
-  </div>
-</section>
-
-<div class="project-nav">
-  <a href="pankhuri.html"><span class="pn-label">&larr; Previous Project</span><span class="pn-name">Pankhuri</span></a>
-  <a href="nafume.html"><span class="pn-label">Next Project &rarr;</span><span class="pn-name">NAFUME</span></a>
-</div>
-</main>
-
-<footer><span>&copy; 2026 Himanshu Narwaria</span><a href="websites.html">All Website Case Studies</a></footer>
-
-<script>
-const reveals=document.querySelectorAll('.reveal');
-const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
-reveals.forEach(r=>obs.observe(r));
-</script>
-<script src="protect.js"></script></body>
+  </footer>
+  <script src="protect.js"></script>
+</body>
 </html>

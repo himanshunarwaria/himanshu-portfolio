@@ -71,6 +71,7 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <link rel="stylesheet" href="../styles/accessibility-baseline.css">
+<link rel="stylesheet" href="../styles/site-footer.css">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -124,15 +125,43 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 
 <section class="cta-sec reveal">
   <h2>Like what you <em>see?</em></h2>
-  <p>Let's create scroll-stopping social media for your brand.</p>
+  <p>Tell me what you serve and where, and I will tell you what I would make.</p>
   <div class="cta-btns">
     <a href="../social-media.html" class="btn"><span>View All Brands</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    <a href="mailto:himanshunarwaria@gmail.com" class="btn"><span>Get in Touch</span></a>
+    <a href="mailto:himanshunarwaria@gmail.com?subject=Project%20enquiry%20%E2%80%94%20social%20media%20work&amp;body=Hi%20Himanshu%2C%0A%0AI%20came%20across%20the%20Bharat%20Baklava%20social%20media%20work%20on%20your%20website.%0A%0AWhat%20I%20need%3A%0ATimeline%3A%0AAnything%20else%3A" class="btn"><span>Get in Touch</span></a>
   </div>
 </section>
 
 </main>
-<footer><span>&copy; 2025 Himanshu Narwaria</span><a href="../social-media.html">Back to Social Media</a></footer>
+<footer class="global-footer">
+    <div class="global-footer-inner">
+      <div class="footer-identity">
+        <p class="footer-brand">Himanshu Narwaria</p>
+        <p class="footer-role">Co-founder at <a href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer">Xavik Labs</a></p>
+        <p class="footer-place">Agra, India · Working worldwide</p>
+      </div>
+      <nav class="footer-group" aria-labelledby="footer-group-work">
+        <h2 class="footer-group-title" id="footer-group-work">Work</h2>
+        <ul><li><a href="../websites.html">Websites</a></li><li><a href="../social-media.html">Social Media</a></li><li><a href="../listings.html">Listing</a></li><li><a href="../meta-ads.html">Ads</a></li><li><a href="../ads.html">Brand case studies</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-services">
+        <h2 class="footer-group-title" id="footer-group-services">Services</h2>
+        <ul><li><a href="../services.html">All services</a></li><li><a href="../web-design.html">Web design</a></li><li><a href="../social-media-management.html">Social media management</a></li><li><a href="../graphic-design.html">Graphic design</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-blog">
+        <h2 class="footer-group-title" id="footer-group-blog">Blog</h2>
+        <ul><li><a href="../blog/">All articles</a></li><li><a href="../blog/amazon-listing-design-guide-increase-conversions.html">Amazon listing design guide</a></li><li><a href="../blog/social-media-design-increase-sales-case-studies.html">Social media design &amp; sales</a></li><li><a href="../blog/social-media-design-process-explained.html">The social media design process</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-connect">
+        <h2 class="footer-group-title" id="footer-group-connect">Connect</h2>
+        <ul><li><a href="../about.html">About Himanshu</a></li><li><a href="mailto:himanshunarwaria@gmail.com?subject=Project%20enquiry%20%E2%80%94%20social%20media%20work&amp;body=Hi%20Himanshu%2C%0A%0AI%20came%20across%20the%20Bharat%20Baklava%20social%20media%20work%20on%20your%20website.%0A%0AWhat%20I%20need%3A%0ATimeline%3A%0AAnything%20else%3A">himanshunarwaria@gmail.com</a></li><li><a href="https://www.linkedin.com/in/himanshunarwaria" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://www.instagram.com/himanshunarwaria" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul>
+      </nav>
+    </div>
+    <div class="global-footer-base">
+      <p>© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
 <script>const cursor=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.gallery-item,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>
 <script src="../protect.js"></script></body>
 </html>

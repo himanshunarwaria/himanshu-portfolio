@@ -3,3 +3,10 @@ broken-links-report.txt
 
 # Local QA output (screenshots from audit runs) — not part of the deployed site
 artifacts/
+
+# Internal strategy notes — unapproved pricing, pipeline projections, client-proof gaps.
+# This repo is public and Vercel serves it statically, so these must not be committed.
+internal/
+
+# Scratch inputs (patches supplied for one-off application)
+extra/

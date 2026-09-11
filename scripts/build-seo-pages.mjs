@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,person,website,modified,currentRole} from './seo-config.mjs';
+import {globalFooter} from './site-footer.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const services=JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8'));
 const e=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -13,7 +14,7 @@ const crumbs=(items)=>({'@type':'BreadcrumbList',itemListElement:items.map(([nam
 const serviceEntity=s=>({'@type':'Service','@id':origin+'/'+s.slug+'.html#service',name:s.name+' by Himanshu Narwaria',serviceType:s.name,description:s.summary,url:origin+'/'+s.slug+'.html',provider:ref,areaServed:{'@type':'Place',name:'Worldwide'}});
 const nav=`<header class="directory-header"><div class="directory-header-inner"><a class="directory-brand" href="/" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a><nav aria-label="Primary navigation"><a href="index.html#work">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a class="directory-nav-cta" href="#project-contact">Let’s talk <span aria-hidden="true">↗</span></a></nav></div></header>`;
 const contact=`<section class="service-contact" id="project-contact" aria-labelledby="project-contact-title"><div><p class="directory-eyebrow">Start a conversation</p><h2 id="project-contact-title">What are you working on?</h2><p>Share the idea, deliverables, and timeline. I’ll help define the scope and the next step.</p></div><div class="service-contact-links"><a class="directory-button" href="index.html#contact">Send a project brief <span aria-hidden="true">↗</span></a><a href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a><a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">WhatsApp · +91 7089271701</a></div></section>`;
-const footer=`<footer class="directory-footer"><p>Himanshu Narwaria<br><span>${e(currentRole.title)} at <a href="${e(currentRole.source)}" target="_blank" rel="noopener noreferrer">${e(currentRole.organization.name)}</a><br>Agra, India · Working worldwide</span></p><nav aria-label="Footer navigation"><a href="services.html">All services</a><a href="about.html">About Himanshu</a><a href="index.html#blog">Design notes</a><a href="https://www.linkedin.com/in/himanshunarwaria" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/himanshunarwaria" target="_blank" rel="noopener noreferrer">Instagram</a></nav></footer>`;
+const footer=globalFooter();
 function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'){
   const url=origin+'/'+file;
   return `<!DOCTYPE html>
@@ -44,6 +45,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/services.css">
+  <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">
   <script type="application/ld+json">${json({'@context':'https://schema.org','@graph':[person,website,...graph]})}</script>
 </head>

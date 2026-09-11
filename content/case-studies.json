@@ -1,0 +1,1716 @@
+{
+  "_note": "Every claim on these pages must be checkable against the artwork in this repository or against copy already published on the linked collection page. No durations, engagement figures, testimonials or before/after states unless a source document is added here first.",
+  "projects": [
+    {
+      "slug": "nomme",
+      "shortName": "Nomme",
+      "clientSuffix": "Kitchen & Coffee Theatre",
+      "kind": "Social media design",
+      "collectionHref": "social-media.html",
+      "collectionLabel": "Social Media",
+      "summary": "Instagram design for a restaurant that opened as a coffee theatre — a dining room built around a performance, serving patisserie, coffee and a kitchen that runs from Hyderabadi to Italian-Chinese.",
+      "role": {
+        "did": "Social media design and campaign artwork",
+        "forWhat": "Feed posts, carousel sets and stories · 104 pieces"
+      },
+      "openImage": "images/social-media/nomme/image-13.webp",
+      "openAlt": "Nomme carousel cover — the logo above a lit stage curtain, headline Make It Nomme, with a swipe prompt at the foot",
+      "openLinks": [
+        {
+          "href": "social-media/social-nomme.html",
+          "label": "See all 104 pieces"
+        },
+        {
+          "href": "#delivered",
+          "label": "What was delivered"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Nomme Kitchen & Coffee Theatre"
+        ],
+        [
+          "Where",
+          "Banjara Hills Road No 2, Hyderabad"
+        ],
+        [
+          "Platform",
+          "Instagram"
+        ],
+        [
+          "Formats",
+          "4:5 feed, carousel sets, 9:16 stories"
+        ],
+        [
+          "Pieces",
+          "104 in the collection"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "The restaurant's own name does the positioning: **Kitchen & Coffee Theatre**. The creative takes that literally rather than decoratively — the curtain, the ticket and the show turn up as devices across the campaign work, and the food posts are built to name what is in the dish. This page shows the pieces where those two habits are clearest, then the full set."
+        },
+        {
+          "type": "split",
+          "heading": "The name is the concept",
+          "intro": "A restaurant called a coffee theatre gives you a stage, a curtain and an audience to design with. Using them keeps the campaign work recognisable without a house colour to fall back on.",
+          "image": "images/social-media/nomme/image-13.webp",
+          "alt": "Carousel cover: the Nomme logo centred above a lit gap in heavy stage curtains, headline Make It Nomme, This Weekend's Feature, swipe prompt below",
+          "h3": "A curtain, and a reason to swipe",
+          "body": [
+            "The weekend feature opens on a parted curtain with the light behind it, and the sub-line borrows theatre language — **This Weekend's Feature**, not This Weekend's Offer.",
+            "The **SWIPE** prompt sits at the foot of the frame. It marks the cover as the first card of a carousel, so the format is legible before anyone reads the headline."
+          ]
+        },
+        {
+          "type": "pair",
+          "heading": "Every dish is named and itemised",
+          "intro": "The most repeated decision across the set is informational: a food post says what the dish is and what is in it. It holds whether the plate is a Hyderabadi fry or a French entremet.",
+          "images": [
+            {
+              "src": "images/social-media/nomme/image-71.webp",
+              "alt": "Gurda Fry post — dish name in heavy uppercase with its full ingredient list set underneath, address bar along the bottom"
+            },
+            {
+              "src": "images/social-media/nomme/image-37.webp",
+              "alt": "Christmas patisserie post — four entremets on black plates, each labelled with a leader line giving its French name and English translation"
+            }
+          ],
+          "caption": "Two ways of doing the same job. **Gurda Fry** puts the ingredient list directly under the dish name, so the post reads like a menu entry. The Christmas plate uses **leader lines** instead, naming each entremet in French with the English in brackets — four items in one frame without a caption to explain them. Both leave the photograph uncovered."
+        },
+        {
+          "type": "split",
+          "reverse": true,
+          "heading": "One lockup, recoloured to sit on the photograph",
+          "image": "images/social-media/nomme/image-60.webp",
+          "alt": "Post showing a man holding a cup in front of the Nomme counter — copper coffee silos above a deep navy bar — with the logo in green at top left",
+          "h3": "The mark moves, the layout does not",
+          "body": [
+            "The logo appears in **brown, cream, white and green** across the set. Which one is used follows the photograph underneath it rather than a fixed brand rule.",
+            "Here the counter shot already carries copper and navy, so the mark goes green and sits top-left in the clear area. The headline keeps its place at the lower left in the same bold italic used across the campaign pieces.",
+            "That is what makes the grid read as one account when the photography ranges from a lit interior to a plated dessert to a festive tabletop."
+          ]
+        },
+        {
+          "type": "figure",
+          "heading": "Campaign work that stays inside the metaphor",
+          "intro": "Seasonal posts could have defaulted to snowflakes and a discount. Instead they extend the theatre idea — which keeps the seasonal set tied to the restaurant rather than to the season.",
+          "image": "images/social-media/nomme/image-82.webp",
+          "alt": "Winter campaign post — a penguin standing on the Nomme counter holding a paper ticket reading India's first coffee theatre, with the headline Traveled 8040 Miles Just For The Show",
+          "caption": "The winter piece puts a penguin on the bar holding a ticket. The ticket carries the brand's own positioning line, **India's first coffee theatre**, and the headline finishes the joke — *traveled 8040 miles just for the show*. The number is doing the work the type is doing: the frame is mostly one enormous numeral, readable at feed size."
+        },
+        {
+          "type": "strip",
+          "heading": "Announcements carry the practical information",
+          "intro": "Opening and location pieces are the ones a customer acts on, so they end with everything needed to act.",
+          "images": [
+            {
+              "src": "images/social-media/nomme/image-4.webp",
+              "alt": "Newly Opened announcement — patisserie on a cake stand, with a QR code, phone number and Banjara Hills Road No 2 address along the bottom"
+            },
+            {
+              "src": "images/social-media/nomme/image-1.webp",
+              "alt": "Co-branded piece pairing the Nomme lockup with Gourmet Baklava, over a deep green ground, with a phone number in a bar at the foot"
+            },
+            {
+              "src": "images/social-media/nomme/image-92.webp",
+              "alt": "Limited edition Iftar box post — a row of five partner logos across the top, the box photographed with its contents, four ticked items and two phone numbers"
+            }
+          ],
+          "caption": "The opening post ends in a footer bar: a **QR code labelled Scan for Location**, the phone number, and the street address. The middle piece is a co-branded lockup — Nomme above **Gourmet Baklava**, separated by a rule so neither mark competes. The third runs a **five-logo partner bar** for an airport Iftar box and asks the question in the local register — *Items kya kya hain?* — then answers it with four ticked lines and a price. On the first two the logo still reads *Kitchen & Coffee Lounge*, the earlier version of the name."
+        },
+        {
+          "type": "figure",
+          "heading": "A story built to carry coverage",
+          "image": "images/social-media/nomme/image-101.webp",
+          "alt": "Vertical story designed as a newspaper page, with a masthead reading The Siasat Daily, a headline about Hyderabad's haleem scene, and a screenshot of the Nomme haleem post set into the page",
+          "caption": "A 9:16 story template that sets press coverage as a **newspaper page** — masthead, headline, body column — with the Instagram post dropped in as the picture. Worth noting the post inside it: the haleem carries the same leader lines as the Christmas plate, naming *potla mutton, pure cow ghee, premium dry fruits* and an *8 hours slow cooked* label. The same system, a different cuisine."
+        },
+        {
+          "type": "split",
+          "heading": "When the post has to carry a whole menu",
+          "intro": "Not every piece can lead with a photograph. The New Year set had to fit a full festive menu into one 4:5 frame and still be readable on a phone.",
+          "image": "images/social-media/nomme/image-46.webp",
+          "alt": "New Year menu poster — two columns of dishes grouped under Salads, Small Plates, Soups, Main Course and Dessert Studio, with a price badge top right and a reservation number at the foot",
+          "h3": "Two columns, and the conventions people already read",
+          "body": [
+            "Around fifty dishes are set in two columns under running heads, so the eye scans category first and dish second rather than reading a list top to bottom.",
+            "Inside each category the menu splits **vegetarian and non-vegetarian** and marks every line with the green and brown dots Indian menus already use. Nobody has to be taught how to read it.",
+            "The commercial detail is kept out of the type: a price badge sits top right carrying the per-person rate and the pre-book condition, and the reservation number closes the frame."
+          ]
+        },
+        {
+          "type": "delivered",
+          "heading": "What was delivered",
+          "intro": "Counted from the artwork in the collection. Grouped by the frame each piece was built for, which is the part that can be counted rather than characterised.",
+          "items": [
+            [
+              "65",
+              "4:5 feed posts — the everyday menu, offer and seasonal plates"
+            ],
+            [
+              "31",
+              "Other portrait frames — carousel covers and taller campaign pieces"
+            ],
+            [
+              "5",
+              "9:16 stories, including the press-clipping template"
+            ],
+            [
+              "3",
+              "Square and landscape pieces"
+            ]
+          ],
+          "id": "delivered"
+        },
+        {
+          "type": "gallery",
+          "heading": "A wider look at the set",
+          "intro": "Twelve pieces across the formats. Open any one for the full-size artwork, or go through to the complete collection.",
+          "images": [
+            {
+              "src": "images/social-media/nomme/image-4.webp",
+              "alt": "Nomme newly opened announcement with patisserie selection"
+            },
+            {
+              "src": "images/social-media/nomme/image-13.webp",
+              "alt": "Nomme Make It Nomme carousel cover with stage curtain"
+            },
+            {
+              "src": "images/social-media/nomme/image-27.webp",
+              "alt": "Nomme indulgent hot chocolate post with festive table setting"
+            },
+            {
+              "src": "images/social-media/nomme/image-37.webp",
+              "alt": "Nomme Christmas entremets post with leader-line labels"
+            },
+            {
+              "src": "images/social-media/nomme/image-60.webp",
+              "alt": "Nomme thank you Hyderabad post shot at the counter"
+            },
+            {
+              "src": "images/social-media/nomme/image-46.webp",
+              "alt": "Nomme New Year menu poster with two columns of dishes"
+            },
+            {
+              "src": "images/social-media/nomme/image-71.webp",
+              "alt": "Nomme Gurda Fry menu post with ingredient list"
+            },
+            {
+              "src": "images/social-media/nomme/image-82.webp",
+              "alt": "Nomme winter campaign post with penguin and ticket"
+            },
+            {
+              "src": "images/social-media/nomme/image-92.webp",
+              "alt": "Nomme Instagram design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/nomme/image-99.webp",
+              "alt": "Nomme story — line-drawn diners overlaid on a photograph of noodles, headline every strand tells a story"
+            },
+            {
+              "src": "images/social-media/nomme/image-101.webp",
+              "alt": "Nomme press-clipping story template"
+            },
+            {
+              "src": "images/social-media/nomme/image-1.webp",
+              "alt": "Nomme and Gourmet Baklava co-branded announcement"
+            }
+          ],
+          "count": "12 of 104 shown",
+          "link": {
+            "href": "social-media/social-nomme.html",
+            "label": "View the complete Nomme social media collection"
+          }
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "social-media/social-nomme.html",
+              "label": "Complete Nomme social media collection",
+              "note": "104 pieces"
+            },
+            {
+              "href": "meta-ads/meta-nomme.html",
+              "label": "Nomme paid social creative",
+              "note": "Meta ads"
+            },
+            {
+              "href": "social-media.html",
+              "label": "Other social media clients",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Need a consistent visual identity for your restaurant?",
+        "text": "If you have good food photography and no system holding it together, that is usually the gap worth closing first. Tell me what you serve and where, and I will tell you what I would make.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "dub.html",
+          "image": "images/thumbnail/social-media/dub.webp",
+          "alt": "Dravida Utkala Banga social media design",
+          "title": "Dravida Utkala Banga",
+          "note": "Odishan and Bengali restaurant, Hyderabad"
+        },
+        {
+          "href": "pista.html",
+          "image": "images/thumbnail/social-media/pistahouse.webp",
+          "alt": "Pista House social media design",
+          "title": "Pista House",
+          "note": "Hyderabadi haleem and biryani institution"
+        }
+      ]
+    },
+    {
+      "slug": "dub",
+      "shortName": "Dravida Utkala Banga",
+      "clientSuffix": "Multi-cuisine food hub, Manikonda",
+      "kind": "Social media design",
+      "collectionHref": "social-media.html",
+      "collectionLabel": "Social Media",
+      "summary": "Instagram design for a Hyderabad restaurant serving two regional traditions at once — Odia and Bengali — where the creative has to say which is which.",
+      "role": {
+        "did": "Social media design and campaign artwork",
+        "forWhat": "Feed posts, festival campaigns and stories · 38 pieces"
+      },
+      "openImage": "images/social-media/dub/image-02.webp",
+      "openAlt": "Pakhala Dibasa festival post — an Odia thali shot from above inside a carved temple arch on a deep red ground",
+      "openLinks": [
+        {
+          "href": "social-media/social-dub.html",
+          "label": "See all 38 pieces"
+        },
+        {
+          "href": "#delivered",
+          "label": "What was delivered"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Dravida Utkala Banga"
+        ],
+        [
+          "Where",
+          "Manikonda, Hyderabad"
+        ],
+        [
+          "Platform",
+          "Instagram"
+        ],
+        [
+          "Formats",
+          "4:5 and 3:4 feed, festival campaigns"
+        ],
+        [
+          "Pieces",
+          "38 in the collection"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "A restaurant named after three regions — **Dravida, Utkala, Banga** — has a harder job than most: a customer needs to know which tradition a dish belongs to before they can want it. That single problem shapes most of the decisions on this account."
+        },
+        {
+          "type": "split",
+          "heading": "The calendar is the content plan",
+          "intro": "Rather than generic offer posts, the feed runs on the festivals its customers already keep — which is also when people go looking for food from home.",
+          "image": "images/social-media/dub/image-02.webp",
+          "alt": "Pakhala Dibasa post — thali photographed from directly overhead, framed by a carved arch, with the dates March 20 to 22 in a pill and the line Tradition served right",
+          "h3": "A carved arch, and a date you can act on",
+          "body": [
+            "The **Pakhala Dibasa** piece is built for the Odia rice festival and carries the dates in a pill under the title, so the post doubles as a notice.",
+            "The frame is a carved temple arch in the Kalinga idiom, drawn in relief around a deep red ground. It gives the festival set a recognisable shape without needing the logo to grow.",
+            "The thali is shot from directly overhead and centred inside the arch, which is the only way to read twelve small bowls at feed size."
+          ]
+        },
+        {
+          "type": "figure",
+          "heading": "Naming the region, not just the dish",
+          "image": "images/social-media/dub/image-14.webp",
+          "alt": "Lunch post showing a copper handi of Kolkata-style chicken biryani and an Odia veg thali, each labelled with a leader line, above a location line reading Dravida Utkala Banga, Manikonda",
+          "caption": "Two dishes, two leader lines: **Kolkata Style Chicken Biryani** and **Odia Veg Thali**. Labelling the tradition rather than only the dish is the whole point for a kitchen that runs both, and it lets one frame carry two menus. The headline sets the register — *Lunch is not a Meal, It’s a ritual* — and the address closes the frame."
+        },
+        {
+          "type": "figure",
+          "heading": "Seasonal work built as a composite",
+          "image": "images/social-media/dub/image-06.webp",
+          "alt": "Winter campaign — the real Dravida Utkala Banga shopfront composited into a snowbound mountain pass, with a penguin looking towards it and the line In Search Of Something Terrific",
+          "caption": "The winter piece lifts the restaurant’s **real shopfront**, signage and all, and sets it into a snowbound pass. It is a montage rather than a photograph of a place — the storefront is theirs, the mountain is not — and it works because the sign stays legible at the centre of the frame.",
+          "simulated": true
+        },
+        {
+          "type": "delivered",
+          "id": "delivered",
+          "heading": "What was delivered",
+          "intro": "Counted from the artwork in the collection, grouped by the frame each piece was built for.",
+          "items": [
+            [
+              "20",
+              "3:4 feed posts — festivals, menus and signature dishes"
+            ],
+            [
+              "15",
+              "4:5 posts, including the campaign composites"
+            ],
+            [
+              "3",
+              "A square piece, a story and one taller frame"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "A wider look at the set",
+          "intro": "Open any piece for the full-size artwork, or go through to the complete collection.",
+          "images": [
+            {
+              "src": "images/social-media/dub/image-02.webp",
+              "alt": "DUB Pakhala Dibasa festival post"
+            },
+            {
+              "src": "images/social-media/dub/image-06.webp",
+              "alt": "DUB winter campaign composite"
+            },
+            {
+              "src": "images/social-media/dub/image-14.webp",
+              "alt": "DUB lunch post with labelled biryani and thali"
+            },
+            {
+              "src": "images/social-media/dub/image-03.webp",
+              "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/dub/image-08.webp",
+              "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/dub/image-12.webp",
+              "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/dub/image-20.webp",
+              "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/dub/image-10.webp",
+              "alt": "Dravida Utkala Banga Instagram design by Himanshu Narwaria"
+            }
+          ],
+          "count": "8 of 38 shown",
+          "link": {
+            "href": "social-media/social-dub.html",
+            "label": "View the complete Dravida Utkala Banga collection"
+          }
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "social-media/social-dub.html",
+              "label": "Complete Dravida Utkala Banga collection",
+              "note": "38 pieces"
+            },
+            {
+              "href": "meta-ads/meta-dub.html",
+              "label": "Dravida Utkala Banga paid social creative",
+              "note": "Meta ads"
+            },
+            {
+              "href": "social-media.html",
+              "label": "Other social media clients",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Serving a regional cuisine people have to be introduced to?",
+        "text": "Food that needs explaining is a design problem before it is a marketing one. Tell me what is on the menu and who you are cooking it for.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nomme.html",
+          "image": "images/thumbnail/social-media/nomme.webp",
+          "alt": "Nomme social media design",
+          "title": "Nomme",
+          "note": "Coffee theatre and patisserie, Hyderabad"
+        },
+        {
+          "href": "pista.html",
+          "image": "images/thumbnail/social-media/pistahouse.webp",
+          "alt": "Pista House social media design",
+          "title": "Pista House",
+          "note": "Hyderabadi haleem and biryani institution"
+        }
+      ]
+    },
+    {
+      "slug": "pista",
+      "shortName": "Pista House",
+      "clientSuffix": "Hyderabadi haleem and bakery, est. 1997",
+      "kind": "Social media design",
+      "collectionHref": "social-media.html",
+      "collectionLabel": "Social Media",
+      "summary": "Social media design for a Hyderabadi institution whose product already travels in a printed retail tub — so the creative treats the pack, not a plated dish, as the hero.",
+      "role": {
+        "did": "Social media design and festive campaign artwork",
+        "forWhat": "Instagram and Facebook · 126 pieces"
+      },
+      "openImage": "images/social-media/pista-house/image-19.webp",
+      "openAlt": "Ramadan post — the Pista House haleem retail tub lit between two lanterns on a dark damask ground, under the line A Legacy of 25 Years",
+      "openLinks": [
+        {
+          "href": "social-media/social-pista-house.html",
+          "label": "See all 126 pieces"
+        },
+        {
+          "href": "#delivered",
+          "label": "What was delivered"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Pista House"
+        ],
+        [
+          "Established",
+          "1997, per the brand’s own artwork"
+        ],
+        [
+          "Platforms",
+          "Instagram, Facebook"
+        ],
+        [
+          "Scope",
+          "Festive campaigns, product and heritage posts"
+        ],
+        [
+          "Pieces",
+          "126 in the collection"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "Pista House sells haleem in a sealed, printed tub that reaches five countries. The pack is the product experience, so the design problem is not styling a plate — it is **making a retail tub look like an occasion**."
+        },
+        {
+          "type": "split",
+          "heading": "Heritage is part of the furniture",
+          "intro": "Every piece carries the same proof block. It is the brand’s own claim, set once and reused, rather than a line rewritten for each post.",
+          "image": "images/social-media/pista-house/image-19.webp",
+          "alt": "Ramadan post — logo badge above the line A Legacy of 25 Years and a list reading India, USA, UAE, Oman, Kuwait, with the haleem tub lit between two hanging lanterns",
+          "h3": "The badge, the years, the countries",
+          "body": [
+            "Under the logo badge sit two fixed lines: **A Legacy of 25 Years** and the country list — *India · USA · UAE · Oman · Kuwait*. They appear at the same size and position across the set.",
+            "The tub is lit as the subject, label facing front, with its own award and certification print left legible rather than retouched away.",
+            "The Ramadan frame supplies the occasion through lanterns and a damask ground, so the seasonal change happens around the product rather than to it."
+          ]
+        },
+        {
+          "type": "delivered",
+          "id": "delivered",
+          "heading": "What was delivered",
+          "intro": "Counted from the artwork in the collection, grouped by the frame each piece was built for.",
+          "items": [
+            [
+              "104",
+              "4:5 feed posts — festive, product and heritage"
+            ],
+            [
+              "17",
+              "Other portrait and 3:4 formats"
+            ],
+            [
+              "5",
+              "Stories, square and landscape pieces"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "A wider look at the set",
+          "intro": "Open any piece for the full-size artwork, or go through to the complete collection.",
+          "images": [
+            {
+              "src": "images/social-media/pista-house/image-19.webp",
+              "alt": "Pista House Ramadan haleem post"
+            },
+            {
+              "src": "images/social-media/pista-house/image-20.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-21.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-22.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-23.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-24.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-25.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/pista-house/image-26.webp",
+              "alt": "Pista House social media design by Himanshu Narwaria"
+            }
+          ],
+          "count": "8 of 126 shown",
+          "link": {
+            "href": "social-media/social-pista-house.html",
+            "label": "View the complete Pista House collection"
+          }
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "social-media/social-pista-house.html",
+              "label": "Complete Pista House collection",
+              "note": "126 pieces"
+            },
+            {
+              "href": "social-media.html",
+              "label": "Other social media clients",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Selling a packaged product that deserves better than a pack shot?",
+        "text": "If the tub, jar or box is what the customer actually receives, it should be designed for as carefully as the food inside it. Tell me what you make.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nomme.html",
+          "image": "images/thumbnail/social-media/nomme.webp",
+          "alt": "Nomme social media design",
+          "title": "Nomme",
+          "note": "Coffee theatre and patisserie, Hyderabad"
+        },
+        {
+          "href": "dub.html",
+          "image": "images/thumbnail/social-media/dub.webp",
+          "alt": "Dravida Utkala Banga social media design",
+          "title": "Dravida Utkala Banga",
+          "note": "Odia and Bengali kitchen, Hyderabad"
+        }
+      ]
+    },
+    {
+      "slug": "navodayan",
+      "shortName": "Navodayan Academy",
+      "clientSuffix": "IIT-JEE and NEET coaching, Indore",
+      "kind": "Social media and admissions creative",
+      "collectionHref": "social-media.html",
+      "collectionLabel": "Social Media",
+      "summary": "Admissions creative for a coaching institute, aimed at parents — where the proof a family is looking for is a named student, an exam year and a result.",
+      "role": {
+        "did": "Social media design, admission campaigns and ad creative",
+        "forWhat": "Facebook and Instagram · 216 pieces"
+      },
+      "openImage": "images/social-media/navodayan/image-1.webp",
+      "openAlt": "Scholarship post on black — a bilingual headline with yellow highlight bars, a scholarship offer, and three student result cards each showing a name, exam year and outcome",
+      "openLinks": [
+        {
+          "href": "social-media/social-navodayan.html",
+          "label": "See all 216 pieces"
+        },
+        {
+          "href": "#delivered",
+          "label": "What was delivered"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Navodayan Academy"
+        ],
+        [
+          "Where",
+          "Indore"
+        ],
+        [
+          "Platforms",
+          "Facebook, Instagram"
+        ],
+        [
+          "Scope",
+          "Posts, admission campaigns, ad creative"
+        ],
+        [
+          "Pieces",
+          "216 in the collection"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "The audience for a coaching account is mostly parents, reading quickly, in two languages. The system answers that with one palette, one highlight device, and results presented as **named cards** rather than a claim in a headline."
+        },
+        {
+          "type": "split",
+          "heading": "Two languages, one reading order",
+          "intro": "The headline runs in Devanagari and the offer in English, and a single device holds them together.",
+          "image": "images/social-media/navodayan/image-1.webp",
+          "alt": "Scholarship post — Devanagari headline with two phrases highlighted in yellow, the scholarship terms in English below, three student cards with photographs and results, and two phone numbers in a yellow pill",
+          "h3": "Yellow marks what matters, in either script",
+          "body": [
+            "Key phrases sit on **solid yellow bars** in both scripts, so the eye lands on the promise and the qualifying condition whichever language the reader starts in.",
+            "The result cards carry a name badge, the exam and year, and the outcome. Presenting the institute’s claims as attributed, individual cards is more checkable than a single aggregate number in a headline.",
+            "Two phone numbers close every admissions piece in the same yellow pill, because this creative exists to generate a call."
+          ]
+        },
+        {
+          "type": "delivered",
+          "id": "delivered",
+          "heading": "What was delivered",
+          "intro": "Counted from the artwork in the collection, grouped by the frame each piece was built for.",
+          "items": [
+            [
+              "144",
+              "Square feed and ad creative"
+            ],
+            [
+              "35",
+              "9:16 stories"
+            ],
+            [
+              "25",
+              "Portrait feed posts and landscape banners"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "A wider look at the set",
+          "intro": "Open any piece for the full-size artwork, or go through to the complete collection.",
+          "images": [
+            {
+              "src": "images/social-media/navodayan/image-1.webp",
+              "alt": "Navodayan Academy scholarship post with student result cards"
+            },
+            {
+              "src": "images/social-media/navodayan/image-4.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-6.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-8.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-46.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-93.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-150.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/navodayan/image-188.webp",
+              "alt": "Navodayan Academy social media design by Himanshu Narwaria"
+            }
+          ],
+          "count": "8 of 216 shown",
+          "link": {
+            "href": "social-media/social-navodayan.html",
+            "label": "View the complete Navodayan Academy collection"
+          }
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "social-media/social-navodayan.html",
+              "label": "Complete Navodayan Academy collection",
+              "note": "216 pieces"
+            },
+            {
+              "href": "social-media.html",
+              "label": "Other social media clients",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Running admissions creative that has to earn a phone call?",
+        "text": "Education marketing lives or dies on whether a parent can scan it in three seconds and find the number. Tell me what you teach and where.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "tradejini.html",
+          "image": "images/thumbnail/social-media/tradeJini.webp",
+          "alt": "TradeJini social media design",
+          "title": "TradeJini",
+          "note": "Trading platform, market explainers"
+        },
+        {
+          "href": "nomme.html",
+          "image": "images/thumbnail/social-media/nomme.webp",
+          "alt": "Nomme social media design",
+          "title": "Nomme",
+          "note": "Coffee theatre and patisserie, Hyderabad"
+        }
+      ]
+    },
+    {
+      "slug": "tradejini",
+      "shortName": "TradeJini",
+      "clientSuffix": "Stockbroking and the CubePlus platform",
+      "kind": "Financial social media design",
+      "collectionHref": "social-media.html",
+      "collectionLabel": "Social Media",
+      "summary": "Market-explainer creative for a stockbroker — the kind of post that has to make a corporate action legible to a retail investor without a chart.",
+      "role": {
+        "did": "Social media design, market explainers and platform UI showcases",
+        "forWhat": "LinkedIn and feed formats · 109 pieces"
+      },
+      "openImage": "images/social-media/tradejini/image-1.webp",
+      "openAlt": "Carousel cover explaining a Nestle India stock split — the price change in a green pill with arrows pointing to a one-line explanation, over a shelf of the company’s products",
+      "openLinks": [
+        {
+          "href": "social-media/social-tradejini.html",
+          "label": "See all 109 pieces"
+        },
+        {
+          "href": "#delivered",
+          "label": "What was delivered"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "TradeJini"
+        ],
+        [
+          "Sector",
+          "Finance and trading"
+        ],
+        [
+          "Platform",
+          "LinkedIn, per the collection page"
+        ],
+        [
+          "Scope",
+          "Market insight posts, platform UI, investor education"
+        ],
+        [
+          "Pieces",
+          "109 in the collection"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "A stock split is an abstraction. The approach on this account is to **show the company instead of the security** — the products a reader already buys — and let the numbers do the surprising."
+        },
+        {
+          "type": "split",
+          "heading": "Explain the event with something the reader owns",
+          "intro": "The Nestlé India split could have been a candlestick chart. It is a shelf of Maggi packets instead.",
+          "image": "images/social-media/tradejini/image-1.webp",
+          "alt": "Carousel cover — the Nestle wordmark above a green pill reading twenty-four thousand rupees to two thousand four hundred, two hand-drawn arrows pointing at a one-line explanation, with a row of the company products along the foot",
+          "h3": "The number first, the mechanism second",
+          "body": [
+            "The headline is the price change on its own — **₹24000 to ₹2400** — set in a green pill so it reads before anything else at feed size.",
+            "Two hand-drawn arrows connect that number to the single line that explains it: *Nestle India announces first-ever stock split in the ratio 1:10*. One sentence, no jargon stack.",
+            "A **Swipe** marker sits on the right edge, so the cover announces that the detail continues in the cards behind it."
+          ]
+        },
+        {
+          "type": "delivered",
+          "id": "delivered",
+          "heading": "What was delivered",
+          "intro": "Counted from the artwork in the collection, grouped by the frame each piece was built for.",
+          "items": [
+            [
+              "90",
+              "Square posts — market events, explainers, platform UI"
+            ],
+            [
+              "14",
+              "4:5 feed posts"
+            ],
+            [
+              "5",
+              "Landscape pieces"
+            ]
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "A wider look at the set",
+          "intro": "Open any piece for the full-size artwork, or go through to the complete collection.",
+          "images": [
+            {
+              "src": "images/social-media/tradejini/image-1.webp",
+              "alt": "TradeJini stock split explainer carousel cover"
+            },
+            {
+              "src": "images/social-media/tradejini/image-2.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-3.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-4.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-5.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-6.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-7.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            },
+            {
+              "src": "images/social-media/tradejini/image-8.webp",
+              "alt": "TradeJini social media design by Himanshu Narwaria"
+            }
+          ],
+          "count": "8 of 109 shown",
+          "link": {
+            "href": "social-media/social-tradejini.html",
+            "label": "View the complete TradeJini collection"
+          }
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "social-media/social-tradejini.html",
+              "label": "Complete TradeJini collection",
+              "note": "109 pieces"
+            },
+            {
+              "href": "social-media.html",
+              "label": "Other social media clients",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Explaining something financial to people who are not in finance?",
+        "text": "Most of this work is deciding what to leave out. If you have a product or a market story that keeps getting explained badly, tell me about it.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "navodayan.html",
+          "image": "images/social-media/navodayan/image-1.webp",
+          "alt": "Navodayan Academy scholarship post",
+          "title": "Navodayan Academy",
+          "note": "IIT-JEE and NEET coaching, Indore"
+        },
+        {
+          "href": "nafume.html",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME storefront homepage",
+          "title": "NAFUME",
+          "note": "D2C perfume storefront, designed and built"
+        }
+      ]
+    },
+    {
+      "slug": "nafume",
+      "shortName": "NAFUME",
+      "clientSuffix": "D2C perfume storefront",
+      "kind": "Website — designed and built",
+      "collectionHref": "websites.html",
+      "collectionLabel": "Websites",
+      "summary": "A storefront for an Indian perfume brand, where the design has to do the convincing because the customer cannot smell anything. Designed, built and deployed by me.",
+      "role": {
+        "did": "Design, front-end build, copy, SEO and deployment",
+        "forWhat": "Custom storefront · cart · WhatsApp order confirmation"
+      },
+      "openImage": "images/web/nafume-hd.png",
+      "openAlt": "NAFUME homepage — a full-bleed fragrance photograph with the product name and a single call to action",
+      "openLinks": [
+        {
+          "href": "https://www.nafume.com/",
+          "label": "Visit the live website"
+        },
+        {
+          "href": "#screens",
+          "label": "See the screens"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "NAFUME"
+        ],
+        [
+          "Sector",
+          "D2C e-commerce"
+        ],
+        [
+          "My role",
+          "Design through deployment"
+        ],
+        [
+          "Order flow",
+          "Cart, confirmed over WhatsApp"
+        ],
+        [
+          "Status",
+          "Live"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "Perfume is the hardest thing to sell online, because the one thing that sells it cannot be transmitted. The store leans on **photography, pace and restraint** instead, and closes orders the way Indian D2C customers actually buy — confirmed on WhatsApp rather than through an anonymous checkout."
+        },
+        {
+          "type": "screens",
+          "id": "screens",
+          "heading": "The storefront, as it ships",
+          "intro": "Screens from the live site. Nothing here is a mockup.",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME homepage — full-width fragrance photography with minimal type over it",
+          "caption": "The homepage gives the photograph the whole frame and keeps type to a name and one action. **Photography does the selling**, so nothing competes with it.",
+          "side": {
+            "src": "images/web/nafume-mobile.webp",
+            "alt": "NAFUME storefront on a phone — product image, price and an add-to-cart button within thumb reach",
+            "caption": "The phone layout puts price and the buy action within thumb reach."
+          }
+        },
+        {
+          "type": "figure",
+          "heading": "The product grid",
+          "image": "images/web/nafume-products-hd.png",
+          "alt": "NAFUME product grid — five fragrances shown at equal size with names, ratings, prices and an add-to-cart control on each",
+          "caption": "Five signature fragrances at equal weight — no hero product, no ranking. Each card carries **name, rating, price and one control**, which is everything needed to choose without opening a detail page."
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "https://www.nafume.com/",
+              "label": "nafume.com",
+              "note": "Live site"
+            },
+            {
+              "href": "websites.html",
+              "label": "Other websites",
+              "note": "Collection"
+            },
+            {
+              "href": "web-development.html",
+              "label": "How I work on builds",
+              "note": "Service"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Selling something online that people normally buy in person?",
+        "text": "That gap is where most of the design work is. Tell me what you sell and how customers currently decide, and I will tell you what I would build.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "pankhuri.html",
+          "image": "images/web/pankhuri-hd.png",
+          "alt": "Pankhuri restaurant website homepage",
+          "title": "Pankhuri",
+          "note": "Restaurant site built around the menu"
+        },
+        {
+          "href": "padma-shree-travels.html",
+          "image": "images/web/padma-shree-travels-hd.png",
+          "alt": "Padma Shree Travels homepage",
+          "title": "Padma Shree Travels",
+          "note": "Taxi booking without an app"
+        }
+      ]
+    },
+    {
+      "slug": "xavik-labs",
+      "shortName": "Xavik Labs",
+      "clientSuffix": "Studio website — my own company",
+      "kind": "Website — designed and built",
+      "collectionHref": "websites.html",
+      "collectionLabel": "Websites",
+      "summary": "The website for the studio I co-founded, built to explain a three-part structure — media, technology, design — without making a visitor read an org chart.",
+      "role": {
+        "did": "Co-founder. Identity and front-end build",
+        "forWhat": "Next.js · design system · dark interface"
+      },
+      "openImage": "images/web/xavik-labs-hd.png",
+      "openAlt": "Xavik Labs homepage — a dark hero built from a shifting pixel field with the studio name over it",
+      "openLinks": [
+        {
+          "href": "https://xaviklabs.com/",
+          "label": "Visit the live website"
+        },
+        {
+          "href": "#screens",
+          "label": "See the screens"
+        }
+      ],
+      "facts": [
+        [
+          "Company",
+          "Xavik Labs"
+        ],
+        [
+          "My role",
+          "Co-founder · design and development"
+        ],
+        [
+          "Build",
+          "Next.js"
+        ],
+        [
+          "Interface",
+          "Dark, with a shared design system"
+        ],
+        [
+          "Status",
+          "Live"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "As co-founder I help shape the studio’s operations, execution and direction. For the site itself the brief was narrow: explain that the studio runs as **three connected areas**, show the work, and make starting a project easy."
+        },
+        {
+          "type": "screens",
+          "id": "screens",
+          "heading": "The site, as it ships",
+          "intro": "Screens from the live build.",
+          "image": "images/web/xavik-labs-hd.png",
+          "alt": "Xavik Labs homepage — dark pixel-field hero with the studio name and navigation",
+          "caption": "The hero is atmosphere doing positioning work: a dark, moving field that says *media and technology studio* before a single line of copy has to.",
+          "side": {
+            "src": "images/web/xavik-mobile.webp",
+            "alt": "Xavik Labs on a phone — the dark hero and navigation holding their proportions on a small screen",
+            "caption": "The atmosphere survives the small screen rather than being swapped for a flat colour."
+          }
+        },
+        {
+          "type": "figure",
+          "heading": "Three labs, one system",
+          "image": "images/web/xavik-inner-hd.png",
+          "alt": "Xavik Labs inner section — the three practice areas presented in one consistent layout",
+          "caption": "The three areas share a single section pattern, so the difference between them reads as **content rather than decoration**. One system, repeated, is what makes a small studio look coherent."
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "https://xaviklabs.com/",
+              "label": "xaviklabs.com",
+              "note": "Live site"
+            },
+            {
+              "href": "https://xaviklabs.com/team",
+              "label": "The Xavik Labs team page",
+              "note": "My role"
+            },
+            {
+              "href": "websites.html",
+              "label": "Other websites",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Need a site that explains how your company is actually organised?",
+        "text": "Structure is usually the hard part, not the styling. If your offer keeps needing a paragraph to explain, that is a layout problem worth solving.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nafume.html",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME storefront homepage",
+          "title": "NAFUME",
+          "note": "D2C perfume storefront"
+        },
+        {
+          "href": "padma-shree-travels.html",
+          "image": "images/web/padma-shree-travels-hd.png",
+          "alt": "Padma Shree Travels homepage",
+          "title": "Padma Shree Travels",
+          "note": "Taxi booking without an app"
+        }
+      ]
+    },
+    {
+      "slug": "padma-shree-travels",
+      "shortName": "Padma Shree Travels",
+      "clientSuffix": "Private AC cabs, Agra",
+      "kind": "Website — designed and built",
+      "collectionHref": "websites.html",
+      "collectionLabel": "Websites",
+      "summary": "A taxi operator whose entire business ran on phone calls. The site had to be findable for the exact routes people search, quotable at a glance, and bookable without an app.",
+      "role": {
+        "did": "Design, front-end build, route content and deployment",
+        "forWhat": "HTML/CSS/JS · Netlify Functions · Razorpay"
+      },
+      "openImage": "images/web/padma-shree-travels-hd.png",
+      "openAlt": "Padma Shree Travels homepage — fixed-fare Agra taxi service with route headlines and a booking panel",
+      "openLinks": [
+        {
+          "href": "https://padmashreetravels.in/",
+          "label": "Visit the live website"
+        },
+        {
+          "href": "#screens",
+          "label": "See the screens"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Padma Shree Travels"
+        ],
+        [
+          "Where",
+          "Agra"
+        ],
+        [
+          "My role",
+          "Design through deployment"
+        ],
+        [
+          "Build",
+          "HTML/CSS/JS · Netlify Functions · Razorpay"
+        ],
+        [
+          "Status",
+          "Live"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "Padma Shree Travels runs private AC cabs out of Agra — pilgrimage circuits, Taj sightseeing, outstation routes — and all of it lived on phone calls. A tourist planning from another city had no way to find them, check a fare, or book. The brief, set with the owner: **earn trust in ten seconds, get found for the exact routes people search, and take a booking without forcing an app install.**"
+        },
+        {
+          "type": "screens",
+          "id": "screens",
+          "heading": "The site, as it ships",
+          "intro": "Screens from the live build.",
+          "image": "images/web/padma-shree-travels-hd.png",
+          "alt": "Padma Shree Travels homepage — fixed-fare headline for Agra cabs with route options and figures",
+          "caption": "The homepage leads with the thing a stranger needs first: **fixed fares, named routes, and numbers on the page** rather than behind an enquiry form."
+        },
+        {
+          "type": "figure",
+          "heading": "Booking without an app, or an advance",
+          "image": "images/web/pst-booking-hd.png",
+          "alt": "Padma Shree Travels booking page — round-trip and one-way fare widget with vehicle options",
+          "caption": "Round trip or one way, vehicle, fare — then a booking. **No app, no account, no advance payment**, because none of those are things a first-time visitor will do for a cab in a city they have not arrived in yet."
+        },
+        {
+          "type": "figure",
+          "heading": "A page per route, because that is what people search",
+          "image": "images/web/pst-route-hd.png",
+          "alt": "One of the Padma Shree Travels route pages, laid out with the route, fare and inclusions",
+          "caption": "One of **27 route pages**. Each covers a real journey the operator runs, so the site can answer the search someone actually types instead of a generic taxi query."
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "https://padmashreetravels.in/",
+              "label": "padmashreetravels.in",
+              "note": "Live site"
+            },
+            {
+              "href": "websites.html",
+              "label": "Other websites",
+              "note": "Collection"
+            },
+            {
+              "href": "web-development.html",
+              "label": "How I work on builds",
+              "note": "Service"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Running a business that still lives on phone calls?",
+        "text": "A site does not have to replace the phone. It has to answer the questions people ask before they are willing to use it. Tell me what you get asked most.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "pankhuri.html",
+          "image": "images/web/pankhuri-hd.png",
+          "alt": "Pankhuri restaurant website homepage",
+          "title": "Pankhuri",
+          "note": "Restaurant site built around the menu"
+        },
+        {
+          "href": "nafume.html",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME storefront homepage",
+          "title": "NAFUME",
+          "note": "D2C perfume storefront"
+        }
+      ]
+    },
+    {
+      "slug": "pankhuri",
+      "shortName": "Pankhuri",
+      "clientSuffix": "Pure-vegetarian family restaurant, Agra",
+      "kind": "Website — designed and built",
+      "collectionHref": "websites.html",
+      "collectionLabel": "Websites",
+      "summary": "A restaurant site built around the two things people actually arrive for — the menu, and a way to order — including whether the kitchen is open right now.",
+      "role": {
+        "did": "Design, front-end build and deployment",
+        "forWhat": "Custom build · order flow · live open/closed status"
+      },
+      "openImage": "images/web/pankhuri-hd.png",
+      "openAlt": "Pankhuri homepage — emerald and gold restaurant site with a live open status indicator",
+      "openLinks": [
+        {
+          "href": "https://pankhuri-mu.vercel.app/",
+          "label": "Visit the live website"
+        },
+        {
+          "href": "#screens",
+          "label": "See the screens"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Pankhuri"
+        ],
+        [
+          "Where",
+          "Hotel Moti Palace, MG Road, Agra"
+        ],
+        [
+          "My role",
+          "Design through deployment"
+        ],
+        [
+          "Features",
+          "Order flow, live open status, WhatsApp and Zomato routes"
+        ],
+        [
+          "Status",
+          "Live"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "Pankhuri is a 100% pure-vegetarian family restaurant inside Hotel Moti Palace on MG Road, Agra. Restaurant sites usually bury the menu and the order button. This one is built around appetite: **menu categories lead, every screen offers a next step**, and the site knows when the kitchen is open."
+        },
+        {
+          "type": "screens",
+          "id": "screens",
+          "heading": "The site, as it ships",
+          "intro": "Screens from the live build.",
+          "image": "images/web/pankhuri-hd.png",
+          "alt": "Pankhuri homepage — emerald and gold with the restaurant promise and a live open status",
+          "caption": "The homepage sets the promise in the restaurant’s own words — *Rooted in warmth. Served with grace.* — and carries a **live open/closed indicator**, so the first question a hungry visitor has is answered before they scroll.",
+          "side": {
+            "src": "images/web/pankhuri-mobile.webp",
+            "alt": "Pankhuri on a phone — ordering and booking actions stacked within thumb reach",
+            "caption": "Phone-first ordering and booking: build an order, ask on WhatsApp, call to book, or order on Zomato."
+          }
+        },
+        {
+          "type": "figure",
+          "heading": "Menu first, photographed",
+          "image": "images/web/pankhuri-menu.webp",
+          "alt": "Pankhuri menu section — six categories presented as photographed cards",
+          "caption": "Six categories, each led by a photograph rather than a text link. For a family restaurant the menu **is** the marketing, so it gets the space and the pictures."
+        },
+        {
+          "type": "links",
+          "heading": "Look closer",
+          "items": [
+            {
+              "href": "https://pankhuri-mu.vercel.app/",
+              "label": "The live Pankhuri site",
+              "note": "Live site"
+            },
+            {
+              "href": "websites.html",
+              "label": "Other websites",
+              "note": "Collection"
+            },
+            {
+              "href": "nomme.html",
+              "label": "Restaurant social media design",
+              "note": "Related work"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Need a restaurant site people can actually order from?",
+        "text": "Menu, hours, and one obvious way to order covers most of it. Tell me where you are and how people currently reach you.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nomme.html",
+          "image": "images/thumbnail/social-media/nomme.webp",
+          "alt": "Nomme social media design",
+          "title": "Nomme",
+          "note": "Restaurant social media design"
+        },
+        {
+          "href": "padma-shree-travels.html",
+          "image": "images/web/padma-shree-travels-hd.png",
+          "alt": "Padma Shree Travels homepage",
+          "title": "Padma Shree Travels",
+          "note": "Taxi booking without an app"
+        }
+      ]
+    },
+    {
+      "slug": "upsc-quiz-app",
+      "shortName": "UPSC Quiz App",
+      "clientSuffix": "Self-initiated product, in development",
+      "kind": "Product design — in progress",
+      "collectionHref": "websites.html",
+      "collectionLabel": "Websites",
+      "summary": "A practice app for UPSC aspirants, still being built. There are no product screens to show yet, so this page says what it is and nothing more.",
+      "role": {
+        "did": "Product design and build",
+        "forWhat": "Self-initiated · in development"
+      },
+      "openImage": "images/hero/05.jpg",
+      "openAlt": "Himanshu Narwaria at a chessboard, considering the next move",
+      "openLinks": [
+        {
+          "href": "index.html#work",
+          "label": "See finished work instead"
+        }
+      ],
+      "facts": [
+        [
+          "Project",
+          "UPSC Quiz App"
+        ],
+        [
+          "Type",
+          "Self-initiated"
+        ],
+        [
+          "My role",
+          "Product design and build"
+        ],
+        [
+          "Status",
+          "In development"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "UPSC preparation is a marathon of daily practice, and most quiz tools treat it like a spreadsheet. This one is being designed around the aspirant’s actual day: short focused sessions, clean question presentation, and progress you can feel."
+        },
+        {
+          "type": "lede",
+          "heading": "Nothing to show yet",
+          "text": "No screens are published here because none are finished. When the app ships, this page will carry the real interface rather than a mockup of it. If you want to see completed product work in the meantime, the website case studies are the closest thing."
+        },
+        {
+          "type": "links",
+          "heading": "Finished work instead",
+          "items": [
+            {
+              "href": "nafume.html",
+              "label": "NAFUME — a storefront I designed and built",
+              "note": "Website"
+            },
+            {
+              "href": "padma-shree-travels.html",
+              "label": "Padma Shree Travels — booking without an app",
+              "note": "Website"
+            },
+            {
+              "href": "websites.html",
+              "label": "All website work",
+              "note": "Collection"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Building a product and need the design side handled?",
+        "text": "Early-stage products usually need someone who can both decide and draw. Tell me what you are making and where you are stuck.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nafume.html",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME storefront homepage",
+          "title": "NAFUME",
+          "note": "D2C perfume storefront"
+        },
+        {
+          "href": "xavik-labs.html",
+          "image": "images/web/xavik-labs-hd.png",
+          "alt": "Xavik Labs homepage",
+          "title": "Xavik Labs",
+          "note": "Studio website, designed and built"
+        }
+      ]
+    },
+    {
+      "slug": "butternut",
+      "shortName": "Butternut Co.",
+      "clientSuffix": "Peanut butter — Amazon listing design",
+      "kind": "Amazon listing design",
+      "collectionHref": "listings.html",
+      "collectionLabel": "Listing",
+      "summary": "Amazon listing design for a peanut butter brand. The artwork for this project is not published in this portfolio, so this page describes the scope and points to listing work that can be inspected.",
+      "role": {
+        "did": "Amazon listing design",
+        "forWhat": "Full listing suite · health and beauty category"
+      },
+      "openLinks": [
+        {
+          "href": "listings.html",
+          "label": "See the listing work that is published"
+        }
+      ],
+      "facts": [
+        [
+          "Client",
+          "Butternut Co."
+        ],
+        [
+          "Category",
+          "Health and beauty"
+        ],
+        [
+          "Platform",
+          "Amazon"
+        ],
+        [
+          "Scope",
+          "Full listing suite"
+        ]
+      ],
+      "sections": [
+        {
+          "type": "lede",
+          "text": "The listing covered the claims the brand leads with — **100% peanuts, no refined sugar, 32g protein per serve, no added oil** — along with nutrition facts and a comparison panel against other brands. That scope is recorded on the listing collection page."
+        },
+        {
+          "type": "figure",
+          "heading": "The artwork is not published here",
+          "intro": "This page shows no Butternut panels because none are in this portfolio. Rather than fill the gap with a mockup, here is a panel from a listing that is published, to show the format.",
+          "image": "images/listing/umai/Picture1.webp",
+          "alt": "A published Amazon listing panel from the UMAI project, shown as an example of the format",
+          "caption": "From the **UMAI** listing, not Butternut. If you want to judge listing work, the UMAI and MUSH case studies are the ones with artwork you can actually inspect."
+        },
+        {
+          "type": "links",
+          "heading": "Listing work you can inspect",
+          "items": [
+            {
+              "href": "listing/listing-umai.html",
+              "label": "UMAI — full listing suite",
+              "note": "With artwork"
+            },
+            {
+              "href": "listing/listing-mush.html",
+              "label": "MUSH — bamboo towel listings",
+              "note": "With artwork"
+            },
+            {
+              "href": "listings.html",
+              "label": "All Amazon listing work",
+              "note": "Collection"
+            },
+            {
+              "href": "listing/listing-butternut-co.html",
+              "label": "Butternut Co. listing entry",
+              "note": "Scope only"
+            }
+          ]
+        }
+      ],
+      "invite": {
+        "heading": "Selling on Amazon and losing the click to better-looking listings?",
+        "text": "Listing design is mostly about sequencing the reasons to buy. Tell me what you sell and I will tell you what I would change first.",
+        "links": [
+          {
+            "href": "index.html#contact",
+            "label": "Start a conversation"
+          },
+          {
+            "href": "https://wa.me/917089271701",
+            "label": "Message on WhatsApp"
+          }
+        ]
+      },
+      "next": [
+        {
+          "href": "nomme.html",
+          "image": "images/thumbnail/social-media/nomme.webp",
+          "alt": "Nomme social media design",
+          "title": "Nomme",
+          "note": "Restaurant social media design"
+        },
+        {
+          "href": "nafume.html",
+          "image": "images/web/nafume-hd.png",
+          "alt": "NAFUME storefront homepage",
+          "title": "NAFUME",
+          "note": "D2C perfume storefront"
+        }
+      ]
+    }
+  ]
+}

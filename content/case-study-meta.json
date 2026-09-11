@@ -1,0 +1,607 @@
+{
+  "nomme": {
+    "title": "Nomme — Case Study — Himanshu Narwaria",
+    "description": "Case study: building a quiet-luxury visual identity for Nomme — creative direction, palette, typography, and a consistent social media design system by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/nomme.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "Nomme — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: building a quiet-luxury visual identity for Nomme — creative direction, palette, typography, and a consistent social media design system by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Nomme — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Nomme — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: building a quiet-luxury visual identity for Nomme — creative direction, palette, typography, and a consistent social media design system by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/nomme.html#work",
+      "url": "https://www.himanshunarwaria.in/nomme.html",
+      "name": "Nomme — Case Study — Himanshu Narwaria",
+      "description": "Case study: building a quiet-luxury visual identity for Nomme — creative direction, palette, typography, and a consistent social media design system by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Nomme",
+    "tagline": "Designing Quiet Luxury — a visual identity that speaks through restraint, precision, and effortless elegance.",
+    "strip": [
+      [
+        "Industry",
+        "Hospitality & Dining"
+      ],
+      [
+        "Scope",
+        "Branding + Social Media"
+      ],
+      [
+        "Role",
+        "Creative Direction & Design"
+      ],
+      [
+        "Duration",
+        "6 Weeks"
+      ]
+    ]
+  },
+  "dub": {
+    "title": "DUB — Case Study — Himanshu Narwaria",
+    "description": "Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/dub.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "DUB — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "DUB — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "DUB — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/dub.html#work",
+      "url": "https://www.himanshunarwaria.in/dub.html",
+      "name": "DUB — Case Study — Himanshu Narwaria",
+      "description": "Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "DUB",
+    "tagline": "Bold heritage food branding — regional pride meets sharp, high-contrast design for Hyderabad's Odia &amp; Bengali kitchen.",
+    "strip": [
+      [
+        "Industry",
+        "Food & Culture"
+      ],
+      [
+        "Scope",
+        "Social Media + Campaigns"
+      ],
+      [
+        "Role",
+        "Art Direction & Design"
+      ],
+      [
+        "Duration",
+        "8 Weeks"
+      ]
+    ]
+  },
+  "butternut": {
+    "title": "Butternut — Case Study — Himanshu Narwaria",
+    "description": "Case study: fresh, appetizing design for Butternut — product-first social media creatives and sale campaign systems by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/butternut.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "Butternut — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: fresh, appetizing design for Butternut — product-first social media creatives and sale campaign systems by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Butternut — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Butternut — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: fresh, appetizing design for Butternut — product-first social media creatives and sale campaign systems by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/butternut.html#work",
+      "url": "https://www.himanshunarwaria.in/butternut.html",
+      "name": "Butternut — Case Study — Himanshu Narwaria",
+      "description": "Case study: fresh, appetizing design for Butternut — product-first social media creatives and sale campaign systems by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Butternut",
+    "tagline": "Fresh and friendly product design — playful visuals that make healthy eating feel fun, approachable, and irresistible.",
+    "strip": [
+      [
+        "Industry",
+        "FMCG & D2C Food"
+      ],
+      [
+        "Scope",
+        "Social + Meta Ads"
+      ],
+      [
+        "Role",
+        "Creative Direction & Design"
+      ],
+      [
+        "Duration",
+        "8 Weeks"
+      ]
+    ]
+  },
+  "navodayan": {
+    "title": "Navodayan Academy — Case Study — Himanshu Narwaria",
+    "description": "Case study: trust-building education design for Navodayan Academy — admission campaigns and a structured social media system by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/navodayan.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "Navodayan Academy — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: trust-building education design for Navodayan Academy — admission campaigns and a structured social media system by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Navodayan Academy — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Navodayan Academy — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: trust-building education design for Navodayan Academy — admission campaigns and a structured social media system by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/navodayan.html#work",
+      "url": "https://www.himanshunarwaria.in/navodayan.html",
+      "name": "Navodayan Academy — Case Study — Himanshu Narwaria",
+      "description": "Case study: trust-building education design for Navodayan Academy — admission campaigns and a structured social media system by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Navodayan Academy",
+    "tagline": "Structured and modern education visuals — building trust through clarity, precision, and institutional credibility.",
+    "strip": [
+      [
+        "Industry",
+        "Education & EdTech"
+      ],
+      [
+        "Scope",
+        "Social + Ads + Branding"
+      ],
+      [
+        "Role",
+        "Design & Campaign Strategy"
+      ],
+      [
+        "Duration",
+        "12 Weeks"
+      ]
+    ]
+  },
+  "pista": {
+    "title": "Pista House — Case Study — Himanshu Narwaria",
+    "description": "Case study: heritage food storytelling for Pista House — festive campaign design, warm palettes, and a consistent social media system by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/pista.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "Pista House — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: heritage food storytelling for Pista House — festive campaign design, warm palettes, and a consistent social media system by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Pista House — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Pista House — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: heritage food storytelling for Pista House — festive campaign design, warm palettes, and a consistent social media system by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/pista.html#work",
+      "url": "https://www.himanshunarwaria.in/pista.html",
+      "name": "Pista House — Case Study — Himanshu Narwaria",
+      "description": "Case study: heritage food storytelling for Pista House — festive campaign design, warm palettes, and a consistent social media system by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Pista House",
+    "tagline": "Rich heritage food storytelling — weaving decades of culinary tradition into a modern visual language that honors the legacy.",
+    "strip": [
+      [
+        "Industry",
+        "Food & Heritage"
+      ],
+      [
+        "Scope",
+        "Social + Brand Identity"
+      ],
+      [
+        "Role",
+        "Creative Direction & Design"
+      ],
+      [
+        "Duration",
+        "10 Weeks"
+      ]
+    ]
+  },
+  "tradejini": {
+    "title": "Tradejini — Case Study — Himanshu Narwaria",
+    "description": "Case study: clean financial design for Tradejini — data-driven social creatives and a precise campaign system by Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/tradejini.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "website",
+    "ogTitle": "Tradejini — Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: clean financial design for Tradejini — data-driven social creatives and a precise campaign system by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Tradejini — Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Tradejini — Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: clean financial design for Tradejini — data-driven social creatives and a precise campaign system by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/tradejini.html#work",
+      "url": "https://www.himanshunarwaria.in/tradejini.html",
+      "name": "Tradejini — Case Study — Himanshu Narwaria",
+      "description": "Case study: clean financial design for Tradejini — data-driven social creatives and a precise campaign system by Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Tradejini",
+    "tagline": "Clean and data-driven financial design — making complex trading feel simple, trustworthy, and visually confident.",
+    "strip": [
+      [
+        "Industry",
+        "Finance & Trading"
+      ],
+      [
+        "Scope",
+        "UI Design + Social"
+      ],
+      [
+        "Role",
+        "UI/UX & Visual Design"
+      ],
+      [
+        "Duration",
+        "10 Weeks"
+      ]
+    ]
+  },
+  "nafume": {
+    "title": "NAFUME — Website Case Study — Himanshu Narwaria",
+    "description": "Case study: designing and building nafume.com end to end — premium D2C perfume storefront with cart, mood-based collections, and WhatsApp-confirmed checkout. By Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/nafume.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "article",
+    "ogTitle": "NAFUME — Website Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: designing and building nafume.com end to end — premium D2C perfume storefront with cart, mood-based collections, and WhatsApp-confirmed checkout. By Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/web/og-nafume.jpg",
+    "ogImageAlt": "NAFUME — Website Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "NAFUME — Website Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: designing and building nafume.com end to end — premium D2C perfume storefront with cart, mood-based collections, and WhatsApp-confirmed checkout. By Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/web/og-nafume.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/nafume.html#work",
+      "url": "https://www.himanshunarwaria.in/nafume.html",
+      "name": "NAFUME — Website Case Study — Himanshu Narwaria",
+      "description": "Case study: designing and building nafume.com end to end — premium D2C perfume storefront with cart, mood-based collections, and WhatsApp-confirmed checkout. By Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/web/og-nafume.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "NAFUME",
+    "tagline": "A premium D2C storefront for an Indian perfume brand — built to make a ₹799 bottle feel worth every rupee before it’s ever smelled.",
+    "strip": [
+      [
+        "Industry",
+        "D2C E-commerce"
+      ],
+      [
+        "My Role",
+        "Everything — Design to Deploy"
+      ],
+      [
+        "Stack",
+        "Custom Storefront · Cart · WhatsApp Checkout"
+      ],
+      [
+        "Status",
+        "Live"
+      ]
+    ]
+  },
+  "xavik-labs": {
+    "title": "Xavik Labs — Website Case Study — Himanshu Narwaria",
+    "description": "Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/xavik-labs.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "article",
+    "ogTitle": "Xavik Labs — Website Case Study — Himanshu Narwaria",
+    "ogDescription": "Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.",
+    "ogImage": "https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg",
+    "ogImageAlt": "Xavik Labs — Website Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Xavik Labs — Website Case Study — Himanshu Narwaria",
+    "twitterDescription": "Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/xavik-labs.html#work",
+      "url": "https://www.himanshunarwaria.in/xavik-labs.html",
+      "name": "Xavik Labs — Website Case Study — Himanshu Narwaria",
+      "description": "Himanshu Narwaria, co-founder of Xavik Labs, on designing and developing the studio’s Next.js website across media, technology, and design.",
+      "image": "https://www.himanshunarwaria.in/images/web/og-xavik-labs.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Xavik Labs",
+    "tagline": "The studio I co-founded, and the website I designed and developed to connect our work across media, technology, and design.",
+    "strip": [
+      [
+        "Industry",
+        "Studio / Agency"
+      ],
+      [
+        "My Role",
+        "Co-founder · Design & Development"
+      ],
+      [
+        "Stack",
+        "Next.js · Design System · Dark UI"
+      ],
+      [
+        "Status",
+        "Live"
+      ]
+    ]
+  },
+  "padma-shree-travels": {
+    "title": "Padma Shree Travels — Website Case Study — Himanshu Narwaria",
+    "description": "Case study: designing and building padmashreetravels.in end to end — booking system with Razorpay, 27 SEO route pages, WhatsApp-first flow, Netlify deployment. By Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/padma-shree-travels.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "article",
+    "ogTitle": "Padma Shree Travels — Website Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: designing and building padmashreetravels.in end to end — booking system with Razorpay, 27 SEO route pages, WhatsApp-first flow, Netlify deployment. By Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/web/og-padma-shree-travels.jpg",
+    "ogImageAlt": "Padma Shree Travels — Website Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Padma Shree Travels — Website Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: designing and building padmashreetravels.in end to end — booking system with Razorpay, 27 SEO route pages, WhatsApp-first flow, Netlify deployment. By Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/web/og-padma-shree-travels.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/padma-shree-travels.html#work",
+      "url": "https://www.himanshunarwaria.in/padma-shree-travels.html",
+      "name": "Padma Shree Travels — Website Case Study — Himanshu Narwaria",
+      "description": "Case study: designing and building padmashreetravels.in end to end — booking system with Razorpay, 27 SEO route pages, WhatsApp-first flow, Netlify deployment. By Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/web/og-padma-shree-travels.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Padma Shree Travels",
+    "tagline": "A fixed-fare taxi booking website that turned a local Agra operator into a findable, bookable, trusted online brand.",
+    "strip": [
+      [
+        "Industry",
+        "Travel & Tourism"
+      ],
+      [
+        "My Role",
+        "Everything — Design to Deploy"
+      ],
+      [
+        "Stack",
+        "HTML / CSS / JS · Netlify Functions · Razorpay"
+      ],
+      [
+        "Status",
+        "Live"
+      ]
+    ]
+  },
+  "pankhuri": {
+    "title": "Pankhuri — Restaurant Website Case Study — Himanshu Narwaria",
+    "description": "Case study: designing and building the Pankhuri restaurant website end to end — menu-first design, order flow, live open/closed status, Zomato and WhatsApp ordering. By Himanshu Narwaria.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/pankhuri.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "article",
+    "ogTitle": "Pankhuri — Restaurant Website Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: designing and building the Pankhuri restaurant website end to end — menu-first design, order flow, live open/closed status, Zomato and WhatsApp ordering. By Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/web/og-pankhuri.jpg",
+    "ogImageAlt": "Pankhuri — Restaurant Website Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Pankhuri — Restaurant Website Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: designing and building the Pankhuri restaurant website end to end — menu-first design, order flow, live open/closed status, Zomato and WhatsApp ordering. By Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/web/og-pankhuri.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/pankhuri.html#work",
+      "url": "https://www.himanshunarwaria.in/pankhuri.html",
+      "name": "Pankhuri — Restaurant Website Case Study — Himanshu Narwaria",
+      "description": "Case study: designing and building the Pankhuri restaurant website end to end — menu-first design, order flow, live open/closed status, Zomato and WhatsApp ordering. By Himanshu Narwaria.",
+      "image": "https://www.himanshunarwaria.in/images/web/og-pankhuri.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Pankhuri",
+    "tagline": "A warm, menu-first website for Agra’s pure-veg family restaurant — designed to turn a hungry scroll into an order or a table.",
+    "strip": [
+      [
+        "Industry",
+        "Restaurant & Hospitality"
+      ],
+      [
+        "My Role",
+        "Everything — Design to Deploy"
+      ],
+      [
+        "Stack",
+        "Custom Build · Order Flow · Live Status"
+      ],
+      [
+        "Status",
+        "Live"
+      ]
+    ]
+  },
+  "upsc-quiz-app": {
+    "title": "UPSC Quiz App — Product Case Study — Himanshu Narwaria",
+    "description": "Case study: UPSC practice-quiz app — product design and development end to end by Himanshu Narwaria. Currently in development; full case study publishing at launch.",
+    "keywords": null,
+    "canonical": "https://www.himanshunarwaria.in/upsc-quiz-app.html",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "ogType": "article",
+    "ogTitle": "UPSC Quiz App — Product Case Study — Himanshu Narwaria",
+    "ogDescription": "Case study: UPSC practice-quiz app — product design and development end to end by Himanshu Narwaria. Currently in development; full case study publishing at launch.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "UPSC Quiz App — Product Case Study — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "UPSC Quiz App — Product Case Study — Himanshu Narwaria",
+    "twitterDescription": "Case study: UPSC practice-quiz app — product design and development end to end by Himanshu Narwaria. Currently in development; full case study publishing at launch.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "@id": "https://www.himanshunarwaria.in/upsc-quiz-app.html#work",
+      "url": "https://www.himanshunarwaria.in/upsc-quiz-app.html",
+      "name": "UPSC Quiz App — Product Case Study — Himanshu Narwaria",
+      "description": "Case study: UPSC practice-quiz app — product design and development end to end by Himanshu Narwaria. Currently in development; full case study publishing at launch.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "UPSC Quiz App",
+    "tagline": "A daily practice-quiz product for UPSC aspirants — serious preparation, designed to feel effortless.",
+    "strip": [
+      [
+        "Industry",
+        "Education / EdTech"
+      ],
+      [
+        "My Role",
+        "Everything — Design to Build"
+      ],
+      [
+        "Stack",
+        "Product Design · App Build"
+      ],
+      [
+        "Status",
+        "In Development"
+      ]
+    ]
+  }
+}

@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {currentRole} from './seo-config.mjs';
+import {globalFooter} from './site-footer.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/portfolio.json'),'utf8'));
 const categoryRank=project=>Math.min(...project.categories.map(id=>data.categories.findIndex(category=>category.id===id)));
@@ -17,25 +18,85 @@ for(const project of [...data.projects,...data.films]){
     if(!fs.existsSync(path.join(root,decodeURIComponent(asset.src)))||!asset.width||!asset.height)throw Error('Invalid artwork: '+asset.src);
   }
   if(project.video&&!fs.existsSync(path.join(root,decodeURIComponent(project.video.src))))throw Error('Missing film: '+project.id);
+  // A brand work page is a real destination, not a lightbox: fail the build if one goes missing.
+  if(project.workPage&&!fs.existsSync(path.join(root,decodeURIComponent(project.workPage.split('#')[0]))))throw Error('Missing work page: '+project.workPage);
 }
-const projectCard=(p,i)=>`<article class="work-card work-card--${p.type}${p.type==='design'&&p.gallery?.[1]?' work-card--paired':''}${i===0?' is-featured':''}" id="world-${p.id}" data-work-card="${p.id}" data-categories="${p.categories.join(' ')}" data-curated="${!!p.curated}">
+const projectCard=(p,i)=>`<article class="work-card work-card--${p.type}" id="world-${p.id}" data-work-card="${p.id}" data-categories="${p.categories.join(' ')}" data-curated="${!!p.curated}">
   <div class="work-media">
-    <a class="work-image-link" href="${e(p.type==='film'?p.video.src:p.caseStudy)}" ${p.type==='film'?`data-play="${p.id}"`:''} aria-label="${e(p.type==='film'?'Play '+p.title:'View '+p.title+' case study')}">${img(p.image)}${p.type==='design'&&p.gallery?.[1]?img(p.gallery[1],'class="work-companion"'):''}${p.secondary?img({...p.secondary,alt:''},'class="work-secondary" aria-hidden="true"'):''}${p.type==='film'?'<span class="play-mark" aria-hidden="true">▶</span>':''}</a>
+    <a class="work-image-link" href="${e(p.type==='film'?p.video.src:p.caseStudy)}" ${p.type==='film'?`data-play="${p.id}"`:''} aria-label="${e(p.type==='film'?'Play '+p.title:'View '+p.title+' case study')}">${img(p.image)}${p.secondary?img({...p.secondary,alt:''},'class="work-secondary" aria-hidden="true"'):''}${p.type==='film'?'<span class="play-mark" aria-hidden="true">▶</span>':''}</a>
   </div>
   ${p.secondary?`<button class="preview-toggle" type="button" data-preview-toggle aria-pressed="false" aria-label="Show detail view of ${e(p.title)}" hidden><span data-preview-label>View second screen</span><span aria-hidden="true">⇄</span></button>`:''}
   <div class="work-caption"><p class="work-discipline">${e(p.discipline)}</p><h3>${e(p.title)}</h3><p class="work-summary">${e(p.summary)}</p><div class="work-actions">
-    ${link(p.caseStudy,p.type==='film'?'Explore the film project':'View case study','data-project-link')}
-    ${p.live?link(p.live,'Visit live website',external):p.type==='design'?link(p.image.src,'Inspect artwork',`data-gallery="${p.id}"`):link(p.video.src,'Play film',`data-play="${p.id}"`)}
+    ${link(p.caseStudy,p.actionLabel||(p.type==='film'?'Explore the film project':'View case study'),'data-project-link')}
+    ${p.actionLabel?'':p.live?link(p.live,'Visit live website',external):p.workPage?link(p.workPage,'Inspect work'):p.type==='design'?link(p.image.src,'Inspect artwork',`data-gallery="${p.id}"`):link(p.video.src,'Play film',`data-play="${p.id}"`)}
   </div></div>
 </article>`;
 const workCollections=data.categories.filter(category=>category.collection).map(category=>[category.collection,category.label]);
-const collections=[...workCollections,['ads.html','Brand & campaign work'],['banners.html','Banners'],['AI-FILM/','AI films']];
+const collections=workCollections;
 const services=[
   {title:'Websites & Development',text:'Thoughtful interfaces and working websites, from the first structure to the final interaction.',project:'nafume',links:[['web-design.html','Web design'],['web-development.html','Development']]},
   {title:'Social & E-commerce Creative',text:'Campaign assets, social content, and product stories made for the places your customers browse.',project:'umai',links:[['social-media-management.html','Social media'],['listings.html','E-commerce work']]},
   {title:'Video & AI Films',text:'Ideas shaped into moving stories: direction, editing, generated scenes, and a considered finish.',project:'kavya-pay',links:[['video-editing.html','Video editing'],['ai-video-production.html','AI production']]},
   {title:'Brand & Campaign Design',text:'A clear visual identity, carried through launches, campaigns, and the details people remember.',project:'nomme',links:[['graphic-design.html','Graphic design & branding']]}
 ];
+
+// Engagement types describe what is already evidenced in this portfolio. No prices, turnaround
+// times, revision counts, support commitments or availability — none of those are established.
+const engagements=[
+  {
+    title:'A website, designed and built',
+    forWhom:'owner-led businesses that need one person to take a site from brief to live.',
+    problem:'Most small websites lose their shape in the handoff: a designer draws it, someone else builds it, and the result is neither. Here the same person does both, so the decisions survive.',
+    deliverables:'Interface design, front-end build, page copy, SEO structure, and deployment to a live domain.',
+    boundaries:'Front-end work. Not backend platform engineering, not ongoing ad management, not content writing at volume.',
+    inputs:'What the site has to do, who it is for, any brand assets that exist, and one person who can approve.',
+    proof:[['nafume.html','NAFUME'],['padma-shree-travels.html','Padma Shree Travels'],['pankhuri.html','Pankhuri'],['xavik-labs.html','Xavik Labs']]
+  },
+  {
+    title:'Ongoing brand creative',
+    forWhom:'brands that publish continuously and need it to look like one brand.',
+    problem:'Good photography and a full content calendar still read as noise without a system holding the frames together. The system is the deliverable.',
+    deliverables:'Feed, carousel and story artwork; campaign and festive sets; one visual system carried across every format.',
+    boundaries:'Design and art direction. Not media buying, not community management, not copywriting for captions.',
+    inputs:'Photography or a shoot plan, the month’s promotions, and one approver.',
+    proof:[['nomme.html','Nomme'],['pista.html','Pista House'],['navodayan.html','Navodayan Academy'],['social-media.html','13 brands']]
+  },
+  {
+    title:'Marketplace and campaign assets',
+    forWhom:'sellers and advertisers whose product has to explain itself in a grid.',
+    problem:'A listing or an ad has one frame to say what the product is, what is in it, and why this one. That is an information design problem before it is a styling one.',
+    deliverables:'Main images, infographic panels, comparison charts and A+ content; Meta ad sets in the formats each placement needs.',
+    boundaries:'Creative only. Not listing operations, not ad account management, not performance reporting.',
+    inputs:'Product photography, claims you can substantiate, and the competitor set you are measured against.',
+    proof:[['listings.html','16 listing brands'],['meta-ads.html','7 ad clients']]
+  }
+];
+
+const processSteps=[
+  ['You send a brief','What the project has to do, who it is for, what already exists, and when it matters. Three honest paragraphs beat a filled-in form.'],
+  ['I come back with scope','What is included, what is not, what I need from you, and a price for that scope. If I think the brief is solving the wrong problem, I will say so before quoting.'],
+  ['We work in review rounds','You review real screens and real artwork on shared links, not mockups of mockups. Comments over email or WhatsApp, whichever you actually read.'],
+  ['Handoff','A deployed site, or the files and the source, plus a plain explanation of what you own and how to change it later.']
+];
+
+// Only facts already published on this site. Anything unconfirmed stays off the page.
+const practicalFacts=[
+  ['Who does the work','Himanshu Narwaria. The person you brief is the person designing and building it.'],
+  ['Based in','Agra, Uttar Pradesh, India. Work is not location-dependent.'],
+  ['Working language','English.'],
+  ['Reviews','Shared links, with comments over email or WhatsApp.'],
+  ['Also','Co-founder at <a href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer">Xavik Labs</a>, a studio working across media, technology and design.']
+];
+
+const faqs=[
+  ['Do you design only, or build as well?','Both. Four of the websites in this portfolio were designed, built and deployed by me — you can open each one and check it is live.'],
+  ['Who will I actually be working with?','Me. There is no account manager between us and no team the work gets passed to.'],
+  ['What does it cost?','Scope decides it, so there is no rate card on this page. Send a brief and you get a scope and a price for that scope.'],
+  ['What do you not do?','Backend platform engineering, media buying, community management, listing operations and performance reporting. I will tell you when something falls outside that.'],
+  ['Do you work with businesses outside India?','I am in Agra and work in English. The clients so far are mostly Indian businesses, several selling internationally — the design work itself is not location-dependent.'],
+  ['Can I see results, not just the work?','Honestly, not yet on this site. What is published is the work delivered and the decisions behind it; client-verified outcome figures are not something I will publish without the client confirming them.']
+];
+
 let form=fs.readFileSync(path.join(root,'content/contact-form.template'),'utf8').replace(' novalidate','');
 const choices=[['Website','Website or digital product'],['Development','Frontend development'],['Social media','Social media management'],['E-commerce','Amazon or e-commerce design'],['AI films','AI video production'],['Video editing','Video editing'],['Ads','Social or performance creative'],['Brand design','Brand identity or campaign'],['Something else','Something else']];
 form=form.replace(/(<select id="projectType"[^>]*>)[\s\S]*?<\/select>/,`$1<option value="">Select a project type</option>${choices.map(([,value])=>`<option>${e(value)}</option>`).join('')}</select>`);
@@ -47,19 +108,19 @@ const main=`<main id="main-content" tabindex="-1">
       <!-- current-role:start -->
       <a class="hero-role" href="${e(currentRole.source)}" ${external}><span class="hero-role-title">${e(currentRole.title)} at <strong>${e(currentRole.organization.name)}</strong></span><span class="hero-role-proof">Meet the team ${arrow}</span></a>
       <!-- current-role:end -->
-      <h1 id="hero-title">Creative<br>technology.<br>With <em>identity.</em></h1>
+      <h1 id="hero-title">One person,<br>brief to<br><em>deployed.</em></h1>
     </div>
-    <p class="hero-copy">I’m Himanshu Narwaria. I design brands, build websites, and create videos. One creative partner, from the first idea to the final detail.</p>
-    <div class="hero-actions"><a class="button button--solid" href="#work">Explore my work ${arrow}</a><a class="text-link" href="#contact">Let’s talk ${arrow}</a></div>
+    <p class="hero-copy">I’m Himanshu Narwaria, a designer and front-end developer in Agra, India. The four websites below were designed, built and deployed by me — no handoff between the person who draws it and the person who ships it. I also run the ongoing social, marketplace and campaign creative for brands that need it to stay consistent.</p>
+    <div class="hero-actions"><a class="button button--solid" href="#contact">Discuss your project ${arrow}</a><a class="text-link" href="#work">See the work ${arrow}</a></div>
     <figure class="hero-portrait"><img src="images/hero/05.jpg" alt="Himanshu Narwaria considering his next move at a chessboard" width="1080" height="1350" fetchpriority="high" decoding="async"><figcaption>Himanshu Narwaria<span>Agra, India · Working worldwide</span></figcaption></figure>
   </div></section>
 
   <section class="section selected-work" id="work" aria-labelledby="work-title"><div class="container">
-    <div class="section-heading-row"><div><p class="eyebrow">01 / The portfolio</p><h2 id="work-title">Selected work<span class="work-title-dot" aria-hidden="true">.</span></h2></div><p>From the first impression to the final detail.<br>Explore websites, social content, product visuals, and campaigns.</p></div>
-    <div class="work-toolbar"><div class="work-filters" role="group" aria-label="Filter work by discipline" hidden>${data.categories.map(c=>`<button type="button" data-filter="${c.id}" aria-pressed="${c.id==='all'}" aria-controls="work-grid"><span class="filter-label">${e(c.label)}</span><span class="filter-count">${c.id==='all'?data.projects.length:data.projects.filter(p=>p.categories.includes(c.id)).length}</span></button>`).join('')}</div><div class="work-toolbar-detail"><p id="work-status" role="status" aria-live="polite" aria-atomic="true">${data.projects.length} selected projects</p><a class="work-collection-link" id="work-collection-link" href="#work-collections">Browse collections ${arrow}</a></div></div>
+    <div class="section-heading-row"><div><p class="eyebrow">01 / The portfolio</p><h2 id="work-title">Selected work<span class="work-title-dot" aria-hidden="true">.</span></h2></div><p>A selection of digital experiences<br>and thoughtful brand creative.</p></div>
+    <div class="work-toolbar"><div class="work-filters" role="group" aria-label="Filter work by discipline" hidden>${data.categories.map(c=>`<button type="button" data-filter="${c.id}" aria-pressed="${c.id==='websites'}" aria-controls="work-grid"><span class="filter-label">${e(c.label)}</span><span class="filter-count">${c.id==='all'?data.projects.length:data.projects.filter(p=>p.categories.includes(c.id)).length}</span></button>`).join('')}</div><div class="work-toolbar-detail"><p id="work-status" role="status" aria-live="polite" aria-atomic="true">${data.projects.length} selected projects</p><a class="work-collection-link" id="work-collection-link" href="#work-collections">Browse collections ${arrow}</a></div></div>
     <span id="selected-social" class="anchor-alias" aria-hidden="true"></span><span id="selected-ads" class="anchor-alias" aria-hidden="true"></span><span id="selected-listings" class="anchor-alias" aria-hidden="true"></span>
-    <div class="work-grid" id="work-grid">${data.projects.map(projectCard).join('\n')}</div>
-    <div class="work-more"><button type="button" class="button" id="work-show-more" hidden>Show all ${data.projects.length} projects ${arrow}</button><p>Looking for more?<br>Explore the complete collections.</p></div>
+    <div class="work-grid" id="work-grid" role="region" tabindex="0" aria-label="Selected work. Scroll sideways for more projects.">${data.projects.map(projectCard).join('\n')}</div>
+
     <nav class="collection-links" id="work-collections" aria-label="Complete work collections">${collections.map(([href,label])=>link(href,label)).join('')}</nav>
   </div></section>
 
@@ -75,13 +136,45 @@ const main=`<main id="main-content" tabindex="-1">
     ${link('services.html','Explore all services','class="text-link all-services"')}
   </div></section>
 
+  <section class="section engage-section" id="engagements" aria-labelledby="engage-title"><div class="container">
+    <div class="section-heading-row"><div><p class="eyebrow">04 / How a project runs</p><h2 id="engage-title">Three ways<br>people work with me.</h2></div><p>Scope decides the price, so there are no rate cards here. Send a brief and you get a scope and a number for it.</p></div>
+
+    <div class="engage-grid">${engagements.map((item,index)=>`<article class="engage-card">
+      <p class="engage-num">${String(index+1).padStart(2,'0')}</p>
+      <h3>${e(item.title)}</h3>
+      <p class="engage-for"><b>For</b> ${e(item.forWhom)}</p>
+      <p class="engage-problem">${e(item.problem)}</p>
+      <dl class="engage-detail">
+        <dt>You get</dt><dd>${e(item.deliverables)}</dd>
+        <dt>Not included</dt><dd>${e(item.boundaries)}</dd>
+        <dt>I need from you</dt><dd>${e(item.inputs)}</dd>
+      </dl>
+      <p class="engage-proof">Shown here: ${item.proof.map(([href,label])=>`<a href="${e(href)}">${e(label)}</a>`).join(', ')}</p>
+    </article>`).join('')}</div>
+
+    <div class="engage-process">
+      <div class="engage-process-head"><p class="eyebrow">The sequence</p><h3>What happens after you send a brief</h3></div>
+      <ol class="engage-steps">${processSteps.map(([title,text])=>`<li><h4>${e(title)}</h4><p>${e(text)}</p></li>`).join('')}</ol>
+    </div>
+
+    <div class="engage-facts">
+      <div class="engage-facts-head"><p class="eyebrow">Practical</p><h3>Working with me, in plain terms</h3></div>
+      <dl class="engage-fact-list">${practicalFacts.map(([label,value])=>`<div><dt>${e(label)}</dt><dd>${value}</dd></div>`).join('')}</dl>
+    </div>
+
+    <div class="engage-faq">
+      <div class="engage-faq-head"><p class="eyebrow">Before you write</p><h3>Questions worth asking</h3></div>
+      <div class="engage-faq-list">${faqs.map(([q,a])=>`<details><summary>${e(q)}</summary><p>${a}</p></details>`).join('')}</div>
+    </div>
+  </div></section>
+
   <section class="section about-section" id="about" aria-labelledby="about-title"><div class="container">
     <div class="about-layout"><figure class="about-portrait">${img({src:'images/hero/10.jpg',alt:'Himanshu Narwaria in a creative studio',width:1080,height:1350})}<figcaption>A person behind the pixels.</figcaption></figure><div class="about-copy"><p class="eyebrow">04 / A little about me</p><h2 id="about-title">Curiosity in the ideas.<br>Care in the execution.</h2><p>I’m a designer, developer, and video creator based in Agra, India. My work moves between brand identity, websites, campaigns, and film — with the same attention to how it all comes together.</p><p>As co-founder of Xavik Labs, I help shape the studio’s operations, execution, and direction across media, technology, and design. Earlier experience includes GlobalBees and NVD.</p><div class="about-links">${link('about.html','More about me')}${link('https://www.linkedin.com/in/himanshunarwaria','LinkedIn',external)}</div></div></div>
     <div class="experience-strip" id="outcomes" aria-label="Experience"><p><strong>5+</strong><span>Years of practice</span></p><p><strong>100+</strong><span>Clients served</span></p><p><strong>1000+</strong><span>Designs delivered</span></p><p><strong>10+</strong><span>Industries</span></p></div>
     <div class="past-work"><p class="eyebrow">Selected past brand work</p><ul><li>Boult Audio</li><li>GlobalBees</li><li>Gourmet Baklava</li><li>The Bath Store</li><li>Butternut Co.</li><li>MusicPandit</li><li>NVD</li><li>Tradejini</li></ul></div>
   </div></section>
 
-  <aside class="notes-section" id="blog" aria-labelledby="notes-title"><div class="container notes-layout"><div><p class="eyebrow">From the notebook</p><h2 id="notes-title">A little of the thinking.</h2></div><div>${link('blog/social-media-design-process-explained.html','Inside my social design process')}${link('blog/amazon-listing-design-guide-increase-conversions.html','What makes a useful product listing?')}${link('blog/social-media-packages-smm-agency.html','Planning a social media scope')}</div></div></aside>
+  <aside class="notes-section" id="blog" aria-labelledby="notes-title"><div class="container notes-layout"><div><p class="eyebrow">From the notebook</p><h2 id="notes-title">A little of the thinking.</h2></div><div>${link('blog/social-media-design-process-explained.html','Inside my social design process')}${link('blog/amazon-listing-design-guide-increase-conversions.html','What makes a useful product listing?')}${link('blog/social-media-packages-smm-agency.html','Planning a social media scope')}${link('blog/','All articles','class="text-link"')}</div></div></aside>
 
   <section class="section contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">05 / Start a conversation</p><h2 id="contact-title">What are we<br>making next?</h2><p>Tell me what you’re building, what you need, and when you’d like to launch. I’ll help you work out the next step.</p><div class="contact-direct"><a id="contact-email" href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a><button type="button" class="copy-email" data-copy-email hidden>Copy email</button><span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>${link('https://wa.me/917089271701','Chat on WhatsApp',external)}</div><p class="contact-small">Based in Agra, India.<br>Collaborating with clients worldwide.</p></div>${form}</div></section>
 </main>
@@ -93,8 +186,9 @@ html=html.replace(/<main id="main-content"[\s\S]*?<\/main>(?:\s*<dialog[\s\S]*?<
 html=html.replace(/<link rel="stylesheet" href="styles\/(?:project-worlds|kinetic-portfolio|portfolio-hero|services)\.css">/g,'');
 if(!html.includes('href="styles/portfolio.css"'))html=html.replace('</head>','<link rel="stylesheet" href="styles/portfolio.css">\n</head>');
 html=html.replace('Co-founder at Xavik Labs</span></span>','Design · Websites · Film</span></span>');
-html=html.replace(/<p class="footer-note">[\s\S]*?<\/p>/,'<p class="footer-note">© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>');
-html=html.replace(/<nav class="footer-links"[^>]*>[\s\S]*?<\/nav>/,`<nav class="footer-links" aria-label="Footer navigation">${[['#top','Back to top'],['about.html','About Himanshu'],['services.html','All services'],...workCollections,['ads.html','Brand case studies'],['blog/social-media-design-process-explained.html','Process'],['mailto:himanshunarwaria@gmail.com','Email']].map(([href,label])=>`<a href="${e(href)}">${e(label)}</a>`).join('')}</nav>`);
+// The footer is a shared component; see scripts/site-footer.mjs.
+html=html.replace(new RegExp('<footer class="site-footer">[^]*?</footer>'),globalFooter());
+if(!html.includes('href="styles/site-footer.css"'))html=html.replace('</head>','<link rel="stylesheet" href="styles/site-footer.css">\n</head>');
 html=html.replace('  <script src="scripts/project-worlds-data.js" defer></script>\n','').replace('  <script src="scripts/project-worlds-data.js" defer></script>\r\n','');
 if(!html.includes('src="scripts/portfolio.js"'))html=html.replace('<script src="scripts/project-worlds.js" defer></script>','<script src="scripts/project-worlds.js" defer></script>\n  <script src="scripts/portfolio.js" defer></script>');
 fs.writeFileSync(file,html.replace(/[ \t]+$/gm,''));

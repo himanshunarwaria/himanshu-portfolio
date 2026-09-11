@@ -3,8 +3,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath,person,website,modified} from './seo-config.mjs';
+import {contextualLinks} from './contextual-links.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images']);
+// content/ holds build inputs (blog prose fragments, JSON), never shipped pages.
+const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images','content']);
 const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(x=>excluded.has(x.name)?[]:x.isDirectory()?walk(path.join(dir,x.name)):x.name.endsWith('.html')?[path.join(dir,x.name)]:[]);
 const e=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const decode=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
@@ -13,14 +15,6 @@ const addMeta=(html,name,value,property=false)=>meta(html,name)?html:html.replac
 const oldMap=new Map([...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<url>\s*<loc>(.*?)<\/loc>([\s\S]*?)<\/url>/g)].map(m=>[new URL(m[1]).pathname,m[2].match(/<lastmod>(.*?)<\/lastmod>/)?.[1]]));
 const collection=new Set(['ads.html','banners.html','websites.html','social-media.html','meta-ads.html','listings.html','AI-FILM/clips/index.html']);
 const serviceRoutes=new Set(JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8')).map(s=>s.slug+'.html'));
-const contextualLinks={
-  'websites.html':{text:'Planning a website? Explore the design and development services behind this work.',links:[['Web design','web-design.html'],['Web development','web-development.html']]},
-  'social-media.html':{text:'Need consistent content for your brand? Explore design and ongoing social media support.',links:[['Social media management','social-media-management.html'],['Graphic design','graphic-design.html']]},
-  'meta-ads.html':{text:'Build a coordinated set of campaign assets for your next launch.',links:[['Graphic design','graphic-design.html'],['Video editing','video-editing.html']]},
-  'banners.html':{text:'Explore the creative services behind brand and campaign design.',links:[['Graphic design','graphic-design.html'],['All services','services.html']]},
-  'listings.html':{text:'Need clearer product visuals? Start with a focused design brief.',links:[['Graphic design','graphic-design.html'],['All services','services.html']]},
-  'ads.html':{text:'Connect your advertising creative with the rest of your brand.',links:[['Graphic design','graphic-design.html'],['Video editing','video-editing.html']]}
-};
 const indexable=[];let changed=0;
 for(const file of walk(root)){
   const route=path.relative(root,file).split(path.sep).join('/');
@@ -63,14 +57,19 @@ for(const file of walk(root)){
         }
         if(value['@type']==='BlogPosting'){
           value.image=value.image||image;
-          value.mainEntityOfPage={'@type':'WebPage','@id':origin+pathname};
+          // A listing page embeds other posts; only the page's own posting points at this page.
+          const own=!value.url||value.url===origin+pathname;
+          if(own)value.mainEntityOfPage={'@type':'WebPage','@id':origin+pathname};
+          else if(!value.mainEntityOfPage)value.mainEntityOfPage={'@type':'WebPage','@id':value.url};
         }
         Object.values(value).forEach(visit);
       };visit(data);
       return open+JSON.stringify(data,null,2).replace(/</g,'\\u003c')+close;
     });
     if(route.startsWith('blog/'))html=html.replace('<span class="mv">Himanshu Narwaria</span>','<a class="mv" href="../about.html" rel="author">Himanshu Narwaria</a>');
-    const context=contextualLinks[route]||(route.startsWith('blog/')?{text:'Explore the services behind this article, or learn more about its author.',links:[['Creative services','../services.html'],['About Himanshu Narwaria','../about.html']]}:null);
+    // The blog index is a listing, not an article, so it takes no article-context band.
+    const isArticle=route.startsWith('blog/')&&route!=='blog/index.html';
+    const context=contextualLinks[route]||(isArticle?{text:'Explore the services behind this article, or learn more about its author.',links:[['Creative services','../services.html'],['About Himanshu Narwaria','../about.html']]}:null);
     if(context&&!html.includes('class="related-service-note"')){
       const prefix=route.includes('/')?'../':'';
       html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}styles/seo-links.css">\n</head>`);

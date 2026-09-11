@@ -1,222 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="cs-root">
 <head>
-<meta charset="UTF-8">
-<link rel="icon" type="image/png" href="images/Icons/fav.png"><link rel="apple-touch-icon" href="images/Icons/fav.png">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DUB — Case Study — Himanshu Narwaria</title>
-<meta name="description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
-<link rel="canonical" href="https://www.himanshunarwaria.in/dub.html">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.himanshunarwaria.in/dub.html">
-<meta property="og:title" content="DUB — Case Study — Himanshu Narwaria">
-<meta property="og:description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
-<meta property="og:image" content="https://www.himanshunarwaria.in/images/hero/og-cover.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DUB — Case Study — Himanshu Narwaria">
-<meta name="twitter:description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
-<meta name="twitter:image" content="https://www.himanshunarwaria.in/images/hero/og-cover.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media=&#39;all&#39;">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
-<style>
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --surface:#ffffff;
-  --surface-alt:#f1f5f9;
-  --surface-glass:rgba(250,249,246,0.88);
-  --border:rgba(15,23,42,0.08);
-  --border-hover:rgba(15,23,42,0.15);
-  --shadow-soft:0 12px 40px rgba(15,23,42,0.06);
-  --shadow-hover:0 20px 50px rgba(15,23,42,0.1);
-  --black:#0f172a;--white:#faf9f6;--grey:#475569;--grey-light:#64748b;--accent:#c8c8bc;
-  --font-display:'Playfair Display',Georgia,serif;
-  --font-body:'Outfit',sans-serif;
-  --font-mono:'Space Mono',monospace;
-  --ease-out-expo:cubic-bezier(.16,1,.3,1);
-  --ease-smooth:cubic-bezier(.25,.46,.45,.94);
-  /* Brand-specific accent */
-  --brand-1:#ff3333;--brand-2:#cc0000;--brand-3:#1a1a1a;--brand-bg:#0a0a0a;--brand-text:#ffffff;
-}
-html{scroll-behavior:smooth;font-size:16px}
-body{background:var(--white);color:var(--black);font-family:var(--font-body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-::selection{background:var(--black);color:var(--white)}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-body::after{content:'';position:fixed;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.035'/%3E%3C/svg%3E");pointer-events:none;z-index:9990;opacity:.6}
-
-/* Cursor */
-.cursor{position:fixed;width:16px;height:16px;border:1.5px solid rgba(15,23,42,.3);border-radius:50%;pointer-events:none;z-index:9999;transition:width .3s,height .3s,border-color .3s,background .3s;transform:translate(-50%,-50%)}.cursor.hover{width:60px;height:60px;border-color:var(--black);background:rgba(15,23,42,.06)}@media(pointer:coarse){.cursor{display:none}}
-
-/* Nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.8rem 3rem;display:flex;justify-content:space-between;align-items:center;background:var(--surface-glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
-nav .logo{font-family:var(--font-display);font-weight:500;font-size:1.15rem;letter-spacing:.02em}
-nav .back-link{font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem;position:relative;padding:.3rem 0}
-nav .back-link::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--black);transition:width .5s var(--ease-out-expo)}
-nav .back-link:hover::after{width:100%}
-
-/* ═══════════ 1. HERO ═══════════ */
-.cs-hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 3rem 5rem;position:relative;overflow:hidden}
-.cs-hero .hero-bg{position:absolute;inset:0;background:linear-gradient(160deg,var(--brand-1),var(--brand-2),var(--brand-3));opacity:.12;transition:transform 1.2s var(--ease-out-expo)}
-.cs-hero .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,var(--black) 0%,transparent 60%)}
-.cs-hero .cs-label{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:2rem;display:flex;align-items:center;gap:1rem;opacity:0;animation:fadeUp .8s var(--ease-out-expo) .3s forwards;position:relative;z-index:2}
-.cs-hero .cs-label::before{content:'';width:30px;height:1px;background:var(--grey-light)}
-.cs-hero h1{font-family:var(--font-display);font-size:clamp(3.5rem,9vw,8rem);line-height:.9;letter-spacing:-.04em;font-weight:400;opacity:0;animation:fadeUp 1s var(--ease-out-expo) .4s forwards;position:relative;z-index:2}
-.cs-hero h1 em{font-style:italic}
-.cs-hero .hero-tagline{font-size:clamp(1rem,2vw,1.3rem);color:var(--grey-light);font-weight:300;margin-top:1.5rem;max-width:40ch;line-height:1.6;opacity:0;animation:fadeUp .8s var(--ease-out-expo) .6s forwards;position:relative;z-index:2}
-@keyframes fadeUp{to{opacity:1;transform:translateY(0)}from{opacity:0;transform:translateY(30px)}}
-
-/* ═══════════ 2. INTRO STRIP ═══════════ */
-.intro-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-.intro-strip .strip-item{padding:2.5rem 3rem;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:.4rem}
-.intro-strip .strip-item:last-child{border-right:none}
-.intro-strip .strip-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--grey)}
-.intro-strip .strip-value{font-family:var(--font-display);font-size:1.1rem;font-weight:400;letter-spacing:-.01em}
-
-/* ═══════════ SHARED SECTION ═══════════ */
-.cs-section{padding:7rem 3rem}
-.section-divider{height:1px;background:linear-gradient(90deg,transparent,var(--border) 20%,var(--border) 80%,transparent)}
-.cs-section .sec-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-bottom:3rem;display:flex;align-items:center;gap:1rem}
-.cs-section .sec-label::before{content:'';width:24px;height:1px;background:var(--grey-light)}
-
-/* ═══════════ 3. THE CHALLENGE ═══════════ */
-.challenge-text{font-family:var(--font-display);font-size:clamp(1.6rem,3.5vw,2.8rem);line-height:1.25;letter-spacing:-.02em;font-weight:400;max-width:28ch}
-.challenge-text em{font-style:italic;color:var(--brand-1)}
-.challenge-sub{margin-top:2rem;font-size:1rem;color:var(--grey-light);line-height:1.8;font-weight:300;max-width:55ch}
-
-/* ═══════════ 4. THE INSIGHT ═══════════ */
-.insight-section{text-align:center;padding:8rem 3rem}
-.insight-quote{font-family:var(--font-display);font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.2;letter-spacing:-.03em;font-weight:400;max-width:22ch;margin:0 auto;font-style:italic;position:relative}
-.insight-quote::before{content:'"';position:absolute;top:-.8em;left:-.4em;font-size:5rem;color:rgba(15,23,42,.08);font-family:var(--font-display);line-height:1}
-.insight-attr{font-family:var(--font-mono);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--grey);margin-top:2rem}
-
-/* ═══════════ 5. CREATIVE DIRECTION ═══════════ */
-.creative-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
-.creative-text h3{font-family:var(--font-display);font-size:clamp(1.5rem,2.5vw,2.2rem);line-height:1.15;letter-spacing:-.02em;font-weight:400;margin-bottom:1.5rem}
-.creative-text h3 em{font-style:italic}
-.creative-text p{font-size:.95rem;color:var(--grey-light);line-height:1.8;font-weight:300;margin-bottom:1rem}
-
-/* Color palette */
-.palette{display:flex;gap:0;border-radius:12px;overflow:hidden;margin-top:2rem;height:80px}
-.palette .swatch{flex:1;position:relative;transition:flex .5s var(--ease-out-expo)}
-.palette .swatch:hover{flex:1.5}
-.palette .swatch .swatch-label{position:absolute;bottom:.6rem;left:.8rem;font-family:var(--font-mono);font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;opacity:0;transition:opacity .3s ease}
-.palette .swatch:hover .swatch-label{opacity:1}
-
-/* Typography preview */
-.type-preview{margin-top:2.5rem;border:1px solid var(--border);border-radius:12px;padding:2.5rem;background:var(--surface)}
-.type-preview .type-sample{font-family:var(--font-display);font-size:2.2rem;font-weight:400;letter-spacing:-.02em;margin-bottom:.5rem;line-height:1.2}
-.type-preview .type-body{font-family:var(--font-body);font-size:.9rem;color:var(--grey-light);font-weight:300;line-height:1.7;margin-bottom:1.5rem}
-.type-preview .type-meta{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
-
-/* Moodboard placeholder */
-.moodboard{border:1px solid var(--border);border-radius:14px;overflow:hidden;background:var(--surface);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative}
-.moodboard .mood-bg{position:absolute;inset:0;transition:transform .8s var(--ease-out-expo)}
-.moodboard:hover .mood-bg{transform:scale(1.03)}
-.moodboard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.moodboard .mood-hint{position:relative;z-index:2;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(15,23,42,.3)}
-
-/* ═══════════ 6. VISUAL EXPLORATION ═══════════ */
-.visual-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-.visual-grid.three-col{grid-template-columns:repeat(3,1fr)}
-.visual-item{border-radius:12px;overflow:hidden;background:var(--surface);border:1px solid var(--border);position:relative;transition:all .5s var(--ease-smooth)}
-.visual-item:hover{border-color:var(--border-hover);transform:translateY(-4px);box-shadow:var(--shadow-hover)}
-.visual-item .vis-bg{aspect-ratio:4/3;position:relative;overflow:hidden}
-.visual-item .vis-bg .bg-fill{position:absolute;inset:0;transition:transform .8s var(--ease-out-expo)}
-.visual-item:hover .bg-fill{transform:scale(1.06)}
-.visual-item .vis-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .8s var(--ease-out-expo)}
-.visual-item:hover .vis-bg img{transform:scale(1.06)}
-.visual-item .vis-label{padding:1.2rem 1.5rem;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
-
-/* ═══════════ 7. FINAL DESIGN EXECUTION ═══════════ */
-.final-hero{border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);margin-bottom:2rem}
-.final-hero .final-bg{aspect-ratio:16/9;position:relative;overflow:hidden}
-.final-hero .final-bg .bg-fill{position:absolute;inset:0;transition:transform 1s var(--ease-out-expo)}
-.final-hero:hover .bg-fill{transform:scale(1.03)}
-.final-hero .final-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-
-.final-alt{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:2rem;align-items:center}
-.final-alt .alt-text h4{font-family:var(--font-display);font-size:1.5rem;font-weight:400;margin-bottom:1rem;letter-spacing:-.01em}
-.final-alt .alt-text h4 em{font-style:italic}
-.final-alt .alt-text p{font-size:.9rem;color:var(--grey-light);line-height:1.7;font-weight:300}
-.final-alt .alt-visual{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--surface)}
-.final-alt .alt-visual .vis-bg{aspect-ratio:4/3;position:relative;overflow:hidden}
-.final-alt .alt-visual .vis-bg .bg-fill{position:absolute;inset:0}
-.final-alt .alt-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-
-/* ═══════════ 8. DETAIL HIGHLIGHTS ═══════════ */
-.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-.detail-card{border:1px solid var(--border);border-radius:12px;padding:2.5rem 2rem;background:var(--surface);transition:all .5s ease}
-.detail-card:hover{border-color:var(--border-hover);background:var(--surface-alt);transform:translateY(-3px)}
-.detail-card .detail-icon{font-family:var(--font-display);font-size:2rem;margin-bottom:1.2rem;color:var(--brand-1)}
-.detail-card h4{font-family:var(--font-display);font-size:1.1rem;font-weight:400;margin-bottom:.6rem}
-.detail-card p{font-size:.82rem;color:var(--grey-light);line-height:1.6;font-weight:300}
-
-/* ═══════════ 9. BEFORE VS AFTER ═══════════ */
-.bva-grid{display:grid;grid-template-columns:1fr 60px 1fr;gap:0;align-items:center}
-.bva-side{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface)}
-.bva-side .bva-img{aspect-ratio:4/3;position:relative;overflow:hidden}
-.bva-side .bva-img .bg-fill{position:absolute;inset:0}
-.bva-side .bva-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.bva-side .bva-label{padding:1.2rem 1.5rem;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);text-align:center}
-.bva-arrow{display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:1.5rem;color:var(--grey)}
-
-/* ═══════════ 10. RESULTS ═══════════ */
-.results-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.result-card{border:1px solid var(--border);border-radius:14px;padding:3.5rem 2.5rem;text-align:center;background:var(--surface);transition:all .5s ease}
-.result-card:hover{border-color:var(--border-hover);background:var(--surface-alt);transform:translateY(-4px)}
-.result-card .r-num{font-family:var(--font-display);font-size:clamp(2.5rem,5vw,3.5rem);letter-spacing:-.03em;line-height:1;margin-bottom:.6rem}
-.result-card .r-word{font-family:var(--font-display);font-size:clamp(1.4rem,2.6vw,1.9rem);letter-spacing:-.01em;line-height:1.2;margin-bottom:.9rem}
-.result-card .r-label{font-family:var(--font-mono);font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:var(--grey);margin-bottom:.8rem}
-.result-card p{font-size:.85rem;color:var(--grey-light);line-height:1.6;font-weight:300}
-
-/* ═══════════ 11. CLOSING ═══════════ */
-.closing{text-align:center;padding:10rem 3rem;position:relative}
-.closing::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:400px;height:400px;background:radial-gradient(circle,rgba(214,201,176,.04) 0%,transparent 70%);border-radius:50%;pointer-events:none}
-.closing h2{font-family:var(--font-display);font-size:clamp(2.5rem,5vw,4.5rem);line-height:1;letter-spacing:-.04em;font-weight:400;margin-bottom:1.5rem}
-.closing h2 em{font-style:italic}
-.closing p{color:var(--grey-light);font-size:1rem;margin-bottom:3rem;max-width:38ch;margin-left:auto;margin-right:auto;font-weight:300;line-height:1.7}
-.cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 2.4rem;border:1px solid rgba(15,23,42,.3);border-radius:100px;font-family:var(--font-body);font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--black);transition:all .45s var(--ease-smooth);position:relative;overflow:hidden;isolation:isolate}
-.btn::before{content:'';position:absolute;inset:0;background:var(--black);border-radius:100px;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease-out-expo);z-index:-1}
-.btn:hover::before{transform:scaleX(1);transform-origin:left}
-.btn span{position:relative;z-index:1;transition:color .4s ease}.btn:hover span{color:var(--white)}
-.btn svg{position:relative;z-index:1;transition:all .4s ease}.btn:hover svg{stroke:var(--white)}
-.btn-filled{background:var(--black);color:var(--white);border-color:var(--black)}.btn-filled::before{background:var(--white)}.btn-filled:hover span{color:var(--black)}.btn-filled:hover svg{stroke:var(--black)}
-
-/* Reveal */
-.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s var(--ease-out-expo)}.reveal.visible{opacity:1;transform:translateY(0)}
-.r-d1{transition-delay:.1s}.r-d2{transition-delay:.2s}.r-d3{transition-delay:.3s}
-
-footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--grey);font-weight:300}footer a{transition:color .3s}footer a:hover{color:var(--black)}
-
-/* Responsive */
-@media(max-width:1024px){.creative-grid{grid-template-columns:1fr;gap:3rem}.final-alt{grid-template-columns:1fr}.detail-grid{grid-template-columns:1fr 1fr}.results-grid{grid-template-columns:1fr 1fr}.visual-grid.three-col{grid-template-columns:1fr 1fr}}
-@media(max-width:768px){
-  nav{padding:1.2rem 1.5rem}.cs-hero{padding:0 1.5rem 3rem;min-height:80vh}
-  .intro-strip{grid-template-columns:1fr 1fr}.intro-strip .strip-item{padding:1.5rem}.intro-strip .strip-item:nth-child(2){border-right:none}
-  .cs-section{padding:4rem 1.5rem}.insight-section{padding:5rem 1.5rem}
-  .visual-grid{grid-template-columns:1fr}.visual-grid.three-col{grid-template-columns:1fr}
-  .detail-grid{grid-template-columns:1fr}.results-grid{grid-template-columns:1fr}
-  .bva-grid{grid-template-columns:1fr;gap:1rem}.bva-arrow{transform:rotate(90deg)}
-  .closing{padding:6rem 1.5rem}.cta-buttons{flex-direction:column;align-items:center}
-  footer{flex-direction:column;gap:1rem;text-align:center;padding:2rem 1.5rem}
-}
-
-/* Reduced motion */
-@media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0ms !important;transition-duration:.01ms !important}
-  html{scroll-behavior:auto}
-  .reveal{opacity:1 !important;transform:none !important}
-}
-</style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
-<link rel="stylesheet" href="styles/accessibility-baseline.css">
-<meta property="og:image:alt" content="DUB — Case Study — Himanshu Narwaria">
-<meta name="author" content="Himanshu Narwaria">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<script type="application/ld+json">{
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DUB — Case Study — Himanshu Narwaria</title>
+  <meta name="description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
+  <meta name="author" content="Himanshu Narwaria">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#f4f4ef">
+  <link rel="canonical" href="https://www.himanshunarwaria.in/dub.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.himanshunarwaria.in/dub.html">
+  <meta property="og:site_name" content="Himanshu Narwaria">
+  <meta property="og:title" content="DUB — Case Study — Himanshu Narwaria">
+  <meta property="og:description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
+  <meta property="og:image" content="https://www.himanshunarwaria.in/images/hero/og-cover.jpg">
+  <meta property="og:image:alt" content="DUB — Case Study — Himanshu Narwaria">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DUB — Case Study — Himanshu Narwaria">
+  <meta name="twitter:description" content="Case study: a bold, high-contrast identity for DUB — campaign creatives and a consistent social media design system by Himanshu Narwaria.">
+  <meta name="twitter:image" content="https://www.himanshunarwaria.in/images/hero/og-cover.jpg">
+  <link rel="icon" type="image/png" href="images/Icons/fav.png">
+  <link rel="apple-touch-icon" href="images/Icons/fav.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Outfit:wght@400;500;600&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/case-study.css">
+  <link rel="stylesheet" href="styles/site-footer.css">
+  <link rel="stylesheet" href="styles/accessibility-baseline.css">
+  <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "CreativeWork",
   "@id": "https://www.himanshunarwaria.in/dub.html#work",
@@ -236,204 +49,155 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
   }
 }</script>
 </head>
-<body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="cursor" id="cursor"></div>
+<body class="case-study-page" id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="cs-header">
+    <div class="cs-header-inner">
+      <a class="cs-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <nav class="cs-nav" aria-label="Primary navigation">
+        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="services.html">Services</a>
+        <a href="blog/">Blog</a>
+        <a href="about.html">About</a>
+        <a class="cs-nav-cta" href="index.html#contact">Start a project</a>
+      </nav>
+    </div>
+  </header>
+  <main class="cs-shell" id="main-content" tabindex="-1">
+    <nav class="cs-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="social-media.html">Social Media</a><span aria-hidden="true">/</span>
+      <span aria-current="page">Dravida Utkala Banga</span>
+    </nav>
 
-<nav>
-  <a href="index.html" class="logo">Himanshu Narwaria</a>
-  <a href="ads.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>All Case Studies</a>
-</nav>
-<main id="main-content" tabindex="-1">
-
-<!-- ═══ 1. HERO ═══ -->
-<section class="cs-hero">
-  <div class="hero-bg"></div>
-  <div class="cs-label">Case Study — Social + Campaign</div>
-  <h1>DUB</h1>
-  <p class="hero-tagline">Bold heritage food branding — regional pride meets sharp, high-contrast design for Hyderabad's Odia &amp; Bengali kitchen.</p>
-</section>
-
-<!-- ═══ 2. INTRO STRIP ═══ -->
-<div class="intro-strip reveal">
-  <div class="strip-item"><span class="strip-label">Industry</span><span class="strip-value">Food &amp; Culture</span></div>
-  <div class="strip-item"><span class="strip-label">Scope</span><span class="strip-value">Social Media + Campaigns</span></div>
-  <div class="strip-item"><span class="strip-label">Role</span><span class="strip-value">Art Direction &amp; Design</span></div>
-  <div class="strip-item"><span class="strip-label">Duration</span><span class="strip-value">8 Weeks</span></div>
-</div>
-
-<!-- ═══ 3. THE CHALLENGE ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">The Challenge</div>
-  <h2 class="challenge-text reveal">DUB needed a visual identity with <em>bold cultural energy</em> — proud, distinctive, and instantly recognizable in every feed.</h2>
-  <p class="challenge-sub reveal">The existing brand presence felt too generic for a restaurant with this much heritage. Social media lacked consistency and the visual language didn't communicate the cultural pride the brand is built on. We needed to bridge that gap without losing authenticity.</p>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 4. THE INSIGHT ═══ -->
-<section class="insight-section">
-  <div class="sec-label reveal" style="justify-content:center">The Insight</div>
-  <blockquote class="insight-quote reveal">Heritage is not quiet. Every dish carries a story — the design should tell it loudly and proudly.</blockquote>
-  <p class="insight-attr reveal">Design Philosophy — DUB</p>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 5. CREATIVE DIRECTION ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Creative Direction</div>
-  <div class="creative-grid">
-    <div class="creative-text reveal">
-      <h3>High-contrast boldness with <em>unapologetic</em> energy</h3>
-      <p>We developed a visual system rooted in deep reds, warm terracotta, and confident typographic hierarchy. Every element serves a purpose — nothing is decorative, everything communicates.</p>
-      <p>The palette draws from the food and its roots: terracotta clay, deep spice reds, and warm cream. Typography pairs a refined serif for headlines with a clean sans-serif for body text.</p>
-
-      <!-- Color Palette -->
-      <div class="palette">
-        <div class="swatch" style="background:#0a0a0a"><span class="swatch-label" style="color:#ffffff">#0a0a0a</span></div>
-        <div class="swatch" style="background:#1a1a1a"><span class="swatch-label" style="color:#ffffff">#1a1a1a</span></div>
-        <div class="swatch" style="background:#ff3333"><span class="swatch-label" style="color:#fff">#ff3333</span></div>
-        <div class="swatch" style="background:#cc0000"><span class="swatch-label" style="color:#fff">#cc0000</span></div>
-        <div class="swatch" style="background:#ffffff"><span class="swatch-label" style="color:#1a1a1a">#ffffff</span></div>
+    <div class="cs-open">
+      <div>
+        <p class="cs-eyebrow">Social media design</p>
+        <h1>Dravida Utkala Banga<span class="cs-h1-sub">Multi-cuisine food hub, Manikonda</span></h1>
+        <p class="cs-summary">Instagram design for a Hyderabad restaurant serving two regional traditions at once — Odia and Bengali — where the creative has to say which is which.</p>
+        <p class="cs-role"><b>Social media design and campaign artwork</b>Feed posts, festival campaigns and stories · 38 pieces</p>
+        <div class="cs-open-links"><a class="cs-link" href="social-media/social-dub.html">See all 38 pieces <span aria-hidden="true">↗</span></a><a class="cs-link" href="#delivered">What was delivered <span aria-hidden="true">↗</span></a></div>
       </div>
+      <figure class="cs-open-figure">
+        <img src="images/social-media/dub/image-02.webp" alt="Pakhala Dibasa festival post — an Odia thali shot from above inside a carved temple arch on a deep red ground" width="900" height="1200" style="--nat:900px" sizes="(max-width:1000px) 100vw, 52vw" fetchpriority="high" decoding="async">
+      </figure>
+    </div>
+    <dl class="cs-facts">
+      <div class="cs-fact"><dt>Client</dt><dd>Dravida Utkala Banga</dd></div>
+      <div class="cs-fact"><dt>Where</dt><dd>Manikonda, Hyderabad</dd></div>
+      <div class="cs-fact"><dt>Platform</dt><dd>Instagram</dd></div>
+      <div class="cs-fact"><dt>Formats</dt><dd>4:5 and 3:4 feed, festival campaigns</dd></div>
+      <div class="cs-fact"><dt>Pieces</dt><dd>38 in the collection</dd></div>
+    </dl>
+    <section class="cs-section"><p class="cs-lede">A restaurant named after three regions — <b>Dravida, Utkala, Banga</b> — has a harder job than most: a customer needs to know which tradition a dish belongs to before they can want it. That single problem shapes most of the decisions on this account.</p></section>
 
-      <!-- Typography Preview -->
-      <div class="type-preview">
-        <div class="type-sample">Bold Impact</div>
-        <div class="type-body">When design hits hard, people stop scrolling. Every frame demands attention. Every detail is a deliberate choice.</div>
-        <div class="type-meta">Playfair Display / Outfit — Design System</div>
+    <section class="cs-section" aria-labelledby="s-1">
+      <div class="cs-section-head">
+        <h2 id="s-1">The calendar is the content plan</h2>
+        <p>Rather than generic offer posts, the feed runs on the festivals its customers already keep — which is also when people go looking for food from home.</p>
       </div>
-    </div>
-
-    <div class="reveal r-d1">
-      <div class="moodboard">
-        <div class="mood-bg" style="background:linear-gradient(135deg,#0a0a0a,#1a1a1a,#ff3333)"></div>
-        <img src="images/social-media/dub/image-02.webp" alt="DUB social media creatives by Himanshu Narwaria" loading="lazy" width="900" height="1200" decoding="async">
+      <div class="cs-split">
+        <figure class="cs-figure"><img src="images/social-media/dub/image-02.webp" alt="Pakhala Dibasa post — thali photographed from directly overhead, framed by a carved arch, with the dates March 20 to 22 in a pill and the line Tradition served right" width="900" height="1200" style="--nat:900px" loading="lazy" decoding="async"></figure>
+        <div class="cs-aside">
+          <h3>A carved arch, and a date you can act on</h3>
+          <p>The <b>Pakhala Dibasa</b> piece is built for the Odia rice festival and carries the dates in a pill under the title, so the post doubles as a notice.</p>
+          <p>The frame is a carved temple arch in the Kalinga idiom, drawn in relief around a deep red ground. It gives the festival set a recognisable shape without needing the logo to grow.</p>
+          <p>The thali is shot from directly overhead and centred inside the arch, which is the only way to read twelve small bowls at feed size.</p>
+          
+        </div>
       </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-2">
+      <div class="cs-section-head">
+        <h2 id="s-2">Naming the region, not just the dish</h2>
+        
+      </div>
+      <figure class="cs-figure">
+        <img src="images/social-media/dub/image-14.webp" alt="Lunch post showing a copper handi of Kolkata-style chicken biryani and an Odia veg thali, each labelled with a leader line, above a location line reading Dravida Utkala Banga, Manikonda" width="900" height="1126" style="--nat:900px" loading="lazy" decoding="async">
+        <figcaption>Two dishes, two leader lines: <b>Kolkata Style Chicken Biryani</b> and <b>Odia Veg Thali</b>. Labelling the tradition rather than only the dish is the whole point for a kitchen that runs both, and it lets one frame carry two menus. The headline sets the register — *Lunch is not a Meal, It’s a ritual* — and the address closes the frame.</figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-3">
+      <div class="cs-section-head">
+        <h2 id="s-3">Seasonal work built as a composite</h2>
+        
+      </div>
+      <figure class="cs-figure">
+        <img src="images/social-media/dub/image-06.webp" alt="Winter campaign — the real Dravida Utkala Banga shopfront composited into a snowbound mountain pass, with a penguin looking towards it and the line In Search Of Something Terrific" width="900" height="1200" style="--nat:900px" loading="lazy" decoding="async">
+        <figcaption>The winter piece lifts the restaurant’s <b>real shopfront</b>, signage and all, and sets it into a snowbound pass. It is a montage rather than a photograph of a place — the storefront is theirs, the mountain is not — and it works because the sign stays legible at the centre of the frame.<span class="cs-simulated">Simulated application, not a photograph</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-section" aria-labelledby="delivered">
+      <div class="cs-section-head">
+        <h2 id="delivered">What was delivered</h2>
+        <p>Counted from the artwork in the collection, grouped by the frame each piece was built for.</p>
+      </div>
+      <ul class="cs-delivered"><li><span class="cs-d-count">20</span><span>3:4 feed posts — festivals, menus and signature dishes</span></li><li><span class="cs-d-count">15</span><span>4:5 posts, including the campaign composites</span></li><li><span class="cs-d-count">3</span><span>A square piece, a story and one taller frame</span></li></ul>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-5">
+      <div class="cs-section-head">
+        <h2 id="s-5">A wider look at the set</h2>
+        <p>Open any piece for the full-size artwork, or go through to the complete collection.</p>
+      </div>
+      <div class="cs-gallery"><a href="images/social-media/dub/image-02.webp" target="_blank" rel="noopener noreferrer" aria-label="View DUB Pakhala Dibasa festival post full size"><img src="images/social-media/dub/image-02.webp" alt="DUB Pakhala Dibasa festival post" width="900" height="1200" style="--nat:900px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-06.webp" target="_blank" rel="noopener noreferrer" aria-label="View DUB winter campaign composite full size"><img src="images/social-media/dub/image-06.webp" alt="DUB winter campaign composite" width="900" height="1200" style="--nat:900px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-14.webp" target="_blank" rel="noopener noreferrer" aria-label="View DUB lunch post with labelled biryani and thali full size"><img src="images/social-media/dub/image-14.webp" alt="DUB lunch post with labelled biryani and thali" width="900" height="1126" style="--nat:900px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-03.webp" target="_blank" rel="noopener noreferrer" aria-label="View Dravida Utkala Banga Instagram design by Himanshu Narwaria full size"><img src="images/social-media/dub/image-03.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="640" height="854" style="--nat:640px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-08.webp" target="_blank" rel="noopener noreferrer" aria-label="View Dravida Utkala Banga Instagram design by Himanshu Narwaria full size"><img src="images/social-media/dub/image-08.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="640" height="640" style="--nat:640px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-12.webp" target="_blank" rel="noopener noreferrer" aria-label="View Dravida Utkala Banga Instagram design by Himanshu Narwaria full size"><img src="images/social-media/dub/image-12.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="640" height="800" style="--nat:640px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-20.webp" target="_blank" rel="noopener noreferrer" aria-label="View Dravida Utkala Banga Instagram design by Himanshu Narwaria full size"><img src="images/social-media/dub/image-20.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="640" height="854" style="--nat:640px" loading="lazy" decoding="async"></a><a href="images/social-media/dub/image-10.webp" target="_blank" rel="noopener noreferrer" aria-label="View Dravida Utkala Banga Instagram design by Himanshu Narwaria full size"><img src="images/social-media/dub/image-10.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="900" height="1126" style="--nat:900px" loading="lazy" decoding="async"></a></div>
+      <div class="cs-gallery-foot">
+        <p class="cs-gallery-count">8 of 38 shown</p>
+        <a class="cs-link" href="social-media/social-dub.html">View the complete Dravida Utkala Banga collection <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="cs-section" aria-labelledby="s-6">
+      <div class="cs-section-head">
+        <h2 id="s-6">Look closer</h2>
+        
+      </div>
+      <ul class="cs-links"><li><a href="social-media/social-dub.html"><span class="cs-link-label">Complete Dravida Utkala Banga collection <span aria-hidden="true">↗</span></span><span class="cs-link-note">38 pieces</span></a></li><li><a href="meta-ads/meta-dub.html"><span class="cs-link-label">Dravida Utkala Banga paid social creative <span aria-hidden="true">↗</span></span><span class="cs-link-note">Meta ads</span></a></li><li><a href="social-media.html"><span class="cs-link-label">Other social media clients <span aria-hidden="true">↗</span></span><span class="cs-link-note">Collection</span></a></li></ul>
+    </section>
+
+    <section class="cs-invite" aria-labelledby="invite-title">
+      <h2 id="invite-title">Serving a regional cuisine people have to be introduced to?</h2>
+      <p>Food that needs explaining is a design problem before it is a marketing one. Tell me what is on the menu and who you are cooking it for.</p>
+      <div class="cs-invite-links"><a class="cs-link" href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a><a class="cs-link" href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a></div>
+      <div class="cs-next">
+        <div style="grid-column:1/-1"><p class="cs-next-label">Related work</p></div>
+        <a href="nomme.html"><img src="images/thumbnail/social-media/nomme.webp" alt="Nomme social media design" width="750" height="750" style="--nat:750px" loading="lazy" decoding="async"><h3>Nomme</h3><p>Coffee theatre and patisserie, Hyderabad</p></a>
+        <a href="pista.html"><img src="images/thumbnail/social-media/pistahouse.webp" alt="Pista House social media design" width="750" height="750" style="--nat:750px" loading="lazy" decoding="async"><h3>Pista House</h3><p>Hyderabadi haleem and biryani institution</p></a>
+      </div>
+    </section>
+  </main>
+<footer class="global-footer">
+    <div class="global-footer-inner">
+      <div class="footer-identity">
+        <p class="footer-brand">Himanshu Narwaria</p>
+        <p class="footer-role">Co-founder at <a href="https://xaviklabs.com/team" target="_blank" rel="noopener noreferrer">Xavik Labs</a></p>
+        <p class="footer-place">Agra, India · Working worldwide</p>
+      </div>
+      <nav class="footer-group" aria-labelledby="footer-group-work">
+        <h2 class="footer-group-title" id="footer-group-work">Work</h2>
+        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-services">
+        <h2 class="footer-group-title" id="footer-group-services">Services</h2>
+        <ul><li><a href="services.html">All services</a></li><li><a href="web-design.html">Web design</a></li><li><a href="social-media-management.html">Social media management</a></li><li><a href="graphic-design.html">Graphic design</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-blog">
+        <h2 class="footer-group-title" id="footer-group-blog">Blog</h2>
+        <ul><li><a href="blog/">All articles</a></li><li><a href="blog/amazon-listing-design-guide-increase-conversions.html">Amazon listing design guide</a></li><li><a href="blog/social-media-design-increase-sales-case-studies.html">Social media design &amp; sales</a></li><li><a href="blog/social-media-design-process-explained.html">The social media design process</a></li></ul>
+      </nav>
+      <nav class="footer-group" aria-labelledby="footer-group-connect">
+        <h2 class="footer-group-title" id="footer-group-connect">Connect</h2>
+        <ul><li><a href="about.html">About Himanshu</a></li><li><a href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a></li><li><a href="https://www.linkedin.com/in/himanshunarwaria" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://www.instagram.com/himanshunarwaria" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul>
+      </nav>
     </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 6. VISUAL EXPLORATION ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Visual Exploration</div>
-  <div class="visual-grid reveal">
-    <div class="visual-item"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#0a0a0a,#1a1a1a)"></div><img src="images/social-media/dub/image-06.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1200" decoding="async"></div><div class="vis-label">Instagram feed creative</div></div>
-    <div class="visual-item"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#2a0000,#440000)"></div><img src="images/social-media/dub/image-14.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1126" decoding="async"></div><div class="vis-label">Campaign creative</div></div>
-    <div class="visual-item"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#1a1a1a,#cc0000)"></div><img src="images/social-media/dub/image-21.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1200" decoding="async"></div><div class="vis-label">Promotional creative</div></div>
-    <div class="visual-item"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#ffffff,#5a4a38)"></div><img src="images/social-media/dub/image-31.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1200" decoding="async"></div><div class="vis-label">Story-format creative</div></div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 7. FINAL DESIGN EXECUTION ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Final Design Execution</div>
-
-  <!-- Full-width hero mockup -->
-  <div class="final-hero reveal">
-    <div class="final-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#0a0a0a,#1a1a1a,#ff3333)"></div><img src="images/social-media/dub/image-10.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1126" decoding="async"></div>
-  </div>
-
-  <!-- Alternating layout -->
-  <div class="final-alt reveal">
-    <div class="alt-text">
-      <h4>Campaign <em>System</em></h4>
-      <p>A complete Instagram grid system with feed posts, carousels, and story templates — all sharing the same typographic rhythm and color language. Designed for maximum visual impact at every touchpoint.</p>
+    <div class="global-footer-base">
+      <p>© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>
+      <a href="#top">Back to top</a>
     </div>
-    <div class="alt-visual"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#2a0000,#440000)"></div><img src="images/social-media/dub/image-27.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1126" decoding="async"></div></div>
-  </div>
-
-  <div class="final-alt reveal" style="margin-top:2rem">
-    <div class="alt-visual"><div class="vis-bg"><div class="bg-fill" style="background:linear-gradient(135deg,#1a1a1a,#cc0000)"></div><img src="images/social-media/dub/image-37.webp" alt="DUB social media creative by Himanshu Narwaria" loading="lazy" width="900" height="1200" decoding="async"></div></div>
-    <div class="alt-text">
-      <h4>Cultural <em>Storytelling</em></h4>
-      <p>Extended the visual language to event graphics, festival campaigns, and promotional banners. Every customer touchpoint reinforces the proud, heritage-first positioning.</p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 8. DETAIL HIGHLIGHTS ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Detail Highlights</div>
-  <div class="detail-grid">
-    <div class="detail-card reveal">
-      <div class="detail-icon">Aa</div>
-      <h4>Typography</h4>
-      <p>Playfair Display for editorial headlines paired with Outfit for clean body text. Weight contrasts create clear visual hierarchy.</p>
-    </div>
-    <div class="detail-card reveal r-d1">
-      <div class="detail-icon">⊞</div>
-      <h4>Spacing System</h4>
-      <p>8px base grid with generous margins. Whitespace is treated as a design element — every gap is intentional.</p>
-    </div>
-    <div class="detail-card reveal r-d2">
-      <div class="detail-icon">◐</div>
-      <h4>Color Precision</h4>
-      <p>A 5-color palette grounded in raw contrast. Deep reds and warm neutrals create cultural richness with maximum impact.</p>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 9. BEFORE VS AFTER ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Before vs After</div>
-  <div class="bva-grid reveal">
-    <div class="bva-side">
-      <div class="bva-img"><div class="bg-fill" style="background:linear-gradient(135deg,#888,#666,#444)"></div></div>
-      <div class="bva-label">Before — Generic social presence</div>
-    </div>
-    <div class="bva-arrow">→</div>
-    <div class="bva-side">
-      <div class="bva-img"><div class="bg-fill" style="background:linear-gradient(135deg,#0a0a0a,#1a1a1a,#ff3333)"></div></div>
-      <div class="bva-label">After — Bold heritage identity</div>
-    </div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 10. RESULTS ═══ -->
-<section class="cs-section">
-  <div class="sec-label reveal">Outcome</div>
-  <div class="results-grid">
-    <div class="result-card reveal"><div class="r-word">Unmistakable</div><p>A raw, high-contrast identity that is recognizable at scroll speed — before the logo is even read.</p></div>
-    <div class="result-card reveal r-d1"><div class="r-word">Launch-ready</div><p>A repeatable campaign framework that builds anticipation while keeping every drop coherent.</p></div>
-    <div class="result-card reveal r-d2"><div class="r-word">Culture-first</div><p>Design decisions rooted in the brand’s Odia and Bengali heritage rather than generic restaurant templates.</p></div>
-  </div>
-</section>
-
-<div class="section-divider"></div>
-
-<!-- ═══ 11. CLOSING ═══ -->
-<section class="closing">
-  <h2 class="reveal">Building brands through<br><em>thoughtful design.</em></h2>
-  <p class="reveal r-d1">Every project is a chance to create something that matters.</p>
-  <div class="cta-buttons reveal r-d2">
-    <a href="index.html#work" class="btn btn-filled"><span>View More Work</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
-    <a href="index.html#contact" class="btn"><span>Get in Touch</span></a>
-  </div>
-</section>
-
-</main>
-<footer><span>&copy; 2025 Himanshu Narwaria</span><a href="index.html">Back to Home</a></footer>
-
-<script>
-const cursor=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;
-document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});
-function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();
-document.querySelectorAll('a,button,.btn,.visual-item,.moodboard,.detail-card,.result-card').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});
-const reveals=document.querySelectorAll('.reveal');
-const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
-reveals.forEach(r=>obs.observe(r));
-</script>
-<script src="protect.js"></script></body>
+  </footer>
+  <script src="protect.js"></script>
+</body>
 </html>

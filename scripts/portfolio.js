@@ -12,14 +12,12 @@
   const cards = [...grid.querySelectorAll('[data-work-card]')];
   const filters = [...document.querySelectorAll('[data-filter]')];
   const status = document.getElementById('work-status');
-  const more = document.getElementById('work-show-more');
   const returnKey = 'hn-portfolio-return-v1';
   const categories = new Set(data.categories.map(category => category.id));
-  let category = 'all';
-  let expanded = false;
+  let category = 'websites';
   let animations = [];
   let scrollTimer;
-  const alias = { '#selected-social': 'social', '#selected-ads': 'ads', '#selected-listings': 'ecommerce' };
+  const alias = { '#selected-social': 'social', '#selected-ads': 'ads', '#selected-listings': 'listing' };
   const motion = (element, duration = 240) => {
     if (reduced.matches || !element.animate) return;
     const animation = element.animate([{ opacity: .4, transform: 'translateY(7px)' }, { opacity: 1, transform: 'none' }], { duration, easing: 'cubic-bezier(.22,1,.36,1)' });
@@ -29,31 +27,28 @@
   reduced.addEventListener('change', () => { if (reduced.matches) animations.forEach(animation => animation.cancel()); });
 
   function saveState(extra = {}) {
-    const state = { category, expanded, scrollY: window.scrollY, ...extra };
+    const state = { category, scrollY: window.scrollY, ...extra };
     try { history.replaceState({ ...history.state, portfolioWork: state }, '', location.href); } catch { /* Work remains usable with history disabled. */ }
     return state;
   }
 
   function filterWork(animate = false, updateURL = false) {
     animations.forEach(animation => animation.cancel());
-    const visible = cards.filter(card => (category === 'all' || card.dataset.categories.split(' ').includes(category)) && (category !== 'all' || expanded || card.dataset.curated === 'true'));
+    const visible = cards.filter(card => card.dataset.categories.split(' ').includes(category));
     cards.forEach(card => {
       card.hidden = !visible.includes(card);
-      card.classList.toggle('is-featured', card === visible[0]);
       if (animate && !card.hidden) motion(card);
     });
     filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === category)));
     const label = data.categories.find(item => item.id === category).label;
-    status.textContent = category === 'all' ? `${visible.length} of ${cards.length} projects · ${expanded ? 'All projects' : 'Curated selection'}` : `${visible.length} ${visible.length === 1 ? 'project' : 'projects'} · ${label}`;
+    status.textContent = `${String(visible.length).padStart(2, '0')} projects · ${label}`;
     const collection = document.getElementById('work-collection-link');
     const selectedCategory = data.categories.find(item => item.id === category);
     collection.href = selectedCategory.collection || '#work-collections';
-    collection.firstChild.textContent = selectedCategory.collection ? `Explore all ${label.toLowerCase()} ` : 'Browse collections ';
-    more.hidden = category !== 'all';
-    more.textContent = expanded ? 'Show curated selection ↑' : `Show all ${cards.length} projects ↗`;
+    collection.firstChild.textContent = selectedCategory.collection ? `View ${label === 'Website' ? 'all websites' : label === 'Listing' ? 'all listings' : label.toLowerCase() + ' collection'} ` : 'Browse collections ';
     if (updateURL) {
       const url = new URL(location.href);
-      category === 'all' ? url.searchParams.delete('work') : url.searchParams.set('work', category);
+      url.searchParams.set('work', category);
       if (alias[url.hash] || url.hash.startsWith('#world-')) url.hash = 'work';
       try { history.replaceState(history.state, '', url); } catch { /* Filters do not require history. */ }
       saveState();
@@ -61,12 +56,12 @@
   }
 
   const saved = history.state?.portfolioWork;
-  const requested = new URLSearchParams(location.search).get('work');
+  const requestedValue = new URLSearchParams(location.search).get('work');
+  const requested = requestedValue === 'ecommerce' ? 'listing' : requestedValue;
   if (categories.has(requested)) category = requested;
   else if (saved && categories.has(saved.category)) category = saved.category;
-  expanded = !!saved?.expanded;
   if (alias[location.hash]) category = alias[location.hash];
-  if (location.hash.startsWith('#world-')) { category = 'all'; expanded = true; }
+  if (location.hash.startsWith('#world-')) { category = document.getElementById(location.hash.slice(1))?.dataset.categories?.split(' ')[0] || category; }
   document.querySelector('.work-filters').hidden = false;
   filterWork();
   filters.forEach(button => button.addEventListener('click', () => {
@@ -74,12 +69,6 @@
     filterWork(true, true);
     // The existing button stays in place and keeps keyboard focus.
   }));
-  more.addEventListener('click', () => {
-    expanded = !expanded;
-    filterWork(true, true);
-    if (expanded) cards.find(card => card.dataset.curated !== 'true')?.querySelector('a').focus({ preventScroll: true });
-    else { filters[0].focus({ preventScroll: true }); document.querySelector('.work-toolbar').scrollIntoView({ block: 'start', behavior: 'instant' }); }
-  });
   window.addEventListener('scroll', () => {
     clearTimeout(scrollTimer);
     scrollTimer = setTimeout(() => saveState(), 120);
@@ -103,7 +92,7 @@
     } catch { /* Storage access is optional. */ }
     const state = isBack ? history.state?.portfolioWork || returning : returning;
     if (state && categories.has(state.category)) {
-      category = state.category; expanded = !!state.expanded; filterWork();
+      category = state.category; filterWork();
       requestAnimationFrame(() => {
         const card = cards.find(item => item.dataset.workCard === state.focusProject && !item.hidden);
         card?.querySelector('[data-project-link]')?.focus({ preventScroll: true });
@@ -117,7 +106,7 @@
   window.addEventListener('pageshow', restoreVisit);
   window.addEventListener('hashchange', () => {
     if (alias[location.hash]) { category = alias[location.hash]; filterWork(true); }
-    else if (location.hash.startsWith('#world-')) { category = 'all'; expanded = true; filterWork(); document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'start' }); }
+    else if (location.hash.startsWith('#world-')) { category = document.getElementById(location.hash.slice(1))?.dataset.categories?.split(' ')[0] || category; filterWork(); document.getElementById(location.hash.slice(1))?.scrollIntoView({ block: 'start' }); }
   });
 
   // Real second screens; touch and keyboard users get the same explicit toggle.

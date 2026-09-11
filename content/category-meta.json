@@ -1,0 +1,132 @@
+{
+  "websites": {
+    "file": "websites.html",
+    "title": "Website Case Studies — Himanshu Narwaria",
+    "description": "Website design and development case studies by Himanshu Narwaria — Padma Shree Travels, NAFUME, Xavik Labs, Pankhuri, and a UPSC quiz app. Real projects, live links.",
+    "keywords": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://www.himanshunarwaria.in/websites.html",
+    "ogType": "website",
+    "ogTitle": "Website Case Studies — Himanshu Narwaria",
+    "ogDescription": "Website design and development case studies — travel, e-commerce, studio, restaurant, and education projects.",
+    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImageAlt": "Website Case Studies — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Website Case Studies — Himanshu Narwaria",
+    "twitterDescription": "Website design and development case studies — travel, e-commerce, studio, restaurant, and education projects.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://www.himanshunarwaria.in/websites.html#webpage",
+      "url": "https://www.himanshunarwaria.in/websites.html",
+      "name": "Website Case Studies — Himanshu Narwaria",
+      "description": "Website design and development case studies by Himanshu Narwaria — Padma Shree Travels, NAFUME, Xavik Labs, Pankhuri, and a UPSC quiz app. Real projects, live links.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      }
+    },
+    "h1": "Website Case Studies"
+  },
+  "social": {
+    "file": "social-media.html",
+    "title": "Social Media Design Portfolio — Himanshu Narwaria",
+    "description": "Social media design portfolio by Himanshu Narwaria — scroll-stopping Instagram, Facebook & LinkedIn creatives for 15+ brands across India. View brand case studies.",
+    "keywords": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://www.himanshunarwaria.in/social-media.html",
+    "ogType": "website",
+    "ogTitle": "Social Media Design Portfolio — Himanshu Narwaria",
+    "ogDescription": "Scroll-stopping Instagram, Facebook & LinkedIn creatives for 15+ brands across India. Social media design by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/thumbnail/social-media/dub.webp",
+    "ogImageAlt": "Social Media Design Portfolio — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Social Media Design Portfolio — Himanshu Narwaria",
+    "twitterDescription": "Scroll-stopping Instagram, Facebook &amp; LinkedIn creatives for 15+ brands across India. Social media design by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/thumbnail/social-media/dub.webp",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Social Media Design Portfolio — Himanshu Narwaria",
+      "description": "Social media design portfolio showcasing Instagram, Facebook, YouTube, and LinkedIn creatives for 15+ brands across India.",
+      "url": "https://www.himanshunarwaria.in/social-media.html",
+      "author": {
+        "@type": "Person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html",
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    "h1": "Social Media Designs"
+  },
+  "listing": {
+    "file": "listings.html",
+    "title": "Amazon Listing Design Portfolio — Himanshu Narwaria",
+    "description": "Amazon listing design portfolio by Himanshu Narwaria — conversion-optimized product images, A+ content, and infographics for 17+ brands. Proven 42% avg. CTR increase.",
+    "keywords": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://www.himanshunarwaria.in/listings.html",
+    "ogType": "website",
+    "ogTitle": "Amazon Listing Design Portfolio — Himanshu Narwaria",
+    "ogDescription": "Conversion-optimized Amazon product listing designs for 17+ brands. Hero images, A+ content, infographics by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/listing/umai/Picture1.webp",
+    "ogImageAlt": "Amazon Listing Design Portfolio — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Amazon Listing Design Portfolio — Himanshu Narwaria",
+    "twitterDescription": "Conversion-optimized Amazon product listing designs for 17+ brands. Hero images, A+ content, infographics by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/listing/umai/Picture1.webp",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Amazon Listing Design Portfolio — Himanshu Narwaria",
+      "description": "Amazon listing design portfolio with conversion-optimized product images, A+ content, infographics, and comparison charts for 17+ brands.",
+      "url": "https://www.himanshunarwaria.in/listings.html",
+      "author": {
+        "@type": "Person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html",
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    "h1": "Amazon Listings"
+  },
+  "ads": {
+    "file": "meta-ads.html",
+    "title": "Meta Ads Design Portfolio — Himanshu Narwaria",
+    "description": "Meta Ads creative portfolio by Himanshu Narwaria — high-converting Facebook & Instagram ad designs for 10+ brands. Scroll-stopping creatives that drive ROAS.",
+    "keywords": null,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "canonical": "https://www.himanshunarwaria.in/meta-ads.html",
+    "ogType": "website",
+    "ogTitle": "Meta Ads Design Portfolio — Himanshu Narwaria",
+    "ogDescription": "High-converting Facebook & Instagram ad creatives for 10+ brands. Meta Ads design by Himanshu Narwaria.",
+    "ogImage": "https://www.himanshunarwaria.in/images/thumbnail/meta-ads/nomme.webp",
+    "ogImageAlt": "Meta Ads Design Portfolio — Himanshu Narwaria",
+    "twitterCard": "summary_large_image",
+    "twitterTitle": "Meta Ads Design Portfolio — Himanshu Narwaria",
+    "twitterDescription": "High-converting Facebook &amp; Instagram ad creatives for 10+ brands. Meta Ads design by Himanshu Narwaria.",
+    "twitterImage": "https://www.himanshunarwaria.in/images/thumbnail/meta-ads/nomme.webp",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Meta Ads Design Portfolio — Himanshu Narwaria",
+      "description": "Meta Ads creative portfolio showcasing high-converting Facebook and Instagram ad designs for 10+ brands across food, fashion, finance, and education sectors.",
+      "url": "https://www.himanshunarwaria.in/meta-ads.html",
+      "author": {
+        "@type": "Person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html",
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    "h1": "Meta Ads Creatives"
+  }
+}

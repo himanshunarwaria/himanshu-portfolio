@@ -1,12 +1,8 @@
 {
   "categories": [
     {
-      "id": "all",
-      "label": "All"
-    },
-    {
       "id": "websites",
-      "label": "Websites",
+      "label": "Website",
       "collection": "websites.html"
     },
     {
@@ -15,14 +11,9 @@
       "collection": "social-media.html"
     },
     {
-      "id": "ecommerce",
-      "label": "E-commerce",
+      "id": "listing",
+      "label": "Listing",
       "collection": "listings.html"
-    },
-    {
-      "id": "visual",
-      "label": "Visual Experiments",
-      "collection": "AI-FILM/clips/"
     },
     {
       "id": "ads",
@@ -36,8 +27,7 @@
       "title": "NAFUME",
       "type": "website",
       "categories": [
-        "websites",
-        "ecommerce"
+        "websites"
       ],
       "discipline": "Web design & development",
       "summary": "A perfume storefront built around scent, story, and a clear path to discovery.",
@@ -172,6 +162,7 @@
         }
       ],
       "caseStudy": "nomme.html",
+      "workPage": "social-media/social-nomme.html",
       "curated": true
     },
     {
@@ -210,6 +201,64 @@
         }
       ],
       "caseStudy": "dub.html",
+      "workPage": "social-media/social-dub.html",
+      "curated": true
+    },
+    {
+      "id": "pista",
+      "title": "Pista House",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Festive campaigns & product creative",
+      "summary": "Festive and product creative for a Hyderabadi haleem institution.",
+      "image": {
+        "src": "images/social-media/pista-house/image-19.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Pista House Ramadan post — the haleem tub lit between two lanterns"
+      },
+      "caseStudy": "pista.html",
+      "workPage": "social-media/social-pista-house.html",
+      "curated": true
+    },
+    {
+      "id": "tradejini",
+      "title": "TradeJini",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Financial creative & market explainers",
+      "summary": "Market events explained for retail investors, in the brands they already buy.",
+      "image": {
+        "src": "images/social-media/tradejini/image-1.webp",
+        "width": 900,
+        "height": 900,
+        "alt": "TradeJini carousel cover explaining a Nestle India stock split"
+      },
+      "caseStudy": "tradejini.html",
+      "workPage": "social-media/social-tradejini.html",
+      "curated": true
+    },
+    {
+      "id": "navodayan",
+      "title": "Navodayan Academy",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Admissions & campaign creative",
+      "summary": "Parent-facing admissions creative for an IIT-JEE and NEET coaching institute.",
+      "image": {
+        "src": "images/social-media/navodayan/image-1.webp",
+        "width": 900,
+        "height": 900,
+        "alt": "Navodayan Academy scholarship post with student result cards"
+      },
+      "caseStudy": "navodayan.html",
+      "workPage": "social-media/social-navodayan.html",
       "curated": true
     },
     {
@@ -217,7 +266,7 @@
       "title": "UMAI",
       "type": "design",
       "categories": [
-        "ecommerce"
+        "listing"
       ],
       "discipline": "Amazon listing design",
       "summary": "Product benefits, materials, and everyday use, organised for a confident purchase.",
@@ -249,7 +298,7 @@
       "title": "MUSH",
       "type": "design",
       "categories": [
-        "ecommerce"
+        "listing"
       ],
       "discipline": "Amazon listing design",
       "summary": "A visual product story for bamboo towels, from material to daily use.",
@@ -274,29 +323,6 @@
         }
       ],
       "caseStudy": "listing/listing-mush.html",
-      "curated": false
-    },
-    {
-      "id": "market-street",
-      "title": "Market Street",
-      "type": "film",
-      "categories": [
-        "visual"
-      ],
-      "discipline": "Self-initiated AI scene study",
-      "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",
-      "image": {
-        "src": "AI-FILM/assets/posters/market-street.jpg",
-        "width": 1280,
-        "height": 720,
-        "alt": "A man walking toward camera through a crowded market street at golden hour, faces and stalls falling out of focus behind him."
-      },
-      "video": {
-        "src": "AI-FILM/assets/videos/Action%20(1).mp4",
-        "width": 16,
-        "height": 9
-      },
-      "caseStudy": "AI-FILM/#work",
       "curated": false
     },
     {
@@ -396,6 +422,548 @@
         }
       ],
       "caseStudy": "meta-ads/meta-gourmet-baklava.html",
+      "curated": false
+    },
+    {
+      "id": "farmaan",
+      "title": "Farmaan",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Bold social media creatives for a food delivery and restaurant brand.",
+      "image": {
+        "src": "images/thumbnail/social-media/farmaan.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Farmaan social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-farmaan.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/farmaan/image-1.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Farmaan social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "anjum-khan",
+      "title": "Anjum Khan",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Personal brand social media creatives for a public figure.",
+      "image": {
+        "src": "images/thumbnail/social-media/anjum-khan.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Anjum Khan social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-anjum-khan.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/anjum-khan/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Anjum Khan social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "econz",
+      "title": "Econz",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Premier Google Cloud Partner working in digital transformation.",
+      "image": {
+        "src": "images/thumbnail/social-media/Econz.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Econz social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-econz.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/econz/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Econz social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "ziro",
+      "title": "Ziro Learning",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Bengaluru preschool teaching the HighScope curriculum.",
+      "image": {
+        "src": "images/thumbnail/social-media/ziro.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Ziro Learning social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-ziro.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/ziro/image-1.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Ziro Learning social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "genexis",
+      "title": "Genexis Studio",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Bengaluru branding and digital marketing studio.",
+      "image": {
+        "src": "images/thumbnail/social-media/Genexis.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Genexis Studio social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-genexis.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/genexis/image-2.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Genexis Studio social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "odyana",
+      "title": "Odyana",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Bengaluru-based digital grocery marketplace.",
+      "image": {
+        "src": "images/thumbnail/social-media/Odyana.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Odyana social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-odyana.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/odyana/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Odyana social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "musicpandit",
+      "title": "MusicPandit",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for an online music school offering Trinity and Rockschool grades.",
+      "image": {
+        "src": "images/thumbnail/social-media/MusicPandit.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "MusicPandit social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-musicpandit.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/musicpandit/image-3.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "MusicPandit social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "kasmo",
+      "title": "Kasmo",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Contemporary social media creatives for Kasmo.",
+      "image": {
+        "src": "images/thumbnail/social-media/kasmo.webp",
+        "width": 750,
+        "height": 750,
+        "alt": "Kasmo social media design by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-kasmo.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "categoryImage": {
+        "src": "images/social-media/kasmo/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Kasmo social media creative by Himanshu Narwaria"
+      }
+    },
+    {
+      "id": "ads-nomme",
+      "title": "Nomme",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "Meta ads for Nomme Kitchen & Coffee Theatre, the Banjara Hills coffee theatre.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/nomme.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "Nomme Kitchen Meta ad creative by Himanshu Narwaria"
+      },
+      "caseStudy": "meta-ads/meta-nomme.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "ads-dub",
+      "title": "DUB",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "Meta ads for Hyderabad's authentic Odishan & Bengali restaurant.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/dub.webp",
+        "width": 640,
+        "height": 800,
+        "alt": "DUB restaurant Meta ad creative by Himanshu Narwaria"
+      },
+      "caseStudy": "meta-ads/meta-dub.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "ads-the-bath-store",
+      "title": "The Bath Store",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "Sensory-led Meta ads for a premium skincare and bath brand.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/the-bath-store.webp",
+        "width": 640,
+        "height": 854,
+        "alt": "The Bath Store Meta ad creative by Himanshu Narwaria"
+      },
+      "caseStudy": "meta-ads/meta-the-bath-store.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "ads-misc-ads",
+      "title": "Miscellaneous Ads",
+      "type": "design",
+      "categories": [
+        "ads"
+      ],
+      "discipline": "Performance ad creative",
+      "summary": "Meta ad creative across several brands and categories, collected in one place.",
+      "image": {
+        "src": "images/thumbnail/meta-ads/misc-ads.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Multi-industry Meta ad creative by Himanshu Narwaria"
+      },
+      "caseStudy": "meta-ads/meta-misc-ads.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "rejusure",
+      "title": "Rejusure",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Anti-Aging Serum — photography · callouts · comparison",
+      "image": {
+        "src": "images/listing/rejusure/Picture7.webp",
+        "width": 497,
+        "height": 504,
+        "alt": "Rejusure Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-rejusure.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "rey-naturals",
+      "title": "Rey Naturals",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Haircare / Olive Oil — lifestyle · certifications · range",
+      "image": {
+        "src": "images/listing/rey-naturals/Picture14.webp",
+        "width": 344,
+        "height": 344,
+        "alt": "Rey Naturals Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-rey-naturals.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "drfoot",
+      "title": "DrFoot",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Arch Support Insoles — feature highlights · comparison",
+      "image": {
+        "src": "images/listing/drfoot/Picture19.webp",
+        "width": 313,
+        "height": 314,
+        "alt": "DrFoot Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-drfoot.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "petvit",
+      "title": "Petvit",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Natural Dog Food — nutrition · feeding guides · comparison",
+      "image": {
+        "src": "images/listing/petvit/Picture110.webp",
+        "width": 540,
+        "height": 542,
+        "alt": "Petvit Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-petvit.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "better-home",
+      "title": "The Better Home",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Vacuum Insulated Bottles — hero · specs · eco story",
+      "image": {
+        "src": "images/listing/better-home/Picture47.webp",
+        "width": 329,
+        "height": 330,
+        "alt": "The Better Home Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-better-home.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "usha-shriram",
+      "title": "Usha Shriram",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Melamine Dinnerware — set contents · features · comparison",
+      "image": {
+        "src": "images/listing/usha-shriram/Picture54.webp",
+        "width": 234,
+        "height": 236,
+        "alt": "Usha Shriram Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-usha-shriram.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "cheston",
+      "title": "Cheston",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Cordless Wrench Driver — tech specs · use cases · comparison",
+      "image": {
+        "src": "images/listing/cheston/Picture56.webp",
+        "width": 318,
+        "height": 320,
+        "alt": "Cheston Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-cheston.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "kuber",
+      "title": "Kuber Industries",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Copper Water Dispenser — health benefits · material quality",
+      "image": {
+        "src": "images/listing/kuber/Picture62.webp",
+        "width": 318,
+        "height": 318,
+        "alt": "Kuber Industries Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-kuber.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "savya-homes",
+      "title": "Savya Homes",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Ergonomic Office Chair — dimension diagrams · ergonomic specs",
+      "image": {
+        "src": "images/listing/savya-homes/Picture68.webp",
+        "width": 241,
+        "height": 242,
+        "alt": "Savya Homes Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-savya-homes.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "candes",
+      "title": "Candes",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Ceiling Fan — product angles · energy specs · warranty",
+      "image": {
+        "src": "images/listing/candes/Picture76.webp",
+        "width": 510,
+        "height": 510,
+        "alt": "Candes Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-candes.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "fumato",
+      "title": "Fumato",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Rice Cooker — accessory layout · dimension specs",
+      "image": {
+        "src": "images/listing/fumato/Picture80.webp",
+        "width": 326,
+        "height": 326,
+        "alt": "Fumato Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-fumato.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "carbinic",
+      "title": "Carbinic",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Custom Car Cover — protection features · install guide",
+      "image": {
+        "src": "images/listing/carbinic/Picture88.webp",
+        "width": 1080,
+        "height": 700,
+        "alt": "Carbinic Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-carbinic.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "head",
+      "title": "HEAD",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Skip Rope & Fitness Gear — action photography · workout benefits",
+      "image": {
+        "src": "images/listing/head/Picture105.webp",
+        "width": 329,
+        "height": 340,
+        "alt": "HEAD Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-head.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
+      "id": "bathstore",
+      "title": "The Bath Store",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Bath and home products — hero, infographics and comparison panels.",
+      "image": {
+        "src": "images/listing/thebathstore/Picture29.webp",
+        "width": 517,
+        "height": 518,
+        "alt": "The Bath Store Amazon listing design by Himanshu Narwaria"
+      },
+      "caseStudy": "listing/listing-bathstore.html",
+      "actionLabel": "View the work",
       "curated": false
     }
   ],

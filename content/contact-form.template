@@ -17,6 +17,14 @@
             <label for="company">Company / brand <span class="field-note">Optional</span></label>
             <input id="company" name="company" type="text" autocomplete="organization">
           </div>
+          <div class="field">
+            <label for="budget">Budget range <span class="field-note">Optional — “Not sure yet” is a fine answer</span></label>
+            <input id="budget" name="budget" type="text" autocomplete="off" placeholder="Not sure yet">
+          </div>
+          <div class="field">
+            <label for="timing">When you need it <span class="field-note">Optional</span></label>
+            <input id="timing" name="timing" type="text" autocomplete="off" placeholder="Not sure yet">
+          </div>
           <div class="field field--wide">
             <label for="projectType">Project type <span aria-hidden="true">*</span></label>
             <select id="projectType" name="projectType" aria-describedby="projectTypeError" required>

@@ -218,6 +218,8 @@
         'Name: ' + name,
         'Email: ' + form.elements.email.value.trim(),
         'Company: ' + (form.elements.company.value.trim() || 'Not supplied'),
+        'Budget: ' + (form.elements.budget && form.elements.budget.value.trim() || 'Not sure yet'),
+        'Timing: ' + (form.elements.timing && form.elements.timing.value.trim() || 'Not sure yet'),
         'Project type: ' + form.elements.projectType.value,
         '',
         'Project brief:',
