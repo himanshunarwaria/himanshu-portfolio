@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {currentRole} from './seo-config.mjs';
 import {globalFooter} from './site-footer.mjs';
+const nlChar=String.fromCharCode(10);
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/portfolio.json'),'utf8'));
 const categoryRank=project=>Math.min(...project.categories.map(id=>data.categories.findIndex(category=>category.id===id)));
@@ -206,5 +207,10 @@ if(!html.includes('src="scripts/portfolio.js"'))html=html.replace('<script src="
 // adds the class but is deferred, so the header collapsed after first paint - 0.06 of CLS.
 // Setting it in the head applies it before first paint; the fallback still works without JS.
 if(!html.includes("classList.add('js')"))html=html.replace("<script>if(location.pathname==='/index.html')","<script>document.documentElement.classList.add('js');if(location.pathname==='/index.html')");
+// Search Console verification. Losing this tag un-verifies the property and cuts off the
+// Core Web Vitals, coverage and query data the measurement plan depends on, so the
+// generator re-inserts it rather than trusting it to survive every future edit.
+const gscTag='<meta name="google-site-verification" content="3wGFLzXvGdW01a_-PEOyTsFYZw2MDTctlWeesehEMBs">';
+if(!html.includes('google-site-verification'))html=html.replace('  <title>','  '+gscTag+nlChar+nlChar+'  <title>');
 fs.writeFileSync(file,html.replace(/[ \t]+$/gm,''));
 console.log(`Built the static homepage with ${data.projects.length} projects and ${data.films.length} film selections.`);
