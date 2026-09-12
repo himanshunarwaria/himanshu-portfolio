@@ -26,3 +26,18 @@ extra/
 
 # Repository metadata that has no role in serving the site.
 .gitignore
+
+# Generated reports and internal working notes. These were committed before this audit and
+# were being served at 200. Each is listed by name on purpose: a blanket *.md or *.txt rule
+# would also catch files the site needs, most importantly robots.txt and indexnow-key.txt,
+# which must stay publicly fetchable.
+#
+# Verified before excluding: none of these is referenced by any HTML page, client script,
+# stylesheet or sitemap entry, and no generator reads them.
+#
+# These files remain in the repository and on disk - this only stops them being served.
+SEO-AUDIT.md
+PORTFOLIO-IMPLEMENTATION.md
+PROJECT-WORLDS-IMPLEMENTATION.md
+GITHUB-GUIDE.md
+Web Case studies.txt
