@@ -32,36 +32,126 @@
   <link rel="stylesheet" href="styles/seo-links.css">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Social Media Design Portfolio — Himanshu Narwaria",
-  "description": "Social media design portfolio showcasing Instagram, Facebook, YouTube, and LinkedIn creatives for 15+ brands across India.",
-  "url": "https://www.himanshunarwaria.in/social-media.html",
-  "author": {
-    "@type": "Person",
-    "name": "Himanshu Narwaria",
-    "url": "https://www.himanshunarwaria.in/about.html",
-    "@id": "https://www.himanshunarwaria.in/#person"
-  }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.himanshunarwaria.in/#person",
+      "name": "Himanshu Narwaria",
+      "givenName": "Himanshu",
+      "familyName": "Narwaria",
+      "url": "https://www.himanshunarwaria.in/about.html",
+      "image": "https://www.himanshunarwaria.in/images/hero/05.jpg",
+      "description": "Co-founder of Xavik Labs and a designer and developer based in Agra, India, offering graphic design, video editing, AI video production, social media management, web design, and frontend development.",
+      "jobTitle": "Co-founder",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://xaviklabs.com/#organization",
+        "name": "Xavik Labs",
+        "url": "https://xaviklabs.com/"
+      },
+      "subjectOf": {
+        "@type": "WebPage",
+        "url": "https://xaviklabs.com/team",
+        "name": "Xavik Labs team"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Agra, India",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Agra",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      "email": "mailto:himanshunarwaria@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/himanshunarwaria",
+        "https://www.linkedin.com/in/himanshunarwaria"
+      ],
+      "knowsAbout": [
+        "Graphic design",
+        "Brand identity",
+        "Video editing",
+        "AI video production",
+        "Social media management",
+        "Web design",
+        "Frontend development",
+        "Amazon A+ content",
+        "Performance ad creative"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.himanshunarwaria.in/#website",
+      "url": "https://www.himanshunarwaria.in/",
+      "name": "Himanshu Narwaria",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "Social Media Design Portfolio — Himanshu Narwaria",
+      "description": "Social media design portfolio showcasing Instagram, Facebook, YouTube, and LinkedIn creatives for 15+ brands across India.",
+      "url": "https://www.himanshunarwaria.in/social-media.html",
+      "author": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      },
+      "@id": "https://www.himanshunarwaria.in/social-media.html#webpage",
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      },
+      "about": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.himanshunarwaria.in/social-media.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.himanshunarwaria.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://www.himanshunarwaria.in/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Social Media",
+          "item": "https://www.himanshunarwaria.in/social-media.html"
+        }
+      ]
+    }
+  ]
 }</script>
 </head>
 <body class="category-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="cat-header">
     <div class="cat-header-inner">
-      <a class="cat-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="cat-brand" href="./" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
       <nav class="cat-nav" aria-label="Primary navigation">
-        <a href="index.html#work" aria-current="true">Work</a>
+        <a href="./#work" aria-current="true">Work</a>
         <a href="services.html">Services</a>
         <a href="blog/">Blog</a>
         <a href="about.html">About</a>
-        <a class="cat-nav-cta" href="index.html#contact">Start a project</a>
+        <a class="cat-nav-cta" href="./#contact">Start a project</a>
       </nav>
     </div>
   </header>
   <main class="cat-shell" id="main-content" tabindex="-1">
     <nav class="cat-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a><span aria-hidden="true">/</span>
-      <a href="index.html#work">Work</a><span aria-hidden="true">/</span>
+      <a href="./">Home</a><span aria-hidden="true">/</span>
+      <a href="./#work">Work</a><span aria-hidden="true">/</span>
       <span aria-current="page">Social Media</span>
     </nav>
 
@@ -70,12 +160,12 @@
         <h1>Social Media Designs</h1>
         <p class="cat-intro">Instagram and Facebook design, organised by brand. Each one opens that brand’s complete collection of posts, carousels and stories.</p>
       </div>
-      <p class="cat-count">13 projects</p>
+      <p class="cat-count">14 projects</p>
     </div>
 
     <nav class="cat-switch" aria-label="Work categories">
       <a href="websites.html">Website <span class="cat-switch-count">4</span></a>
-      <a href="social-media.html" aria-current="page">Social Media <span class="cat-switch-count">13</span></a>
+      <a href="social-media.html" aria-current="page">Social Media <span class="cat-switch-count">14</span></a>
       <a href="listings.html">Listing <span class="cat-switch-count">16</span></a>
       <a href="meta-ads.html">Ads <span class="cat-switch-count">7</span></a>
     </nav>
@@ -83,7 +173,7 @@
     <div class="cat-grid" style="--cat-frame:4/5">
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/social-media/nomme/image-13.webp" alt="Nomme Kitchen &amp; Coffee Theatre Instagram design by Himanshu Narwaria" width="900" height="1126" loading="lazy" decoding="async">
+          <img src="images/social-media/nomme/image-13.webp" alt="Nomme Kitchen &amp; Coffee Theatre Instagram design by Himanshu Narwaria" width="900" height="1126" fetchpriority="high" decoding="async">
           
         </figure>
         <div class="cat-body">
@@ -98,7 +188,7 @@
       </article>
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/social-media/dub/image-02.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="900" height="1200" loading="lazy" decoding="async">
+          <img src="images/social-media/dub/image-02.webp" alt="Dravida Utkala Banga Instagram design by Himanshu Narwaria" width="900" height="1200" decoding="async">
           
         </figure>
         <div class="cat-body">
@@ -113,7 +203,7 @@
       </article>
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/social-media/pista-house/image-19.webp" alt="Pista House Ramadan post — the haleem tub lit between two lanterns" width="640" height="800" loading="lazy" decoding="async">
+          <img src="images/social-media/pista-house/image-19.webp" alt="Pista House Ramadan post — the haleem tub lit between two lanterns" width="640" height="800" decoding="async">
           
         </figure>
         <div class="cat-body">
@@ -276,13 +366,28 @@
           </p>
         </div>
       </article>
+      <article class="cat-card">
+        <figure class="cat-media">
+          <img src="images/social-media/gourmet-baklava/image-1.webp" alt="Gourmet Baklava social media creative by Himanshu Narwaria" width="640" height="640" loading="lazy" decoding="async">
+          
+        </figure>
+        <div class="cat-body">
+          <p class="cat-discipline">Social media design</p>
+          <h2><a href="social-media/social-gourmet-baklava.html">Gourmet Baklava</a></h2>
+          <p class="cat-summary">Social media for a Mediterranean dessert brand built around gifting occasions.</p>
+          <p class="cat-actions">
+            <span class="cat-action-primary">View social media work <span aria-hidden="true">↗</span></span>
+            
+          </p>
+        </div>
+      </article>
     </div>
 
     <section class="cat-invite" aria-labelledby="invite-title">
       <h2 id="invite-title">Need a consistent presence for your brand?</h2>
       <p>If the photography is good and nothing is holding it together, that is usually the gap worth closing first.</p>
       <div class="cat-invite-links">
-        <a href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+        <a href="./#contact">Start a conversation <span aria-hidden="true">↗</span></a>
         <a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -297,7 +402,7 @@
       </div>
       <nav class="footer-group" aria-labelledby="footer-group-work">
         <h2 class="footer-group-title" id="footer-group-work">Work</h2>
-        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li></ul>
+        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li><li><a href="banners.html">Banner design</a></li></ul>
       </nav>
       <nav class="footer-group" aria-labelledby="footer-group-services">
         <h2 class="footer-group-title" id="footer-group-services">Services</h2>

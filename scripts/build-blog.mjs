@@ -54,13 +54,13 @@ ${keywords?`  <meta name="keywords" content="${e(keywords)}">\n`:''}  <meta name
 
 const header=(prefix,current)=>`  <header class="blog-header">
     <div class="blog-header-inner">
-      <a class="blog-brand" href="${prefix}index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="blog-brand" href="${prefix}" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
       <nav class="blog-nav" aria-label="Primary navigation">
-        <a href="${prefix}index.html#work">Work</a>
+        <a href="${prefix}#work">Work</a>
         <a href="${prefix}services.html">Services</a>
         <a href="${prefix}blog/"${current==='blog'?' aria-current="page"':''}>Blog</a>
         <a href="${prefix}about.html">About</a>
-        <a class="blog-nav-cta" href="${prefix}index.html#contact">Start a project</a>
+        <a class="blog-nav-cta" href="${prefix}#contact">Start a project</a>
       </nav>
     </div>
   </header>`;
@@ -111,7 +111,7 @@ function article(entry,index){
   const content=`  ${header(prefix,'blog')}
   <main class="blog-shell blog-shell--article" id="main-content" tabindex="-1">
     <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-      <a href="${prefix}index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="${prefix}">Home</a><span aria-hidden="true">/</span>
       <a href="${prefix}blog/">Blog</a><span aria-hidden="true">/</span>
       <span aria-current="page">${e(entry.category)}</span>
     </nav>
@@ -205,7 +205,7 @@ const indexGraph={'@context':'https://schema.org','@graph':[person,website,
 const indexContent=`  ${header('../','blog')}
   <main class="blog-shell" id="main-content" tabindex="-1">
     <nav class="blog-breadcrumb" aria-label="Breadcrumb">
-      <a href="../index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="../">Home</a><span aria-hidden="true">/</span>
       <span aria-current="page">Blog</span>
     </nav>
     <div class="blog-index-head">

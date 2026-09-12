@@ -12,7 +12,8 @@ export const footerGroups=[
     ['social-media.html','Social Media'],
     ['listings.html','Listing'],
     ['meta-ads.html','Ads'],
-    ['ads.html','Brand case studies']
+    ['ads.html','Brand case studies'],
+    ['banners.html','Banner design']
   ]],
   ['Services',[
     ['services.html','All services'],

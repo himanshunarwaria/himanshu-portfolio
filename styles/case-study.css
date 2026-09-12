@@ -1,3 +1,13 @@
+/* <picture> is a format switch only; it must never introduce a box of its own. */
+picture{display:contents}
+/* Metric-matched fallback for Space Mono.
+   Measured in Chrome: Space Mono's advance width is 111.3% of Consolas, so mono text
+   reflowed when the webfont swapped in — the article byline went from one line to two
+   and pushed the body down 26px (CLS 0.096). Scaling the fallback removes the reflow
+   without blocking render. Every mono element here sets an explicit unitless
+   line-height, so size-adjust changes width only. Verified on Windows/Consolas;
+   platforms without Consolas fall through to the stack below, unchanged. */
+@font-face{font-family:'Space Mono Fallback';src:local('Consolas');size-adjust:111.3%}
 /* Case-study system. Shared chrome, typography and components; each page varies its own
    section sequence. Everything is scoped to .case-study-page so nothing else is affected. */
 .case-study-page{
@@ -14,7 +24,7 @@
   --measure:46ch;
   --display:'Playfair Display',Georgia,'Times New Roman',serif;
   --sans:'Outfit','Segoe UI',system-ui,sans-serif;
-  --mono:'Space Mono',Consolas,monospace;
+  --mono:'Space Mono','Space Mono Fallback',Consolas,monospace;
   margin:0;
   background:var(--paper);
   color:var(--ink);

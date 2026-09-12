@@ -5,6 +5,27 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/AI-FILM/index.html",
+      "destination": "/AI-FILM/",
+      "permanent": true
+    },
+    {
+      "source": "/AI-FILM/clips/index.html",
+      "destination": "/AI-FILM/clips/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/content/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

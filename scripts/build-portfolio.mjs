@@ -10,7 +10,18 @@ const categoryRank=project=>Math.min(...project.categories.map(id=>data.categori
 data.projects.sort((a,b)=>categoryRank(a)-categoryRank(b));
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const arrow='<span aria-hidden="true">↗</span>';
-const img=(m,extra='')=>`<img src="${e(m.src)}" alt="${e(m.alt)}" width="${m.width}" height="${m.height}" loading="lazy" decoding="async" ${extra}>`;
+// Where a same-crop WebP sibling exists (the heavy site screenshots), offer it first and
+// keep the original as the fallback. Same aspect ratio, so the reserved box is unchanged.
+const webpSibling=src=>{
+  if(!src.endsWith('.png'))return '';
+  const alt=src.slice(0,-4)+'.webp';
+  return fs.existsSync(path.join(root,decodeURIComponent(alt)))?alt:'';
+};
+const img=(m,extra='')=>{
+  const tag=`<img src="${e(m.src)}" alt="${e(m.alt)}" width="${m.width}" height="${m.height}" loading="lazy" decoding="async" ${extra}>`;
+  const alt=webpSibling(m.src);
+  return alt?`<picture><source type="image/webp" srcset="${e(alt)}">${tag}</picture>`:tag;
+};
 const link=(href,label,extra='')=>`<a href="${e(href)}" ${extra}>${e(label)} ${arrow}</a>`;
 const external='target="_blank" rel="noopener noreferrer"';
 for(const project of [...data.projects,...data.films]){
@@ -191,5 +202,9 @@ html=html.replace(new RegExp('<footer class="site-footer">[^]*?</footer>'),globa
 if(!html.includes('href="styles/site-footer.css"'))html=html.replace('</head>','<link rel="stylesheet" href="styles/site-footer.css">\n</head>');
 html=html.replace('  <script src="scripts/project-worlds-data.js" defer></script>\n','').replace('  <script src="scripts/project-worlds-data.js" defer></script>\r\n','');
 if(!html.includes('src="scripts/portfolio.js"'))html=html.replace('<script src="scripts/project-worlds.js" defer></script>','<script src="scripts/project-worlds.js" defer></script>\n  <script src="scripts/portfolio.js" defer></script>');
+// Below 960px the no-JS fallback header (html:not(.js)) is 56px taller. project-worlds.js
+// adds the class but is deferred, so the header collapsed after first paint - 0.06 of CLS.
+// Setting it in the head applies it before first paint; the fallback still works without JS.
+if(!html.includes("classList.add('js')"))html=html.replace("<script>if(location.pathname==='/index.html')","<script>document.documentElement.classList.add('js');if(location.pathname==='/index.html')");
 fs.writeFileSync(file,html.replace(/[ \t]+$/gm,''));
 console.log(`Built the static homepage with ${data.projects.length} projects and ${data.films.length} film selections.`);

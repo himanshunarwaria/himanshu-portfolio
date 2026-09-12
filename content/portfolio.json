@@ -625,6 +625,25 @@
       }
     },
     {
+      "id": "social-gourmet-baklava",
+      "title": "Gourmet Baklava",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Mediterranean dessert brand built around gifting occasions.",
+      "image": {
+        "src": "images/social-media/gourmet-baklava/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Gourmet Baklava social media creative by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-gourmet-baklava.html",
+      "actionLabel": "View the work",
+      "curated": false
+    },
+    {
       "id": "ads-nomme",
       "title": "Nomme",
       "type": "design",

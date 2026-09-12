@@ -73,10 +73,10 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 <link rel="stylesheet" href="../styles/accessibility-baseline.css">
 <link rel="stylesheet" href="../styles/site-footer.css">
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="cursor" id="cursor"></div>
-<nav><a href="../index.html" class="logo">Himanshu Narwaria</a><a href="../social-media.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>All Social Media</a></nav>
+<nav><a href="../" class="logo">Himanshu Narwaria</a><a href="../social-media.html" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>All Social Media</a></nav>
 <main id="main-content" tabindex="-1">
 
 <div class="hero">
@@ -111,16 +111,28 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
       <p style="color:var(--grey-light);font-size:.85rem;line-height:1.7;font-weight:300">Immersive destination photography showcases, package promotion creatives with pricing callouts, seasonal travel campaign posts, and customer testimonial content — all designed to spark wanderlust and drive direct booking inquiries through Instagram and Facebook.</p>
     </div>
   </div>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {"@type": "Question", "name": "What is GoTravel?", "acceptedAnswer": {"@type": "Answer", "text": "GoTravel is a UP-based travel agency specializing in curated holiday packages and personalized itinerary planning for domestic and international destinations."}},
-      {"@type": "Question", "name": "What was the social media strategy for GoTravel?", "acceptedAnswer": {"@type": "Answer", "text": "Destination showcases, package promotion creatives, seasonal campaign posts, and testimonial content to spark wanderlust and drive booking inquiries."}}
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is GoTravel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GoTravel is a UP-based travel agency specializing in curated holiday packages and personalized itinerary planning for domestic and international destinations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What was the social media design strategy for GoTravel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Destination showcases, package promotion creatives, seasonal campaign posts, and testimonial content to spark wanderlust and drive booking inquiries."
+      }
+    }
+  ]
+}</script>
 </section>
 
 <section class="cta-sec reveal">

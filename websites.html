@@ -32,42 +32,134 @@
   <link rel="stylesheet" href="styles/seo-links.css">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "@id": "https://www.himanshunarwaria.in/websites.html#webpage",
-  "url": "https://www.himanshunarwaria.in/websites.html",
-  "name": "Website Case Studies — Himanshu Narwaria",
-  "description": "Website design and development case studies by Himanshu Narwaria — Padma Shree Travels, NAFUME, Xavik Labs, Pankhuri, and a UPSC quiz app. Real projects, live links.",
-  "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
-  "inLanguage": "en",
-  "creator": {
-    "@type": "Person",
-    "@id": "https://www.himanshunarwaria.in/#person",
-    "name": "Himanshu Narwaria",
-    "url": "https://www.himanshunarwaria.in/about.html"
-  },
-  "isPartOf": {
-    "@id": "https://www.himanshunarwaria.in/#website"
-  }
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.himanshunarwaria.in/#person",
+      "name": "Himanshu Narwaria",
+      "givenName": "Himanshu",
+      "familyName": "Narwaria",
+      "url": "https://www.himanshunarwaria.in/about.html",
+      "image": "https://www.himanshunarwaria.in/images/hero/05.jpg",
+      "description": "Co-founder of Xavik Labs and a designer and developer based in Agra, India, offering graphic design, video editing, AI video production, social media management, web design, and frontend development.",
+      "jobTitle": "Co-founder",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://xaviklabs.com/#organization",
+        "name": "Xavik Labs",
+        "url": "https://xaviklabs.com/"
+      },
+      "subjectOf": {
+        "@type": "WebPage",
+        "url": "https://xaviklabs.com/team",
+        "name": "Xavik Labs team"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Agra, India",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Agra",
+          "addressRegion": "Uttar Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      "email": "mailto:himanshunarwaria@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/himanshunarwaria",
+        "https://www.linkedin.com/in/himanshunarwaria"
+      ],
+      "knowsAbout": [
+        "Graphic design",
+        "Brand identity",
+        "Video editing",
+        "AI video production",
+        "Social media management",
+        "Web design",
+        "Frontend development",
+        "Amazon A+ content",
+        "Performance ad creative"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.himanshunarwaria.in/#website",
+      "url": "https://www.himanshunarwaria.in/",
+      "name": "Himanshu Narwaria",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.himanshunarwaria.in/websites.html#webpage",
+      "url": "https://www.himanshunarwaria.in/websites.html",
+      "name": "Website Case Studies — Himanshu Narwaria",
+      "description": "Website design and development case studies by Himanshu Narwaria — Padma Shree Travels, NAFUME, Xavik Labs, Pankhuri, and a UPSC quiz app. Real projects, live links.",
+      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "inLanguage": "en",
+      "creator": {
+        "@type": "Person",
+        "@id": "https://www.himanshunarwaria.in/#person",
+        "name": "Himanshu Narwaria",
+        "url": "https://www.himanshunarwaria.in/about.html"
+      },
+      "isPartOf": {
+        "@id": "https://www.himanshunarwaria.in/#website"
+      },
+      "author": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      },
+      "about": {
+        "@id": "https://www.himanshunarwaria.in/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.himanshunarwaria.in/websites.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.himanshunarwaria.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://www.himanshunarwaria.in/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Website",
+          "item": "https://www.himanshunarwaria.in/websites.html"
+        }
+      ]
+    }
+  ]
 }</script>
 </head>
 <body class="category-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="cat-header">
     <div class="cat-header-inner">
-      <a class="cat-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="cat-brand" href="./" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
       <nav class="cat-nav" aria-label="Primary navigation">
-        <a href="index.html#work" aria-current="true">Work</a>
+        <a href="./#work" aria-current="true">Work</a>
         <a href="services.html">Services</a>
         <a href="blog/">Blog</a>
         <a href="about.html">About</a>
-        <a class="cat-nav-cta" href="index.html#contact">Start a project</a>
+        <a class="cat-nav-cta" href="./#contact">Start a project</a>
       </nav>
     </div>
   </header>
   <main class="cat-shell" id="main-content" tabindex="-1">
     <nav class="cat-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a><span aria-hidden="true">/</span>
-      <a href="index.html#work">Work</a><span aria-hidden="true">/</span>
+      <a href="./">Home</a><span aria-hidden="true">/</span>
+      <a href="./#work">Work</a><span aria-hidden="true">/</span>
       <span aria-current="page">Website</span>
     </nav>
 
@@ -81,7 +173,7 @@
 
     <nav class="cat-switch" aria-label="Work categories">
       <a href="websites.html" aria-current="page">Website <span class="cat-switch-count">4</span></a>
-      <a href="social-media.html">Social Media <span class="cat-switch-count">13</span></a>
+      <a href="social-media.html">Social Media <span class="cat-switch-count">14</span></a>
       <a href="listings.html">Listing <span class="cat-switch-count">16</span></a>
       <a href="meta-ads.html">Ads <span class="cat-switch-count">7</span></a>
     </nav>
@@ -89,7 +181,7 @@
     <div class="cat-grid" style="--cat-frame:16/9">
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/web/nafume-hd.png" alt="NAFUME website — premium perfume e-commerce homepage" width="2545" height="1354" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="images/web/nafume-hd.webp"><img src="images/web/nafume-hd.png" alt="NAFUME website — premium perfume e-commerce homepage" width="2545" height="1354" fetchpriority="high" decoding="async"></picture>
           
         </figure>
         <div class="cat-body">
@@ -104,7 +196,7 @@
       </article>
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/web/xavik-labs-hd.png" alt="Xavik Labs homepage — dark immersive pixel-field hero" width="2556" height="1360" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="images/web/xavik-labs-hd.webp"><img src="images/web/xavik-labs-hd.png" alt="Xavik Labs homepage — dark immersive pixel-field hero" width="2556" height="1360" decoding="async"></picture>
           
         </figure>
         <div class="cat-body">
@@ -119,7 +211,7 @@
       </article>
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/web/padma-shree-travels-hd.png" alt="Padma Shree Travels website — fixed-fare Agra taxi booking homepage" width="2545" height="1354" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="images/web/padma-shree-travels-hd.webp"><img src="images/web/padma-shree-travels-hd.png" alt="Padma Shree Travels website — fixed-fare Agra taxi booking homepage" width="2545" height="1354" decoding="async"></picture>
           
         </figure>
         <div class="cat-body">
@@ -134,7 +226,7 @@
       </article>
       <article class="cat-card">
         <figure class="cat-media">
-          <img src="images/web/pankhuri-hd.png" alt="Pankhuri restaurant website — emerald and gold homepage with live open status" width="1585" height="900" loading="lazy" decoding="async">
+          <picture><source type="image/webp" srcset="images/web/pankhuri-hd.webp"><img src="images/web/pankhuri-hd.png" alt="Pankhuri restaurant website — emerald and gold homepage with live open status" width="1585" height="900" loading="lazy" decoding="async"></picture>
           
         </figure>
         <div class="cat-body">
@@ -153,7 +245,7 @@
       <h2 id="invite-title">Have a website in mind?</h2>
       <p>Tell me what the site has to do and who it is for. I will tell you what I would build and what it takes.</p>
       <div class="cat-invite-links">
-        <a href="index.html#contact">Start a conversation <span aria-hidden="true">↗</span></a>
+        <a href="./#contact">Start a conversation <span aria-hidden="true">↗</span></a>
         <a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -168,7 +260,7 @@
       </div>
       <nav class="footer-group" aria-labelledby="footer-group-work">
         <h2 class="footer-group-title" id="footer-group-work">Work</h2>
-        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li></ul>
+        <ul><li><a href="websites.html">Websites</a></li><li><a href="social-media.html">Social Media</a></li><li><a href="listings.html">Listing</a></li><li><a href="meta-ads.html">Ads</a></li><li><a href="ads.html">Brand case studies</a></li><li><a href="banners.html">Banner design</a></li></ul>
       </nav>
       <nav class="footer-group" aria-labelledby="footer-group-services">
         <h2 class="footer-group-title" id="footer-group-services">Services</h2>

@@ -2,9 +2,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath} from './seo-config.mjs';
+import {runExtraChecks} from './seo-checks.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images']);
+// content/, extra/ and internal/ hold build inputs and notes, not pages. They are not
+// audited as pages; /content/ is served noindex (see vercel.json) because the article
+// fragments there duplicate published text.
+const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images','content','extra','internal']);
 const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(item=>excluded.has(item.name)?[]:item.isDirectory()?walk(path.join(dir,item.name)):item.name.endsWith('.html')?[path.join(dir,item.name)]:[]);
 const decode=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>');
 const attrs=tag=>Object.fromEntries([...tag.matchAll(/([\w:-]+)\s*=\s*(["'])([\s\S]*?)\2/g)].map(m=>[m[1].toLowerCase(),decode(m[3])]));
@@ -90,6 +94,11 @@ for(const url of urls){
   if(parsed.origin!==origin)issue('sitemap.xml','sitemap-host',url);
   if(!byRoute.has(localRoute(parsed.pathname)))issue('sitemap.xml','sitemap-dead-url',url);
 }
+// Regression checks that live in their own module: dead internal links, non-canonical
+// internal links, missing images and intrinsic sizes, structured-data correctness,
+// sitemap lastmod honesty, and drift in indexing rules.
+runExtraChecks({pages,root,origin,canonicalPath,issue});
+
 const counts=issues.reduce((a,i)=>(a[i.code]=(a[i.code]||0)+1,a),{});
 const report={checkedAt:new Date().toISOString(),origin,pages:pages.length,indexable:pages.filter(p=>p.indexable).length,sitemapEntries:urls.length,counts,issues,inventory:pages.map(({html,ids,...page})=>page)};
 const reportFlag=process.argv.indexOf('--report');

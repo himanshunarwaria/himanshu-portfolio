@@ -23,7 +23,12 @@ function img(src,alt,{eager=false,sizes=''}={}){
   const d=dims[src];
   if(!d)throw Error('No recorded dimensions for '+src+' — add the image to a page that declares them.');
   if(!fs.existsSync(path.join(root,decodeURIComponent(src))))throw Error('Missing artwork: '+src);
-  return `<img src="${e(src)}" alt="${e(alt)}" width="${d.w}" height="${d.h}" style="--nat:${d.w}px"${sizes?` sizes="${sizes}"`:''} ${eager?'fetchpriority="high" decoding="async"':'loading="lazy" decoding="async"'}>`;
+  const tag=`<img src="${e(src)}" alt="${e(alt)}" width="${d.w}" height="${d.h}" style="--nat:${d.w}px"${sizes?` sizes="${sizes}"`:''} ${eager?'fetchpriority="high" decoding="async"':'loading="lazy" decoding="async"'}>`;
+  // A same-crop WebP sibling, where one exists, is offered first; the original is the fallback.
+  const webp=src.endsWith('.png')?src.slice(0,-4)+'.webp':'';
+  return webp&&fs.existsSync(path.join(root,decodeURIComponent(webp)))
+    ?`<picture><source type="image/webp" srcset="${e(webp)}">${tag}</picture>`
+    :tag;
 }
 
 const linkOut=(href,label,{note=''}={})=>{
@@ -33,13 +38,13 @@ const linkOut=(href,label,{note=''}={})=>{
 
 const header=current=>`  <header class="cs-header">
     <div class="cs-header-inner">
-      <a class="cs-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="cs-brand" href="./" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
       <nav class="cs-nav" aria-label="Primary navigation">
-        <a href="index.html#work"${current==='work'?' aria-current="page"':''}>Work</a>
+        <a href="./#work"${current==='work'?' aria-current="page"':''}>Work</a>
         <a href="services.html">Services</a>
         <a href="blog/">Blog</a>
         <a href="about.html">About</a>
-        <a class="cs-nav-cta" href="index.html#contact">Start a project</a>
+        <a class="cs-nav-cta" href="./#contact">Start a project</a>
       </nav>
     </div>
   </header>`;
@@ -118,7 +123,7 @@ ${project.next.map(n=>`        <a href="${e(n.href)}">${img(n.image,n.alt)}<h3>$
   const body=`${header('work')}
   <main class="cs-shell" id="main-content" tabindex="-1">
     <nav class="cs-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a><span aria-hidden="true">/</span>
+      <a href="./">Home</a><span aria-hidden="true">/</span>
       <a href="${e(project.collectionHref)}">${e(project.collectionLabel)}</a><span aria-hidden="true">/</span>
       <span aria-current="page">${e(project.shortName)}</span>
     </nav>

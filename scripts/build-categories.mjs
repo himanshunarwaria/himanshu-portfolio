@@ -5,6 +5,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {globalFooter} from './site-footer.mjs';
 import {serviceNote} from './contextual-links.mjs';
+import {origin,person,website} from './seo-config.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=file=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
@@ -14,6 +15,30 @@ const meta=read('content/category-meta.json');
 const e=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json=value=>JSON.stringify(value,null,2).replace(/</g,'\\u003c');
 const arrow='<span aria-hidden="true">↗</span>';
+
+// These pages show a breadcrumb but never described it in structured data, and only some
+// of them linked back to the site's Person and WebSite entities. Both are built here from
+// the same values the page renders, so the markup cannot drift from what a visitor sees.
+// The authored CollectionPage in category-meta.json is preserved as written; this only
+// adds the entity references and the breadcrumb around it.
+function pageGraph(category,m){
+  const url=m.canonical;
+  const {'@context':_context,...collection}={...m.schema};
+  collection['@id']=collection['@id']||url+'#webpage';
+  collection.url=collection.url||url;
+  collection.isPartOf={'@id':website['@id']};
+  // A nested partial Person duplicates the canonical one; reference it instead.
+  collection.author={'@id':person['@id']};
+  collection.about={'@id':person['@id']};
+  const crumbs=[['Home','/'],['Work','/#work'],[category.name,new URL(url).pathname]];
+  return {'@context':'https://schema.org','@graph':[
+    person,
+    website,
+    collection,
+    {'@type':'BreadcrumbList','@id':url+'#breadcrumb',
+      itemListElement:crumbs.map(([name,href],index)=>({'@type':'ListItem',position:index+1,name,item:origin+href}))}
+  ]};
+}
 
 // The four primary categories, in the order used across the site.
 const categories=[
@@ -69,13 +94,13 @@ const categories=[
 
 const nav=current=>`  <header class="cat-header">
     <div class="cat-header-inner">
-      <a class="cat-brand" href="index.html" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="cat-brand" href="./" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
       <nav class="cat-nav" aria-label="Primary navigation">
-        <a href="index.html#work"${current?' aria-current="true"':''}>Work</a>
+        <a href="./#work"${current?' aria-current="true"':''}>Work</a>
         <a href="services.html">Services</a>
         <a href="blog/">Blog</a>
         <a href="about.html">About</a>
-        <a class="cat-nav-cta" href="index.html#contact">Start a project</a>
+        <a class="cat-nav-cta" href="./#contact">Start a project</a>
       </nav>
     </div>
   </header>`;
@@ -85,7 +110,8 @@ const switcher=(current,counts)=>`    <nav class="cat-switch" aria-label="Work c
 ${categories.map(c=>`      <a href="${c.file}"${c.key===current?' aria-current="page"':''}>${e(c.name)} <span class="cat-switch-count">${counts[c.key]}</span></a>`).join('\n')}
     </nav>`;
 
-function card(project,category){
+// index decides loading priority: the first row of cards is above the fold.
+function card(project,category,index){
   const primary=category.primary(project);
   const secondary=category.secondary(project);
   const {src,width,height,alt}=project.categoryImage||project.image;
@@ -93,9 +119,18 @@ function card(project,category){
   const target=primary.href.split('#')[0];
   if(target&&!/^https?:/.test(target)&&!fs.existsSync(path.join(root,decodeURIComponent(target))))
     throw Error(`Broken destination for ${project.id}: ${primary.href}`);
+  const priority=index===0?' fetchpriority="high" decoding="async"':index<3?' decoding="async"':' loading="lazy" decoding="async"';
+  const img='<img src="'+e(src)+'" alt="'+e(alt)+'" width="'+width+'" height="'+height+'"'+priority+'>';
+  // Same-crop WebP siblings exist for the heavy site screenshots (about 70% smaller at
+  // display size, identical aspect ratio so the reserved box is unchanged). The PNG stays
+  // as the fallback, so nothing regresses where WebP is unsupported.
+  const webpSrc=src.endsWith('.png')?src.slice(0,-4)+'.webp':'';
+  const media=webpSrc&&fs.existsSync(path.join(root,decodeURIComponent(webpSrc)))
+    ?'<picture><source type="image/webp" srcset="'+e(webpSrc)+'">'+img+'</picture>'
+    :img;
   return `      <article class="cat-card">
         <figure class="cat-media">
-          <img src="${e(src)}" alt="${e(alt)}" width="${width}" height="${height}" loading="lazy" decoding="async">
+          ${media}
           ${project.type==='film'?'<span class="cat-play" aria-hidden="true">▶</span>':''}
         </figure>
         <div class="cat-body">
@@ -123,8 +158,8 @@ for(const category of categories){
   const body=`${nav(true)}
   <main class="cat-shell" id="main-content" tabindex="-1">
     <nav class="cat-breadcrumb" aria-label="Breadcrumb">
-      <a href="index.html">Home</a><span aria-hidden="true">/</span>
-      <a href="index.html#work">Work</a><span aria-hidden="true">/</span>
+      <a href="./">Home</a><span aria-hidden="true">/</span>
+      <a href="./#work">Work</a><span aria-hidden="true">/</span>
       <span aria-current="page">${e(category.name)}</span>
     </nav>
 
@@ -139,14 +174,14 @@ for(const category of categories){
 ${switcher(category.key,counts)}
 
     <div class="cat-grid" style="--cat-frame:${category.frame}">
-${items.map(p=>card(p,category)).join('\n')}
+${items.map((p,i)=>card(p,category,i)).join('\n')}
     </div>
 
     <section class="cat-invite" aria-labelledby="invite-title">
       <h2 id="invite-title">${e(category.invite.heading)}</h2>
       <p>${e(category.invite.text)}</p>
       <div class="cat-invite-links">
-        <a href="index.html#contact">Start a conversation ${arrow}</a>
+        <a href="./#contact">Start a conversation ${arrow}</a>
         <a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">Message on WhatsApp ${arrow}</a>
       </div>
     </section>
@@ -185,7 +220,7 @@ ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta 
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">
   <link rel="stylesheet" href="styles/seo-links.css">
-${m.schema?`  <script type="application/ld+json">${json(m.schema)}</script>\n`:''}</head>
+${m.schema?`  <script type="application/ld+json">${json(pageGraph(category,m))}</script>\n`:''}</head>
 <body class="category-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 ${body}
