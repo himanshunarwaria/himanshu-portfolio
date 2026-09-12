@@ -1,0 +1,28 @@
+# Build inputs and generators are excluded from the deployment itself.
+#
+# This is a static deployment with no build step, so nothing listed here is needed to
+# serve the site. Excluding them is what keeps them off the public origin: a robots
+# directive would only ask crawlers not to index files that anyone could still download,
+# which is not the same thing and is not a substitute.
+#
+# What is NOT excluded, deliberately:
+#   scripts/*.js   - client-side JavaScript (portfolio.js, blog.js, project-worlds.js).
+#                    Only the .mjs generators are excluded. No page references a .mjs.
+#   styles/        - every stylesheet the site loads.
+#   images/, AI-FILM/assets/ - rendering assets.
+# Google needs the JS and CSS above to render pages; none of it is touched here.
+
+# Source content and data consumed only at build time. Verified: no page references
+# content/ and no client script fetches it.
+content/
+
+# Node generators and validation tooling. Run locally, never served.
+scripts/*.mjs
+
+# Internal notes and scratch inputs. Already gitignored, listed for defence in depth
+# in case either is ever committed by accident.
+internal/
+extra/
+
+# Repository metadata that has no role in serving the site.
+.gitignore

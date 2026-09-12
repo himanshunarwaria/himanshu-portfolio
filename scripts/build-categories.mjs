@@ -125,8 +125,24 @@ function card(project,category,index){
   // display size, identical aspect ratio so the reserved box is unchanged). The PNG stays
   // as the fallback, so nothing regresses where WebP is unsupported.
   const webpSrc=src.endsWith('.png')?src.slice(0,-4)+'.webp':'';
-  const media=webpSrc&&fs.existsSync(path.join(root,decodeURIComponent(webpSrc)))
-    ?'<picture><source type="image/webp" srcset="'+e(webpSrc)+'">'+img+'</picture>'
+  const hasWebp=webpSrc&&fs.existsSync(path.join(root,decodeURIComponent(webpSrc)));
+  // Responsive rungs where they have been generated. A card is at most ~416px wide in the
+  // three-column grid, so a single 1600px file was several times larger than any card needs.
+  // Rung widths mirror what scripts generated; the top rung is min(1600, intrinsic width),
+  // which is the same cap the transcode used.
+  const rungs=hasWebp
+    ?[480,800,1200]
+      .map(w=>({w,file:src.slice(0,-4)+'-'+w+'.webp'}))
+      .filter(rung=>fs.existsSync(path.join(root,decodeURIComponent(rung.file))))
+    :[];
+  const srcset=rungs.length
+    ? rungs.map(rung=>e(rung.file)+' '+rung.w+'w').join(', ')+', '+e(webpSrc)+' '+Math.min(1600,width)+'w'
+    : e(webpSrc);
+  const sizes=rungs.length
+    ? ' sizes="(max-width:560px) calc(100vw - 2.5rem), (max-width:1000px) calc((100vw - 3.5rem) / 2), min(416px, calc((100vw - 6.5rem) / 3))"'
+    : '';
+  const media=hasWebp
+    ?'<picture><source type="image/webp" srcset="'+srcset+'"'+sizes+'>'+img+'</picture>'
     :img;
   return `      <article class="cat-card">
         <figure class="cat-media">
