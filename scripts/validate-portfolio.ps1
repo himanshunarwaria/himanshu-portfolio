@@ -37,7 +37,8 @@ foreach ($file in $htmlFiles) {
 
     foreach ($match in [regex]::Matches($content, '(?:href|src)="([^"]+)"')) {
         $link = $match.Groups[1].Value
-        if ($link -match '^(https?:|mailto:|tel:|data:|javascript:)' -or [string]::IsNullOrWhiteSpace($link)) { continue }
+        # /_vercel/ is served by the host, not from this folder.
+        if ($link -match '^(https?:|mailto:|tel:|data:|javascript:|/_vercel/)' -or [string]::IsNullOrWhiteSpace($link)) { continue }
         if ($link.StartsWith('#')) {
             $anchor = $link.Substring(1)
             if ($anchor) { Add-Check ($ids -contains $anchor) "$relative points to missing same-page anchor #$anchor" }

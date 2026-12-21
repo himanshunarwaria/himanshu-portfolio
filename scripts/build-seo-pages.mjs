@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,person,website,modified,currentRole} from './seo-config.mjs';
+import {analyticsTag} from './analytics.mjs';
 import {globalFooter} from './site-footer.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const services=JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8'));
@@ -48,7 +49,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">${extra.head}
   <script type="application/ld+json">${json({'@context':'https://schema.org','@graph':[person,website,...graph]})}</script>
-</head>
+${analyticsTag}</head>
 <body class="service-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
   ${nav}

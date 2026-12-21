@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {analyticsTag} from './analytics.mjs';
 import {globalFooter} from './site-footer.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -182,7 +183,7 @@ ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta 
   <link rel="stylesheet" href="styles/case-study.css">
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">
-${m.schema?`  <script type="application/ld+json">${json(m.schema)}</script>\n`:''}</head>
+${m.schema?`  <script type="application/ld+json">${json(m.schema)}</script>\n`:''}${analyticsTag}</head>
 <body class="case-study-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 ${body}

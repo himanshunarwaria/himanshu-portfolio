@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath,person,website,modified} from './seo-config.mjs';
 import {contextualLinks} from './contextual-links.mjs';
+import {withAnalytics} from './analytics.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // content/ holds build inputs (blog prose fragments, JSON), never shipped pages.
 const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images','content']);
@@ -77,6 +78,7 @@ for(const file of walk(root)){
     }
     indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'||serviceRoutes.has(route)?modified:oldMap.get(pathname)});
   }
+  html=withAnalytics(html);
   if(html!==before){fs.writeFileSync(file,html);changed++;}
 }
 indexable.sort((a,b)=>a.url===origin+'/'?-1:b.url===origin+'/'?1:a.url.localeCompare(b.url));

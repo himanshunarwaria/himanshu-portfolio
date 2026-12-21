@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {analyticsTag} from './analytics.mjs';
 import {globalFooter} from './site-footer.mjs';
 import {serviceNote} from './contextual-links.mjs';
 import {origin,person,website} from './seo-config.mjs';
@@ -236,7 +237,7 @@ ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta 
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">
   <link rel="stylesheet" href="styles/seo-links.css">
-${m.schema?`  <script type="application/ld+json">${json(pageGraph(category,m))}</script>\n`:''}</head>
+${m.schema?`  <script type="application/ld+json">${json(pageGraph(category,m))}</script>\n`:''}${analyticsTag}</head>
 <body class="category-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 ${body}

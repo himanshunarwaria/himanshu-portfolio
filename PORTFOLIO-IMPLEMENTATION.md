@@ -28,6 +28,8 @@ The homepage now follows one sequence: introduction, selected work, films, four 
 
 Identity and current employment are sourced from `scripts/seo-config.mjs`. Service content remains in `content/services.json`. Generated HTML is committed and served directly by Vercel, with no framework or runtime build dependency.
 
+`scripts/analytics.mjs` holds the Vercel Web Analytics tag. Generators print it, `refresh-search-assets.mjs` adds it to hand-maintained pages, and `audit-seo.mjs` reports any page without it.
+
 Run in this order after editing source content:
 
 ```powershell
