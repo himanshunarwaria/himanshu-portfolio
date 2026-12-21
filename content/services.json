@@ -45,6 +45,26 @@
     "intro": "I’m Himanshu Narwaria, a designer and video editor based in Agra, India. I turn supplied footage into focused stories for social media, YouTube, product launches, and brand campaigns.",
     "summary": "Reels, brand stories, and longer edits shaped around the message and the viewer.",
     "fit": "For creators and businesses with footage to edit, a story to clarify, or a longer recording that needs a useful set of shorter clips.",
+    "showcase": {
+      "cta": "Watch my edits",
+      "eyebrow": "Recent work",
+      "heading": "Selected edits",
+      "intro": "Every reel here is my own edit, from first cut to final colour grade. Each one uses a different style: talking-head captions, kinetic type, compositing, masking, and cinematic grading.",
+      "offer": ["New here?", "Send me one long video and I’ll cut a free sample reel from it."],
+      "rows": [
+        {"label": "Reels · 9:16", "layout": "vertical", "items": [
+          {"file": "ai-bubble", "title": "AI Bubble", "alt": "AI Bubble, captioned talking-head reel", "tag": "Talking head · captions", "text": "A 5-minute Hindi recording cut to 50 seconds: jump cuts, English captions, and key words set behind the speaker."},
+          {"file": "breaks", "title": "Breaks", "alt": "Breaks, black-and-white kinetic typography reel", "tag": "Kinetic typography", "text": "Black-and-white grade with one red word per beat, set behind the subject and cut to the voiceover."},
+          {"file": "thunder", "title": "Thunder", "alt": "Thunder, storm-graded 4K reel", "tag": "4K footage · storm grade", "text": "4K footage reframed for vertical, with a graduated stormy sky and lyrics placed behind the subject."},
+          {"file": "udke", "title": "Udke", "alt": "Udke, golden-hour cinematic reel", "tag": "Golden-hour cinematic", "text": "Filmic colour grade, depth parallax and beat-synced punch-ins built from a single photo shoot."}
+        ]},
+        {"label": "Cinematic · 16:9", "layout": "wide", "items": [
+          {"file": "nikli-andhere-mein", "title": "Nikli Andhere Mein", "alt": "Nikli Andhere Mein, black-and-white night edit with Hindi typography", "tag": "Hindi typography · night", "text": "A 45-second black-and-white night edit, with one red Hindi word per line placed behind the subject."},
+          {"file": "masking", "title": "Masking", "alt": "Masking, silhouette masking edit", "tag": "Silhouette masking", "text": "Black silhouettes melt into a white cut-out while blurred portraits swap behind it on every beat of the track."},
+          {"file": "weightless", "title": "Weightless", "alt": "Weightless, high-key compositing edit", "tag": "Compositing · high-key", "text": "A sky burned to white, five floating clones composited from one shot, and an upside-down transition."}
+        ]}
+      ]
+    },
     "deliverables": [
       ["Reels and short-form edits", "A focused opening, clear pacing, readable captions, and a closing action suited to the platform and the content."],
       ["YouTube and brand videos", "A structured edit of supplied interviews, presentations, or brand footage, with supporting titles and transitions."],

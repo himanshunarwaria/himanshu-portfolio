@@ -15,7 +15,7 @@ const serviceEntity=s=>({'@type':'Service','@id':origin+'/'+s.slug+'.html#servic
 const nav=`<header class="directory-header"><div class="directory-header-inner"><a class="directory-brand" href="/" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a><nav aria-label="Primary navigation"><a href="./#work">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a class="directory-nav-cta" href="#project-contact">Let’s talk <span aria-hidden="true">↗</span></a></nav></div></header>`;
 const contact=`<section class="service-contact" id="project-contact" aria-labelledby="project-contact-title"><div><p class="directory-eyebrow">Start a conversation</p><h2 id="project-contact-title">What are you working on?</h2><p>Share the idea, deliverables, and timeline. I’ll help define the scope and the next step.</p></div><div class="service-contact-links"><a class="directory-button" href="./#contact">Send a project brief <span aria-hidden="true">↗</span></a><a href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a><a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">WhatsApp · +91 7089271701</a></div></section>`;
 const footer=globalFooter();
-function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'){
+function page(file,title,description,graph,body,image='images/hero/og-cover.jpg',extra={head:'',foot:''}){
   const url=origin+'/'+file;
   return `<!DOCTYPE html>
 <html lang="en">
@@ -46,7 +46,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/services.css">
   <link rel="stylesheet" href="styles/site-footer.css">
-  <link rel="stylesheet" href="styles/accessibility-baseline.css">
+  <link rel="stylesheet" href="styles/accessibility-baseline.css">${extra.head}
   <script type="application/ld+json">${json({'@context':'https://schema.org','@graph':[person,website,...graph]})}</script>
 </head>
 <body class="service-page" id="top">
@@ -56,28 +56,64 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
     ${body}
     ${contact}
   </main>
-  ${footer}
+  ${footer}${extra.foot}
 </body>
 </html>
 `;
 }
 const breadcrumb=(name,service=false)=>`<nav class="directory-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>${service?'<a href="services.html">Services</a><span aria-hidden="true">/</span>':''}<span aria-current="page">${e(name)}</span></nav>`;
 const cards=(items)=>`<div class="service-directory">${items.map((s,index)=>`<a class="service-directory-card" href="${s.slug}.html"><span class="service-directory-number">${String(index+1).padStart(2,'0')} <span aria-hidden="true">↗</span></span><h3>${e(s.name)}</h3><p>${e(s.summary)}</p></a>`).join('\n')}</div>`;
+// Optional reel showcase, driven by a "showcase" block in content/services.json.
+// Media lives at videos/editing/<file>.mp4 with a poster at images/video-editing/<file>.jpg.
+const showcaseItem=v=>`<li><figure class="edit-card"><div class="edit-frame"><video src="videos/editing/${e(v.file)}.mp4" poster="images/video-editing/${e(v.file)}.jpg" preload="none" playsinline controls aria-label="${e(v.alt)}"></video><button class="edit-play" type="button" aria-label="Play ${e(v.title)}"><span aria-hidden="true">▶</span></button></div><figcaption><h3>${e(v.title)}</h3><span class="edit-tag">${e(v.tag)}</span><p>${e(v.text)}</p></figcaption></figure></li>`;
+const showcase=x=>`
+    <section class="edit-showcase" id="selected-edits" aria-labelledby="selected-edits-title">
+      <div class="edit-showcase-heading">
+        <div><p class="directory-eyebrow">${e(x.eyebrow)}</p><h2 id="selected-edits-title">${e(x.heading)}</h2></div>
+        <div><p>${e(x.intro)}</p><p class="edit-offer"><span aria-hidden="true">✳</span><span><strong>${e(x.offer[0])}</strong> ${e(x.offer[1])}</span></p></div>
+      </div>
+${x.rows.map(r=>`      <p class="edit-row-label">${e(r.label)}</p>
+      <ul class="edit-grid edit-grid--${e(r.layout)}">
+${r.items.map(v=>'        '+showcaseItem(v)).join('\n')}
+      </ul>`).join('\n')}
+    </section>`;
+const showcaseExtra={head:'\n  <link rel="stylesheet" href="styles/video-showcase.css">',foot:`
+  <script>
+  (function () {
+    var frames = document.querySelectorAll('.edit-frame');
+    frames.forEach(function (frame) {
+      var video = frame.querySelector('video');
+      var button = frame.querySelector('.edit-play');
+      // Native controls stay on without JS; with JS the big play button takes over until playback starts.
+      video.controls = false;
+      button.addEventListener('click', function () { video.play(); video.focus(); });
+      video.addEventListener('play', function () {
+        video.controls = true;
+        frame.classList.add('is-playing');
+        frames.forEach(function (other) {
+          var v = other.querySelector('video');
+          if (v !== video && !v.paused) v.pause();
+        });
+      });
+      video.addEventListener('ended', function () { frame.classList.remove('is-playing'); });
+    });
+  })();
+  </script>`};
 for(const s of services){
   const file=s.slug+'.html';
   const graph=[serviceEntity(s),{'@type':'WebPage','@id':origin+'/'+file+'#webpage',url:origin+'/'+file,name:s.title,description:s.description,inLanguage:'en',isPartOf:{'@id':website['@id']},mainEntity:{'@id':origin+'/'+file+'#service'},author:ref},crumbs([['Home','/'],['Services','/services.html'],[s.name,'/'+file]])];
   const body=`${breadcrumb(s.name,true)}
     <section class="service-hero" aria-labelledby="service-title">
-      <div><p class="directory-eyebrow">${e(s.name)} · Agra, India</p>${roleBadge}<h1 id="service-title">${e(s.headline)}</h1><p class="directory-lead">${e(s.intro)}</p><a class="directory-button" href="#project-contact">Discuss your project <span aria-hidden="true">↗</span></a></div>
+      <div><p class="directory-eyebrow">${e(s.name)} · Agra, India</p>${roleBadge}<h1 id="service-title">${e(s.headline)}</h1><p class="directory-lead">${e(s.intro)}</p>${s.showcase?`<a class="directory-button" href="#selected-edits">${e(s.showcase.cta)} <span aria-hidden="true">↓</span></a>`:`<a class="directory-button" href="#project-contact">Discuss your project <span aria-hidden="true">↗</span></a>`}</div>
       <aside class="service-fit"><span class="service-fit-symbol" aria-hidden="true">✳</span><h2>A good fit for</h2><p>${e(s.fit)}</p><a href="about.html">Work directly with Himanshu <span aria-hidden="true">↗</span></a></aside>
-    </section>
+    </section>${s.showcase?showcase(s.showcase):''}
     <section class="service-section" aria-labelledby="deliverables-title"><div class="service-section-heading"><p class="directory-eyebrow">The scope</p><h2 id="deliverables-title">What I can help with</h2><p>We agree on the deliverables, review rounds, and handoff before work begins.</p></div><div class="service-deliverables">${s.deliverables.map(([title,text])=>`<article><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join('')}</div></section>
     <section class="service-section" aria-labelledby="process-title"><div class="service-section-heading"><p class="directory-eyebrow">The process</p><h2 id="process-title">How we’ll work together</h2></div><ol class="service-process">${s.approach.map(([title,text])=>`<li><h3>${e(title)}</h3><p>${e(text)}</p></li>`).join('')}</ol></section>
     <section class="service-brief" aria-labelledby="brief-title"><h2 id="brief-title">What to include in your brief</h2><p>${e(s.inputs)}</p></section>
     <section class="service-section" aria-labelledby="examples-title"><div class="service-section-heading"><p class="directory-eyebrow">Explore further</p><h2 id="examples-title">${e(s.proofHeading)}</h2><p>${e(s.proofIntro)}</p></div><ul class="service-proof">${s.proof.map(p=>`<li><a href="${e(p.href)}">${e(p.label)}<span aria-hidden="true">↗</span></a></li>`).join('')}</ul></section>
     <section class="service-section" aria-labelledby="faq-title"><div class="service-section-heading"><p class="directory-eyebrow">Before we begin</p><h2 id="faq-title">Your questions, answered.</h2></div><div class="service-faq">${s.faqs.map(([q,a])=>`<details><summary>${e(q)}</summary><p>${e(a)}</p></details>`).join('')}</div></section>
     <section class="service-related" aria-labelledby="related-title"><h2 id="related-title">Bring the other pieces together.</h2>${cards(s.related.map(slug=>services.find(s=>s.slug===slug)))}</section>`;
-  fs.writeFileSync(path.join(root,file),page(file,s.title,s.description,graph,body));
+  fs.writeFileSync(path.join(root,file),page(file,s.title,s.description,graph,body,undefined,s.showcase?showcaseExtra:undefined));
 }
 const hubTitle='Design, Video & Web Services | Himanshu Narwaria';
 const hubDescription='Explore graphic design, video editing, AI video production, social media management, web design, and development by Himanshu Narwaria in Agra, India.';
