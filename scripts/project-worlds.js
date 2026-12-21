@@ -130,8 +130,12 @@
     var isPreparing = false;
     var hasValidationError = false;
     var fields = Array.prototype.slice.call(form.querySelectorAll('input,select,textarea')).filter(function (field) {
-      return field.name !== 'website';
+      return field.name !== 'website' && field.type !== 'hidden';
     });
+    // The page carries a Web3Forms key only when direct sending is configured (content/contact-form.json).
+    var keyField = form.querySelector('input[name="access_key"]');
+    var sendsDirectly = !!(keyField && keyField.value);
+    var justSent = false;
 
     function readDraft() {
       try {
@@ -148,6 +152,105 @@
         fields.forEach(function (field) { draft[field.name] = field.value; });
         localStorage.setItem(storageKey, JSON.stringify(draft));
       } catch (error) { /* The visible form still works without storage. */ }
+    }
+
+    function setStatus(message, state) {
+      status.textContent = message;
+      if (state) status.dataset.state = state;
+      else delete status.dataset.state;
+    }
+
+    function valueOf(name) {
+      return form.elements[name] ? form.elements[name].value.trim() : '';
+    }
+
+    function subjectLine() {
+      return 'Project enquiry from ' + valueOf('name') + ' — ' + valueOf('projectType');
+    }
+
+    function mailtoLink() {
+      var body = [
+        'Name: ' + valueOf('name'),
+        'Email: ' + valueOf('email'),
+        'Company: ' + (valueOf('company') || 'Not supplied'),
+        'Budget: ' + (valueOf('budget') || 'Not sure yet'),
+        'Timing: ' + (valueOf('timing') || 'Not sure yet'),
+        'Project type: ' + valueOf('projectType'),
+        '',
+        'Project brief:',
+        valueOf('message')
+      ].join('\n');
+      return 'mailto:himanshunarwaria@gmail.com?subject=' + encodeURIComponent(subjectLine()) + '&body=' + encodeURIComponent(body);
+    }
+
+    function setBusy(label) {
+      isPreparing = true;
+      submitButton.disabled = true;
+      submitButton.setAttribute('aria-busy', 'true');
+      submitButton.textContent = label;
+    }
+
+    function setIdle(label) {
+      isPreparing = false;
+      submitButton.disabled = false;
+      submitButton.removeAttribute('aria-busy');
+      submitButton.textContent = label;
+    }
+
+    // Every failure keeps the visitor's text and offers a route that does not depend on the form.
+    function showFailure(message) {
+      setStatus(message + ' ', 'error');
+      var link = document.createElement('a');
+      link.href = mailtoLink();
+      link.textContent = 'Or send it from your email app.';
+      status.appendChild(link);
+    }
+
+    function sendBrief() {
+      var name = valueOf('name');
+      var email = valueOf('email');
+      var controller = new AbortController();
+      var timer = window.setTimeout(function () { controller.abort(); }, 20000);
+      setBusy('Sending…');
+      setStatus('Sending your brief…');
+      fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: keyField.value,
+          subject: subjectLine(),
+          from_name: valueOf('from_name'),
+          name: name,
+          email: email,
+          company: valueOf('company') || 'Not supplied',
+          budget: valueOf('budget') || 'Not sure yet',
+          timing: valueOf('timing') || 'Not sure yet',
+          project_type: valueOf('projectType'),
+          message: valueOf('message')
+        }),
+        signal: controller.signal
+      }).then(function (response) {
+        return response.json().catch(function () { return {}; }).then(function (result) {
+          if (response.ok && result.success === true) return 'sent';
+          return !response.ok || result.success === false ? 'rejected' : 'unconfirmed';
+        });
+      }).catch(function () {
+        return 'unconfirmed';
+      }).then(function (outcome) {
+        window.clearTimeout(timer);
+        setIdle('Send brief');
+        if (outcome === 'sent') {
+          justSent = true;
+          form.reset();
+          form.elements.projectType.dispatchEvent(new Event('change', { bubbles: true }));
+          try { localStorage.removeItem(storageKey); } catch (error) { /* Nothing was stored. */ }
+          setStatus('Thanks, ' + name + '. Your brief has been sent. I’ll reply to ' + email + '.', 'success');
+        } else if (outcome === 'rejected') {
+          showFailure('Your brief wasn’t sent. Your text is still here, so you can try again later.');
+        } else {
+          showFailure('I couldn’t confirm that your brief was sent. Your text is still here. Check your connection and try again.');
+        }
+      });
     }
 
     function errorMessage(field) {
@@ -181,7 +284,7 @@
         return true;
       }
       hasValidationError = true;
-      status.textContent = 'Please correct the highlighted fields. Your information is still here.';
+      setStatus('Please correct the highlighted fields. Your information is still here.');
       if (firstInvalid.id === 'projectType' && firstInvalid.hidden) form.querySelector('[data-project-type]').focus();
       else firstInvalid.focus();
       return false;
@@ -189,15 +292,16 @@
 
     fields.forEach(function (field) {
       field.addEventListener('input', function () {
+        justSent = false;
         saveDraft();
         if (field.getAttribute('aria-invalid') === 'true') updateFieldError(field);
         if (hasValidationError && fields.filter(function (item) { return item.required; }).every(function (item) { return !errorMessage(item); })) {
           hasValidationError = false;
-          status.textContent = 'Ready to prepare your email. Your draft remains saved on this device.';
+          setStatus(sendsDirectly ? 'Ready to send. Your draft is saved on this device.' : 'Ready to prepare your email. Your draft remains saved on this device.');
         }
       });
       field.addEventListener('blur', function () {
-        if (field.required) updateFieldError(field);
+        if (field.required && !justSent) updateFieldError(field);
       });
     });
     readDraft();
@@ -205,34 +309,21 @@
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       if (isPreparing || !validateForm()) return;
-      if (form.elements.website.value) return;
+      if (form.elements.website.value) {
+        showFailure('Your brief wasn’t sent because a hidden spam-check field was filled in.');
+        return;
+      }
 
       saveDraft();
-      isPreparing = true;
-      submitButton.disabled = true;
-      submitButton.setAttribute('aria-busy', 'true');
-      submitButton.textContent = 'Preparing…';
-      var name = form.elements.name.value.trim();
-      var subject = encodeURIComponent('Project enquiry from ' + name + ' — ' + form.elements.projectType.value);
-      var body = encodeURIComponent([
-        'Name: ' + name,
-        'Email: ' + form.elements.email.value.trim(),
-        'Company: ' + (form.elements.company.value.trim() || 'Not supplied'),
-        'Budget: ' + (form.elements.budget && form.elements.budget.value.trim() || 'Not sure yet'),
-        'Timing: ' + (form.elements.timing && form.elements.timing.value.trim() || 'Not sure yet'),
-        'Project type: ' + form.elements.projectType.value,
-        '',
-        'Project brief:',
-        form.elements.message.value.trim()
-      ].join('\n'));
-      status.textContent = 'Email draft prepared. If your email app does not open, use the direct email or WhatsApp link.';
-      window.location.href = 'mailto:himanshunarwaria@gmail.com?subject=' + subject + '&body=' + body;
-      window.setTimeout(function () {
-        isPreparing = false;
-        submitButton.disabled = false;
-        submitButton.removeAttribute('aria-busy');
-        submitButton.textContent = 'Open email draft';
-      }, 1200);
+      if (sendsDirectly) {
+        sendBrief();
+        return;
+      }
+
+      setBusy('Preparing…');
+      setStatus('Email draft prepared. If your email app does not open, use the direct email or WhatsApp link.');
+      window.location.href = mailtoLink();
+      window.setTimeout(function () { setIdle('Open email draft'); }, 1200);
     });
   }
 

@@ -17,7 +17,7 @@ The homepage now follows one sequence: introduction, selected work, films, four 
 - Three existing films appear on the homepage. Posters load first; video files are requested only after a play action. Scene studies are labelled separately from client work. The film and clips collections retain their existing URLs and order.
 - Filter, scroll, and project focus are restored when returning from a case study. Existing homepage fragment links remain usable.
 - Four service groups retain links to all six service pages and representative work. All former “View All Work” links in the four website case studies now accurately read “View all websites.”
-- Contact retains the existing mail-app workflow and local draft storage. Project-type buttons populate the enquiry, and Copy email confirms success or selects the address as a fallback. No message-sent claim or submission backend was added.
+- Contact sends the brief to the inbox through Web3Forms (`content/contact-form.json` holds the public access key) and keeps local draft storage. With no key, it opens an email draft instead. Project-type buttons populate the enquiry, and Copy email confirms success or selects the address as a fallback. A sent message appears only after Web3Forms confirms it; every failure keeps the text and offers an email link.
 - Interaction timings use 180ms feedback, 240ms changes, and 420ms entrances, with at most 70ms hero staggering. Reduced motion disables animations. Static HTML remains useful if JavaScript is unavailable.
 
 ## Source files and regeneration
@@ -48,4 +48,4 @@ The local SEO audit covers 76 HTML documents and 71 indexable sitemap URLs. Repo
 
 Screenshots and browser reports are in the ignored `artifacts/editorial/` directory. The browser checks use desktop Chrome viewport emulation; physical-device Safari testing and field Core Web Vitals are outside this verification.
 
-No standalone showreel was identified, so individual films keep their own titles. Existing video encodes are reused and may be large, but they never download automatically. The enquiry still needs the visitor's email app and final Send action. Existing search metadata, canonical URLs, profile/service schema, and crawlable content are preserved; search or AI placement is not guaranteed.
+No standalone showreel was identified, so individual films keep their own titles. Existing video encodes are reused and may be large, but they never download automatically. Web3Forms blocks automated clients, so real delivery has to be tested by hand from a normal browser. Existing search metadata, canonical URLs, profile/service schema, and crawlable content are preserved; search or AI placement is not guaranteed.

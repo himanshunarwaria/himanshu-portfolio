@@ -113,7 +113,16 @@ let form=fs.readFileSync(path.join(root,'content/contact-form.template'),'utf8')
 const choices=[['Website','Website or digital product'],['Development','Frontend development'],['Social media','Social media management'],['E-commerce','Amazon or e-commerce design'],['AI films','AI video production'],['Video editing','Video editing'],['Ads','Social or performance creative'],['Brand design','Brand identity or campaign'],['Something else','Something else']];
 form=form.replace(/(<select id="projectType"[^>]*>)[\s\S]*?<\/select>/,`$1<option value="">Select a project type</option>${choices.map(([,value])=>`<option>${e(value)}</option>`).join('')}</select>`);
 form=form.replace('<select id="projectType"',`<fieldset class="project-type-options" hidden><legend>Project type <span aria-hidden="true">*</span></legend><div>${choices.map(([name,value])=>`<button type="button" data-project-type="${e(value)}" aria-pressed="false" aria-describedby="projectTypeError">${e(name)}</button>`).join('')}</div></fieldset>\n            <select id="projectType"`);
-form=form.replace('No data is sent to a server from this page.','Opens a draft in your email app. You review it and press send.').replace('Prepare Email</button>','Open email draft</button>');
+// With a Web3Forms access key the form sends straight to the inbox; without one it opens an email draft.
+// The key is public by design: it only identifies which inbox receives the enquiry.
+const accessKey=JSON.parse(fs.readFileSync(path.join(root,'content/contact-form.json'),'utf8')).web3formsAccessKey.trim();
+if(accessKey){
+  if(!/^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i.test(accessKey))throw Error('content/contact-form.json: web3formsAccessKey does not look like a Web3Forms key');
+  const hidden=[['access_key',accessKey],['subject','Project enquiry from himanshunarwaria.in'],['from_name','Portfolio website']].map(([name,value])=>`\n          <input type="hidden" name="${name}" value="${e(value)}">`).join('');
+  form=form.replace(/action="mailto:[^"]*" method="post" enctype="text\/plain">/,()=>`action="https://api.web3forms.com/submit" method="post">${hidden}`)
+    .replace('No data is sent to a server from this page.','Goes to my inbox through Web3Forms.').replace('Prepare Email</button>','Send brief</button>');
+  if(!form.includes('name="access_key"')||!form.includes('Send brief</button>'))throw Error('content/contact-form.template no longer matches the Web3Forms setup');
+}else form=form.replace('No data is sent to a server from this page.','Opens a draft in your email app. You review it and press send.').replace('Prepare Email</button>','Open email draft</button>');
 const main=`<main id="main-content" tabindex="-1">
   <section class="hero" id="home" aria-labelledby="hero-title"><div class="container hero-layout">
     <div class="hero-title-group">
