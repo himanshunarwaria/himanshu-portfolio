@@ -42,7 +42,7 @@ function draftHref(brand,kind){
 }
 
 let updated=0,skipped=0;
-const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0};
+const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0};
 // How many leading images load immediately. Four covers the first row of a gallery on a
 // phone and most of it on a desktop without pulling the whole page forward.
 const eagerImages=4;
@@ -116,9 +116,16 @@ for(const {file,prefix,kind} of files){
     return next;
   });
 
+  // 8. The intro paragraph was capped in ch, which follows the "0" of whichever font is on
+  //    screen. Outfit's is .657em wide at this weight and Arial's .556em, so the paragraph was
+  //    15% narrower while the fallback showed, and everything under it moved when Outfit
+  //    arrived. The same width in em does not depend on the font.
+  const chMeasure=';max-width:55ch;';
+  if(html.includes(chMeasure)){html=html.split(chMeasure).join(';max-width:36.135em;');changes.measure++;}
+
   if(html!==before){fs.writeFileSync(full,html);updated++;}else skipped++;
 }
 
 console.log(`Collection chrome: ${updated} pages updated, ${skipped} already current.`);
 console.log(`  shared footer added: ${changes.footer} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
-console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images}`);
+console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images} · intro widths fixed: ${changes.measure}`);

@@ -23,7 +23,7 @@
 .current-role a{font-weight:600;text-decoration:underline;text-underline-offset:.2em}
 .current-role a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
 .service-hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(2rem,6vw,6rem);padding:3rem 0 5rem}
-.service-hero h1,.directory-intro h1{max-width:14ch;margin-top:1.2rem;font-size:clamp(3rem,5.8vw,5.5rem);font-weight:500;line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
+.service-hero h1,.directory-intro h1{max-width:9.17em;margin-top:1.2rem;font-size:clamp(3rem,5.8vw,5.5rem);font-weight:500;line-height:1.02;letter-spacing:-.055em;text-wrap:balance}
 .service-page .directory-lead{max-width:42rem;margin-top:1.75rem;color:#565d4c;font-size:1.12rem;line-height:1.75}
 .directory-button{display:inline-flex;align-items:center;justify-content:center;gap:2rem;min-height:3.25rem;padding:.8rem 1.3rem;border:1px solid #d8ff33;border-radius:999px;background:#d8ff33;color:#11130f!important;font-size:.9rem;font-weight:500;text-decoration:none}
 .service-hero .directory-button{margin-top:2rem}
@@ -64,7 +64,7 @@
 .directory-footer>p>span{font-size:.75rem;font-weight:400;color:#656c5b}
 .directory-footer nav{display:flex;flex-wrap:wrap;gap:1rem 1.5rem}
 .directory-intro{padding-block:2.5rem 4rem}
-.directory-intro h1{max-width:17ch}
+.directory-intro h1{max-width:11.135em}
 .service-page .directory-subtitle{margin-bottom:1.5rem;font-size:1.25rem;font-weight:500}
 .service-prose p+p{margin-top:1.2rem}
 .service-prose{color:#565d4c}

@@ -20,7 +20,9 @@
   --accent:#d8ff33;
   --header-height:5.5rem;
   --shell:min(calc(100% - 2.5rem),82rem);
-  --measure:46ch;/* ~68-70 characters in Outfit at the sizes below */
+  --measure:30.176em;/* ~68-70 characters in Outfit at the sizes below. In em, not ch: ch follows
+  the "0" of whichever font is on screen, so the column changed width while a fallback font was
+  showing and the text reflowed when Outfit arrived. 1ch of Outfit is .656em. */
   --display:'Playfair Display',Georgia,'Times New Roman',serif;
   --sans:'Outfit','Segoe UI',system-ui,sans-serif;
   --mono:'Space Mono','Space Mono Fallback',Consolas,monospace;
@@ -60,8 +62,8 @@
 /* ---------- Index ---------- */
 .blog-index-head{padding-block:clamp(2rem,4vw,3.5rem) clamp(2.5rem,4vw,3.5rem);border-bottom:1px solid var(--rule)}
 .blog-eyebrow{font-family:var(--mono);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft)}
-.blog-index-head h1{max-width:16ch;margin-top:1.1rem;font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,1.4rem + 4vw,4.25rem);line-height:1.05;letter-spacing:-.03em}
-.blog-index-head p{max-width:46ch;margin-top:1.4rem;color:var(--ink-soft);font-size:1.0625rem;line-height:1.7}
+.blog-index-head h1{max-width:9.6em;margin-top:1.1rem;font-family:var(--display);font-weight:400;font-size:clamp(2.4rem,1.4rem + 4vw,4.25rem);line-height:1.05;letter-spacing:-.03em}
+.blog-index-head p{max-width:30.176em;margin-top:1.4rem;color:var(--ink-soft);font-size:1.0625rem;line-height:1.7}
 .blog-count{margin-top:1.75rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
 
 .blog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 2rem;padding-block:clamp(2.5rem,4vw,3.5rem) clamp(3rem,6vw,5rem)}
@@ -89,7 +91,7 @@
 .article-head{padding-block:clamp(1.5rem,3vw,2.5rem) clamp(1.75rem,3vw,2.5rem);border-bottom:1px solid var(--rule)}
 .article-category{display:inline-flex;align-items:center;font-family:var(--mono);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-soft)}
 .article-head h1{
-  max-width:19ch;
+  max-width:11.4em;
   margin-top:1rem;
   font-family:var(--display);
   font-weight:400;
@@ -98,8 +100,8 @@
   letter-spacing:-.025em;
   text-wrap:balance;
 }
-.article-head h1.is-long{font-size:clamp(1.9rem,1.05rem + 3.05vw,3.25rem);max-width:22ch}
-.article-standfirst{max-width:52ch;margin-top:1.4rem;color:var(--ink-soft);font-size:1.125rem;line-height:1.7}
+.article-head h1.is-long{font-size:clamp(1.9rem,1.05rem + 3.05vw,3.25rem);max-width:13.2em}
+.article-standfirst{max-width:34.112em;margin-top:1.4rem;color:var(--ink-soft);font-size:1.125rem;line-height:1.7}
 .article-byline{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .9rem;margin-top:1.8rem;font-family:var(--mono);font-size:.7rem;letter-spacing:.05em;color:var(--ink-soft)}
 .article-byline a{font-weight:700;text-decoration:none}
 .article-byline a:hover{text-decoration:underline}
@@ -109,6 +111,9 @@
 /* Prose holds the measure; package cards, price rows and tables use the whole column. */
 .article-body{padding-top:clamp(1.75rem,3vw,2.5rem)}
 .article-body>:not(.pkg-grid):not(.article-table-scroll):not(.pricing-grid){max-width:var(--measure)}
+/* These two are set in a different face or weight, whose "0" is a different width. */
+.article-body>blockquote{--measure:25.99em}
+.article-body>h3{--measure:30.36em}
 .article-body>*+*{margin-top:1.35rem}
 .article-body p{line-height:1.78}
 .article-body [id]{scroll-margin-top:calc(var(--header-height) + 1.5rem)}

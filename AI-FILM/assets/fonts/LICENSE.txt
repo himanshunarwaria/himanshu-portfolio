@@ -1,0 +1,17 @@
+The font files in this folder are licensed under the SIL Open Font License, Version 1.1.
+The licence text is at https://openfontlicense.org
+
+They are the unmodified WOFF2 files published by Google Fonts (Latin and Latin Extended
+subsets), downloaded on 24 December 2026. Each file carries the same copyright notice and
+licence address in its own metadata; they are repeated here so they are easy to read.
+
+Archivo
+  Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+  https://fonts.google.com/specimen/Archivo
+
+JetBrains Mono
+  Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+  https://fonts.google.com/specimen/JetBrains+Mono
+
+Under the licence these fonts may be used, embedded and redistributed freely, but may not
+be sold on their own, and a modified version may not use a Reserved Font Name.

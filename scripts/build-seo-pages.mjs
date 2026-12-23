@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,person,website,modified,currentRole} from './seo-config.mjs';
 import {analyticsTag} from './analytics.mjs';
+import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const services=JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8'));
@@ -42,9 +43,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <meta name="twitter:description" content="${e(description)}">
   <meta name="twitter:image" content="${origin}/${image}">
   <link rel="icon" type="image/png" href="images/Icons/fav.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+${fontLinks('','service')}
   <link rel="stylesheet" href="styles/services.css">
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">${extra.head}

@@ -48,7 +48,7 @@ button{color:inherit}
 .text-link{display:inline-flex;align-items:center;gap:.45rem;font-weight:650;text-decoration-thickness:1px}
 .text-link::after{content:'↗';font-size:.9em;transition:transform .25s ease}
 .text-link:hover::after{transform:translate(.15rem,-.15rem)}
-.button{display:inline-flex;min-height:3rem;align-items:center;justify-content:center;gap:.55rem;padding:.78rem 1.25rem;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-size:.76rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}
+.button{display:inline-flex;min-height:3rem;align-items:center;justify-content:center;gap:.55rem;padding:.78rem 1.25rem;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}
 .button:hover{transform:translateY(-2px)}
 .button--solid{background:var(--ink);color:#fff}
 .button--solid:hover{background:#2b2f33}
@@ -240,7 +240,7 @@ button{color:inherit}
 .error-page{min-height:100svh;display:grid;place-items:center;padding:var(--page);background:var(--paper)}
 .error-card{width:min(100%,58rem);padding:clamp(2rem,6vw,5rem);border:1px solid var(--line-strong);border-radius:1.5rem;background:var(--surface);box-shadow:0 24px 80px rgba(16,18,20,.08)}
 .error-code{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.error-card h1{max-width:11ch;margin-top:1rem;font-family:var(--display);font-size:clamp(3.4rem,9vw,8rem);font-weight:500;line-height:.88;letter-spacing:-.06em}
+.error-card h1{max-width:6.765em;margin-top:1rem;font-family:var(--display);font-size:clamp(3.4rem,9vw,8rem);font-weight:500;line-height:.88;letter-spacing:-.06em}
 .error-card p{max-width:38rem;margin-top:1.5rem;color:var(--ink-soft)}
 .error-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
 

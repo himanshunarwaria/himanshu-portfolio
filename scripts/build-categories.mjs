@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {analyticsTag} from './analytics.mjs';
+import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
 import {serviceNote} from './contextual-links.mjs';
 import {origin,person,website} from './seo-config.mjs';
@@ -230,9 +231,7 @@ ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta 
   <meta name="twitter:image" content="${e(m.twitterImage||m.ogImage)}">
   <link rel="icon" type="image/png" href="images/Icons/fav.png">
   <link rel="apple-touch-icon" href="images/Icons/fav.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&amp;family=Outfit:wght@400;500;600&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet">
+${fontLinks('','category')}
   <link rel="stylesheet" href="styles/category.css">
   <link rel="stylesheet" href="styles/site-footer.css">
   <link rel="stylesheet" href="styles/accessibility-baseline.css">

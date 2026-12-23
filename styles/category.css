@@ -20,7 +20,7 @@
   --accent:#d8ff33;
   --header-height:5.5rem;
   --shell:min(calc(100% - 2.5rem),82rem);
-  --measure:46ch;
+  --measure:30.176em;
   --display:'Playfair Display',Georgia,'Times New Roman',serif;
   --sans:'Outfit','Segoe UI',system-ui,sans-serif;
   --mono:'Space Mono','Space Mono Fallback',Consolas,monospace;
@@ -60,7 +60,7 @@
 
 .cat-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:end;gap:1.5rem 3rem;padding-block:clamp(1.25rem,2.5vw,2rem) clamp(1.5rem,3vw,2.25rem)}
 .cat-open h1{font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,1.5rem + 2vw,3.1rem);line-height:1.08;letter-spacing:-.03em}
-.cat-intro{max-width:52ch;margin-top:.9rem;color:var(--ink-soft);font-size:1.0625rem;line-height:1.65}
+.cat-intro{max-width:34.112em;margin-top:.9rem;color:var(--ink-soft);font-size:1.0625rem;line-height:1.65}
 .cat-count{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
 
 /* Category switcher — a real link per destination, current one marked */
@@ -133,8 +133,8 @@
 
 /* ---------- Enquiry ---------- */
 .cat-invite{padding-block:clamp(2.25rem,4vw,3.25rem);border-top:1px solid var(--rule)}
-.cat-invite h2{max-width:22ch;font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,1.2rem + 1.2vw,2.25rem);line-height:1.18;letter-spacing:-.02em}
-.cat-invite p{max-width:50ch;margin-top:.8rem;color:var(--ink-soft)}
+.cat-invite h2{max-width:13.2em;font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,1.2rem + 1.2vw,2.25rem);line-height:1.18;letter-spacing:-.02em}
+.cat-invite p{max-width:32.8em;margin-top:.8rem;color:var(--ink-soft)}
 .cat-invite-links{display:flex;flex-wrap:wrap;gap:.3rem 1.75rem;margin-top:1.25rem}
 .cat-invite-links a{
   display:inline-flex;align-items:center;gap:.7rem;min-height:44px;

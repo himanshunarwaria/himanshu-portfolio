@@ -57,9 +57,9 @@
 <link rel="icon" type="image/png" href="../assets/brand/h-mark.png" />
 <link rel="apple-touch-icon" href="../assets/brand/h-mark-180.png" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/archivo-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="../assets/fonts/jetbrains-mono-latin.woff2" crossorigin />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
 
 <link rel="preload" as="image" href="../assets/posters/clips/clip-01-sm.jpg" fetchpriority="high" />
 <link rel="stylesheet" href="../assets/css/site.css" />
@@ -131,7 +131,7 @@
     margin-top: clamp(44px, 5vw, 74px);
     padding-top: clamp(20px, 2.4vw, 30px);
     border-top: 1px solid var(--line);
-    max-width: 68ch;
+    max-width: 38.964em;
     color: var(--fg-3);
     font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
     line-height: 1.6;

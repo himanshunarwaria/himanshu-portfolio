@@ -1,0 +1,21 @@
+The font files in this folder are licensed under the SIL Open Font License, Version 1.1.
+The licence text is at https://openfontlicense.org
+
+They are the unmodified WOFF2 files published by Google Fonts (Latin and Latin Extended
+subsets), downloaded on 24 December 2026. Each file carries the same copyright notice and
+licence address in its own metadata; they are repeated here so they are easy to read.
+
+Outfit
+  Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+  https://fonts.google.com/specimen/Outfit
+
+Playfair Display
+  Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display".
+  https://fonts.google.com/specimen/Playfair+Display
+
+Space Mono
+  Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+  https://fonts.google.com/specimen/Space+Mono
+
+Under the licence these fonts may be used, embedded and redistributed freely, but may not
+be sold on their own, and a modified version may not use a Reserved Font Name.

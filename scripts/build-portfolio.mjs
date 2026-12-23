@@ -4,6 +4,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {currentRole} from './seo-config.mjs';
 import {withAnalytics} from './analytics.mjs';
+import {withFonts} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
 const nlChar=String.fromCharCode(10);
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -354,5 +355,5 @@ if(!html.includes("classList.add('js')"))html=html.replace("<script>if(location.
 // generator re-inserts it rather than trusting it to survive every future edit.
 const gscTag='<meta name="google-site-verification" content="3wGFLzXvGdW01a_-PEOyTsFYZw2MDTctlWeesehEMBs">';
 if(!html.includes('google-site-verification'))html=html.replace('  <title>','  '+gscTag+nlChar+nlChar+'  <title>');
-fs.writeFileSync(file,withAnalytics(html).replace(/[ \t]+$/gm,''));
+fs.writeFileSync(file,withFonts(withAnalytics(html),'index.html').replace(/[ \t]+$/gm,''));
 console.log(`Built the static homepage with ${data.projects.length} projects and ${data.films.length} film selections.`);

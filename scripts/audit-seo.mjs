@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath} from './seo-config.mjs';
 import {runExtraChecks} from './seo-checks.mjs';
 import {analyticsPath} from './analytics.mjs';
+import {thirdPartyFonts} from './site-fonts.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // content/, extra/ and internal/ hold build inputs and notes, not pages. They are not
@@ -40,6 +41,8 @@ const pages=walk(root).map(file=>{
   if(h1s!==1)issue(route,'h1',`Expected one H1, found ${h1s}`);
   const trackers=html.split(analyticsPath).length-1;
   if(trackers!==1)issue(route,'analytics',`Expected one analytics script, found ${trackers}`);
+  if(thirdPartyFonts.test(html))issue(route,'third-party-fonts','Page still loads fonts from Google; run refresh-search-assets.mjs');
+  if(!/\/fonts\.css"/.test(html))issue(route,'fonts-missing','Page does not load the self-hosted font stylesheet');
   if(indexable){
     if(canonicals.length!==1||canonical!==expected)issue(route,'canonical',`Expected ${expected}; found ${canonical||'none'}`);
     if(meta('og:url')!==expected)issue(route,'og-url','Open Graph URL does not match the canonical URL');

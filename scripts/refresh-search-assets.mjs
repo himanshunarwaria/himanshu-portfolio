@@ -5,6 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath,person,website,modified} from './seo-config.mjs';
 import {contextualLinks} from './contextual-links.mjs';
 import {withAnalytics} from './analytics.mjs';
+import {withFonts} from './site-fonts.mjs';
 import {withMotion} from './site-motion.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // content/ holds build inputs (blog prose fragments, JSON), never shipped pages.
@@ -79,7 +80,7 @@ for(const file of walk(root)){
     }
     indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'||serviceRoutes.has(route)?modified:oldMap.get(pathname)});
   }
-  html=withAnalytics(html);
+  html=withFonts(withAnalytics(html),route);
   html=withMotion(html,route);
   if(html!==before){fs.writeFileSync(file,html);changed++;}
 }

@@ -5,6 +5,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,person,website} from './seo-config.mjs';
 import {analyticsTag} from './analytics.mjs';
+import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -44,9 +45,7 @@ ${keywords?`  <meta name="keywords" content="${e(keywords)}">\n`:''}  <meta name
   <meta name="twitter:image" content="${twitterImage||ogImage}">
   <link rel="icon" type="image/png" href="${prefix}images/Icons/fav.png">
   <link rel="apple-touch-icon" href="${prefix}images/Icons/fav.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;family=Outfit:wght@400;500;600&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet">
+${fontLinks(prefix,'blog')}
   <link rel="stylesheet" href="${prefix}styles/blog.css">
   <link rel="stylesheet" href="${prefix}styles/site-footer.css">
   <link rel="stylesheet" href="${prefix}styles/accessibility-baseline.css">

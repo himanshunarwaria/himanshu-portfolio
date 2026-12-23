@@ -39,6 +39,12 @@ Identity and current employment are sourced from `scripts/seo-config.mjs`. Servi
 
 `scripts/analytics.mjs` holds the Vercel Web Analytics tag and `scripts/site-motion.mjs` the motion layer tags. `refresh-search-assets.mjs` adds both to any page that lacks them, so it must run last.
 
+`scripts/site-fonts.mjs` holds the font tags. Outfit, Playfair Display and Space Mono are served from `fonts/` through `styles/fonts.css` (AI-FILM keeps its own two families under `AI-FILM/assets/`), and each page family preloads only the faces its first screen draws. Generators print the tags and `refresh-search-assets.mjs` applies them to hand-maintained pages; `audit-seo.mjs` fails any page that loads Google Fonts again. Three things follow:
+
+- Set text widths in `em` or `rem`, never `ch`. A `ch` width follows whichever font is on screen, so the column changes width while a fallback font shows and the page reflows when the real one arrives.
+- A font weight written in CSS is now the weight that renders, because every weight of Outfit and upright Playfair Display is available. Under Google Fonts a page only had the weights its link requested, and anything else was drawn at the nearest one.
+- Font files are cached for a year. Add a changed font under a new file name and point `fonts.css` at it; do not overwrite a file in place.
+
 Run in this order after editing source content:
 
 ```powershell
@@ -56,6 +62,6 @@ Headless Chrome checks at 390px, 820px and 1440px cover: the hero sequence at ea
 
 `validate-portfolio.ps1` changed with the design. It still forbids canvas and still requires the film player to load only after a play action. It no longer forbids all homepage video: it caps each silent preview at 400 KB and the set at 1 MB. The old `class="cursor"` test is replaced by a check that no stylesheet hides the system cursor. It adds a 2 MB ceiling for media loaded on demand and checks that every page outside AI-FILM carries the motion layer. The 3 MB budget for files referenced in markup is unchanged.
 
-Current figures: 2.92 MB referenced in markup (251 KB of it not lazy) and 1.76 MB loadable on demand. These are file sizes, not a measured first-load transfer or a field performance score.
+Current figures: 2.99 MB referenced in markup (328 KB of it not lazy) and 1.76 MB loadable on demand. These are file sizes, not a measured first-load transfer or a field performance score. The 2.99 MB includes 77 KB of fonts that the page always downloaded but that were not counted while they came from Google, so the 3 MB check in `validate-portfolio.ps1` now passes with about 10 KB to spare.
 
 Not verified: physical-device Safari and Android, real touch dragging, field Core Web Vitals, and cross-page transitions in browsers other than Chrome (they fall back to ordinary navigation where unsupported). Web3Forms blocks automated clients, so real delivery has to be tested by hand from a normal browser. Search metadata, canonical URLs, schema and crawlable content are preserved; search or AI placement is not guaranteed.

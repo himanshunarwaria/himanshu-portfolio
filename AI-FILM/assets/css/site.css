@@ -150,8 +150,8 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 .band--dark + .band--dark{ padding-top: 0; }
 
 /* section head ------------------------------------------------------------ */
-.sec-head{ max-width: 62ch; }
-.sec-head--wide{ max-width: 78ch; }
+.sec-head{ max-width: 35.526em; }
+.sec-head--wide{ max-width: 44.694em; }
 
 /* Case-study head: title and standfirst side by side, so a long section title
    uses the width of a wide screen instead of stacking in a narrow column. */
@@ -164,7 +164,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
     align-items: end;
   }
   .sec-head--split .sec-index{ grid-column: 1 / -1; }
-  .sec-head--split .sec-title{ max-width: 17ch; }
+  .sec-head--split .sec-title{ max-width: 10.625em; }
   .sec-head--split .sec-lede{ margin-top: 0; padding-bottom: .35em; }
 }
 
@@ -190,7 +190,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   font-size: var(--t-lede);
   line-height: 1.55;
   color: var(--fg-2);
-  max-width: 56ch;
+  max-width: 32.088em;
 }
 .on-light .sec-lede{ color: var(--fg-d2); }
 
@@ -326,7 +326,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   font-weight: 800;
   line-height: 0.99;
   letter-spacing: -0.038em;
-  max-width: 20ch;
+  max-width: 12.5em;
 }
 .hero h1 span{ display: block; text-wrap: balance; }
 .hero__lede{
@@ -334,7 +334,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   font-size: var(--t-lede);
   line-height: 1.55;
   color: var(--fg-2);
-  max-width: 54ch;
+  max-width: 30.942em;
 }
 .hero__lede strong{ color: var(--fg); font-weight: 600; }
 .hero__role{margin:0 0 1.25rem;color:var(--fg-2);font-size:.8rem;line-height:1.65}
@@ -538,7 +538,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   color: var(--fg-2);
   font-size: clamp(0.875rem, 0.98vw, 0.9688rem);
   line-height: 1.58;
-  max-width: 52ch;
+  max-width: 29.796em;
 }
 
 .work-foot{
@@ -550,7 +550,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 /* the only outbound link in the work section: the AI-clips sub-page */
 .work-foot p a{ color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .work-foot p a:hover{ text-decoration-thickness: 2px; }
-.work-foot p{ color: var(--fg-3); max-width: 62ch; }
+.work-foot p{ color: var(--fg-3); max-width: 37.2em; }
 
 /* ---------- 10b  CAMPAIGN (vertical films) --------------------------------
    A real client campaign, so it gets the case-study treatment: a short
@@ -652,7 +652,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   margin-top: clamp(26px, 3vw, 38px);
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
 }
-.clips-foot p{ color: var(--fg-3); max-width: 62ch; }
+.clips-foot p{ color: var(--fg-3); max-width: 37.2em; }
 
 /* ---------- 11  CAPABILITIES --------------------------------------------- */
 .cap-list{
@@ -672,7 +672,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 }
 .cap__n{ color: var(--accent); font-family: var(--mono); font-size: var(--t-mono); letter-spacing: .14em; padding-top: 5px; }
 .cap__t{ font-size: clamp(1rem, 1.22vw, 1.16rem); font-weight: 700; letter-spacing: -0.022em; }
-.cap__d{ grid-column: 2; color: var(--fg-2); font-size: clamp(0.85rem, 0.95vw, 0.9375rem); line-height: 1.55; max-width: 46ch; }
+.cap__d{ grid-column: 2; color: var(--fg-2); font-size: clamp(0.85rem, 0.95vw, 0.9375rem); line-height: 1.55; max-width: 26.358em; }
 
 /* ---------- 12  ADVANTAGE (light band) ----------------------------------- */
 .adv-grid{
@@ -689,7 +689,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   color: #0E6B3C; letter-spacing: -0.02em;
 }
 .adv__t{ margin-top: 14px; font-size: clamp(1.06rem, 1.4vw, 1.32rem); font-weight: 800; letter-spacing: -0.026em; }
-.adv__d{ margin-top: 11px; color: var(--fg-d2); max-width: 44ch; }
+.adv__d{ margin-top: 11px; color: var(--fg-d2); max-width: 25.212em; }
 .adv__ref{
   margin-top: 14px; display: inline-flex; align-items: center; gap: 8px;
   color: var(--fg-d3); border-bottom: 1px solid var(--line-d); padding-bottom: 4px;
@@ -701,7 +701,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   padding-top: 24px;
   border-top: 1px solid var(--line-d);
   color: var(--fg-d2);
-  max-width: 68ch;
+  max-width: 38.964em;
   font-size: var(--t-lede);
   line-height: 1.55;
 }
@@ -717,11 +717,11 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   transition: background-color 200ms ease;
 }
 @media (min-width: 780px){
-  .step{ grid-template-columns: 72px minmax(0, 27ch) 1fr; gap: 0 clamp(20px, 3vw, 48px); align-items: start; }
+  .step{ grid-template-columns: 72px minmax(0, 15.471em) 1fr; gap: 0 clamp(20px, 3vw, 48px); align-items: start; }
 }
 .step__n{ font-family: var(--mono); font-size: var(--t-mono); letter-spacing: .16em; color: var(--accent); padding-top: 6px; }
 .step__t{ font-size: clamp(1.02rem, 1.25vw, 1.2rem); font-weight: 700; letter-spacing: -0.024em; }
-.step__d{ color: var(--fg-2); font-size: clamp(0.875rem, 0.98vw, 0.9688rem); line-height: 1.58; max-width: 52ch; }
+.step__d{ color: var(--fg-2); font-size: clamp(0.875rem, 0.98vw, 0.9688rem); line-height: 1.58; max-width: 29.796em; }
 
 /* ---------- 14  ABOUT ---------------------------------------------------- */
 .about-grid{
@@ -757,10 +757,10 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   letter-spacing: -0.028em;
   border-left: 3px solid var(--accent-deep);
   padding-left: clamp(16px, 1.8vw, 24px);
-  max-width: 40ch;
+  max-width: 23em;
 }
 .about-body p + p{ margin-top: 1.05em; }
-.about-copy{ margin-top: clamp(24px, 2.8vw, 34px); color: var(--fg-d2); max-width: 58ch; }
+.about-copy{ margin-top: clamp(24px, 2.8vw, 34px); color: var(--fg-d2); max-width: 33.234em; }
 .about-copy strong{ color: var(--fg-d); font-weight: 600; }
 .about-meta{
   margin-top: clamp(28px, 3.2vw, 40px);
@@ -778,9 +778,9 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   font-size: clamp(2rem, 5vw, 4.1rem);
   letter-spacing: -0.038em;
   line-height: 1.0;
-  max-width: 17ch;
+  max-width: 10.625em;
 }
-.contact__lede{ margin-top: clamp(20px, 2.4vw, 30px); font-size: var(--t-lede); color: var(--fg-2); max-width: 52ch; line-height: 1.55; }
+.contact__lede{ margin-top: clamp(20px, 2.4vw, 30px); font-size: var(--t-lede); color: var(--fg-2); max-width: 29.796em; line-height: 1.55; }
 .contact .btn-row{ margin-top: clamp(28px, 3.2vw, 40px); }
 .contact__brief{
   margin-top: clamp(40px, 5vw, 70px);
@@ -843,7 +843,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 .lightbox__meta{ min-width: 0; }
 .lightbox__tags{ color: var(--fg-3); }
 .lightbox__title{ margin-top: 7px; font-size: clamp(1.1rem, 1.6vw, 1.45rem); font-weight: 700; letter-spacing: -0.026em; }
-.lightbox__note{ margin-top: 7px; color: var(--fg-2); font-size: 0.875rem; max-width: 58ch; line-height: 1.55; }
+.lightbox__note{ margin-top: 7px; color: var(--fg-2); font-size: 0.875rem; max-width: 33.234em; line-height: 1.55; }
 .lightbox__nav{ display: flex; align-items: center; gap: 10px; flex: none; }
 .lb-btn{
   width: 46px; height: 46px; display: grid; place-items: center;
