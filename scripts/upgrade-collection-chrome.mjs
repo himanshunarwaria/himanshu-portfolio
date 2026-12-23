@@ -42,7 +42,10 @@ function draftHref(brand,kind){
 }
 
 let updated=0,skipped=0;
-const changes={footer:0,drafts:0,lazy:0,filler:0};
+const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0};
+// How many leading images load immediately. Four covers the first row of a gallery on a
+// phone and most of it on a desktop without pulling the whole page forward.
+const eagerImages=4;
 
 for(const {file,prefix,kind} of files){
   const full=path.join(root,file);
@@ -84,8 +87,38 @@ for(const {file,prefix,kind} of files){
     changes.filler++;
   }
 
+  // 5. Reveal timing. The stagger used each tile's index in the observer batch, and the first
+  //    batch holds every tile on the page. On a 200-tile gallery the tiles at the top of the
+  //    later columns waited up to 14 seconds to appear, so the first screen looked half empty.
+  //    Stagger only the tiles that are actually entering, and cap it at a third of a second.
+  const slowReveal="entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);io.unobserve(e.target)}})";
+  const fastReveal="let n=0;entries.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),Math.min(n++,5)*60);io.unobserve(e.target)}})";
+  if(html.includes(slowReveal)){html=html.split(slowReveal).join(fastReveal);changes.reveal++;}
+
+  // 6. The cursor ring was parked at the top-left corner of the page until the pointer first
+  //    moved. Start it off-screen instead.
+  const parkedCursor='let cx=0,cy=0,tx=0,ty=0;';
+  if(html.includes(parkedCursor)){html=html.split(parkedCursor).join('let cx=-100,cy=-100,tx=-100,ty=-100;');changes.cursor++;}
+
+  // 7. The first images are the first screen, so they must not wait for lazy loading: that
+  //    delayed the largest paint on every gallery. The lead image is also fetched first.
+  //    loading="eager" is written out so step 3 leaves these alone on the next run.
+  let position=0;
+  html=html.replace(/<img\b[^>]*>/g,tag=>{
+    const index=position++;
+    // A doubled attribute is invalid HTML; an earlier pass appended a second decoding.
+    let next=tag.replace(/(\sdecoding="async")([^>]*?)\sdecoding="async"/,'$1$2');
+    if(index<eagerImages){
+      next=next.replace(/\sloading="[^"]*"/g,'').replace(/\sfetchpriority="[^"]*"/g,'');
+      next=next.replace(/^<img\b/,index===0?'<img loading="eager" fetchpriority="high"':'<img loading="eager"');
+    }
+    if(next!==tag)changes.images++;
+    return next;
+  });
+
   if(html!==before){fs.writeFileSync(full,html);updated++;}else skipped++;
 }
 
 console.log(`Collection chrome: ${updated} pages updated, ${skipped} already current.`);
 console.log(`  shared footer added: ${changes.footer} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
+console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images}`);

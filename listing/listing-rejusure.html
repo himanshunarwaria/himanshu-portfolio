@@ -100,10 +100,10 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 </div>
 <div class="listing-section">
   <div class="listing-row reveal">
-    <div class="listing-img"><img src="../images/listing/rejusure/Picture7.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="504" decoding="async" loading="lazy" decoding="async"></div>
-    <div class="listing-img"><img src="../images/listing/rejusure/Picture8.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="502" decoding="async" loading="lazy" decoding="async"></div>
-    <div class="listing-img"><img src="../images/listing/rejusure/Picture9.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="504" decoding="async" loading="lazy"></div>
-    <div class="listing-img"><img src="../images/listing/rejusure/Picture10.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="498" decoding="async" loading="lazy"></div>
+    <div class="listing-img"><img loading="eager" fetchpriority="high" src="../images/listing/rejusure/Picture7.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="504" decoding="async"></div>
+    <div class="listing-img"><img loading="eager" src="../images/listing/rejusure/Picture8.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="502" decoding="async"></div>
+    <div class="listing-img"><img loading="eager" src="../images/listing/rejusure/Picture9.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="504" decoding="async"></div>
+    <div class="listing-img"><img loading="eager" src="../images/listing/rejusure/Picture10.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="498" decoding="async"></div>
     <div class="listing-img"><img src="../images/listing/rejusure/Picture11.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="498" decoding="async" loading="lazy"></div>
     <div class="listing-img"><img src="../images/listing/rejusure/Picture12.webp" alt="Rejusure Amazon listing design by Himanshu Narwaria" width="497" height="498" decoding="async" loading="lazy"></div>
   </div>
@@ -181,6 +181,6 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
       <a href="#top">Back to top</a>
     </div>
   </footer>
-<script>document.documentElement.classList.add('js-loaded');const cursor=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.listing-img,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>
+<script>document.documentElement.classList.add('js-loaded');const cursor=document.getElementById('cursor');let cx=-100,cy=-100,tx=-100,ty=-100;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.listing-img,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{let n=0;entries.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),Math.min(n++,5)*60);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>
 <script src="../protect.js"></script></body>
 </html>

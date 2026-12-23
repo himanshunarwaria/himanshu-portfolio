@@ -103,10 +103,10 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 </div>
 
 <div class="gallery">
-  <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-1.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="640" decoding="async"></div>
-  <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-2.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="640" decoding="async"></div>
-  <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-3.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="214" decoding="async"></div>
-  <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-4.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="214" decoding="async"></div>
+  <div class="gallery-item reveal"><img loading="eager" fetchpriority="high" src="../images/social-media/odyana/image-1.webp" alt="Odyana social media design by Himanshu Narwaria" width="640" height="640" decoding="async"></div>
+  <div class="gallery-item reveal"><img loading="eager" src="../images/social-media/odyana/image-2.webp" alt="Odyana social media design by Himanshu Narwaria" width="640" height="640" decoding="async"></div>
+  <div class="gallery-item reveal"><img loading="eager" src="../images/social-media/odyana/image-3.webp" alt="Odyana social media design by Himanshu Narwaria" width="640" height="214" decoding="async"></div>
+  <div class="gallery-item reveal"><img loading="eager" src="../images/social-media/odyana/image-4.webp" alt="Odyana social media design by Himanshu Narwaria" width="640" height="214" decoding="async"></div>
   <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-5.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="214" decoding="async"></div>
   <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-6.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="214" decoding="async"></div>
   <div class="gallery-item reveal"><img src="../images/social-media/odyana/image-8.webp" alt="Odyana social media design by Himanshu Narwaria" loading="lazy" width="640" height="256" decoding="async"></div>
@@ -269,6 +269,6 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
       <a href="#top">Back to top</a>
     </div>
   </footer>
-<script>document.documentElement.classList.add('js-loaded');const cursor=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.gallery-item,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*80);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>
+<script>document.documentElement.classList.add('js-loaded');const cursor=document.getElementById('cursor');let cx=-100,cy=-100,tx=-100,ty=-100;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.gallery-item,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{let n=0;entries.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),Math.min(n++,5)*60);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>
 <script src="../protect.js"></script></body>
 </html>
