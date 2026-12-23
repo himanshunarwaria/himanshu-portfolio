@@ -75,7 +75,15 @@ picture{display:contents}
 .cs-open--textonly{grid-template-columns:minmax(0,1fr)}
 .cs-open--textonly .cs-summary{max-width:34.112em}
 .cs-open-figure{min-width:0;display:flex;justify-content:flex-start}
-.cs-open-figure img{width:auto;max-height:min(64vh,34rem);border:1px solid var(--line)}
+
+/* Capped artwork reserves its space before it loads. With width:auto a browser knows neither
+   side until the file arrives, so each image was a 2px line and the page grew by up to 1,900px
+   as they came in. The width is worked out from the height cap (--cap), the image's own shape
+   (--ar) and its size (--nat), which the generator writes on the tag. 2px is the border. */
+.cs-open-figure img{--cap:min(64vh,34rem)}
+.cs-figure img{--cap:34rem}
+.cs-split .cs-figure img,.cs-screens .cs-figure img{--cap:32rem}
+.cs-open-figure img,.cs-figure img{width:min(100%,var(--nat),calc((var(--cap) - 2px)*var(--ar) + 2px));border:1px solid var(--line)}
 
 /* ---------- Compact verified facts ---------- */
 .cs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1.25rem 2rem;padding-block:1.4rem;border-block:1px solid var(--rule);margin:0}
@@ -93,13 +101,11 @@ picture{display:contents}
 
 /* Artwork + the reason for it, side by side */
 .cs-figure{margin:0}
-.cs-figure img{width:auto;max-height:34rem;border:1px solid var(--line)}
 .cs-figure figcaption,.cs-note{max-width:var(--measure);margin-top:1rem;color:var(--ink-soft);font-size:.95rem;line-height:1.7}
 .cs-figure figcaption b,.cs-note b{color:var(--ink);font-weight:500}
 
 .cs-split{display:grid;grid-template-columns:minmax(0,26rem) minmax(0,25rem);justify-content:start;gap:clamp(1.75rem,3.5vw,3.5rem);align-items:start}
 .cs-split--reverse{grid-template-columns:minmax(0,25rem) minmax(0,26rem)}
-.cs-split .cs-figure img{max-height:32rem}
 .cs-split--reverse>.cs-figure{order:2}
 .cs-split--reverse>.cs-aside{order:1}
 .cs-aside h3{font-family:var(--display);font-weight:400;font-size:1.3rem;line-height:1.25;letter-spacing:-.015em}
@@ -123,7 +129,6 @@ picture{display:contents}
 
 /* Website screens */
 .cs-screens{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,15rem);gap:clamp(1.25rem,2.5vw,2rem);align-items:start}
-.cs-screens .cs-figure img{width:auto;max-height:32rem}
 .cs-screens--wide{grid-template-columns:minmax(0,1fr)}
 
 /* Simulated applications are labelled so they cannot be mistaken for photographs */
@@ -163,8 +168,8 @@ picture{display:contents}
   .cs-open{grid-template-columns:minmax(0,1fr);gap:1.75rem}
   .cs-open-figure{order:-1}
   .cs-split,.cs-split--reverse{grid-template-columns:minmax(0,1fr)}
-  .cs-split .cs-figure img,.cs-figure img{max-height:none;width:100%}
-  .cs-open-figure img{max-height:none;width:100%}
+  .cs-figure img,.cs-open-figure img{width:100%}
+  .cs-screens .cs-figure img{width:min(100%,var(--nat),calc((var(--cap) - 2px)*var(--ar) + 2px))}
   .cs-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cs-strip{grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
   .cs-split--reverse>.cs-figure,.cs-split--reverse>.cs-aside{order:0}

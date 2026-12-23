@@ -25,7 +25,7 @@ function img(src,alt,{eager=false,sizes=''}={}){
   const d=dims[src];
   if(!d)throw Error('No recorded dimensions for '+src+' — add the image to a page that declares them.');
   if(!fs.existsSync(path.join(root,decodeURIComponent(src))))throw Error('Missing artwork: '+src);
-  const tag=`<img src="${e(src)}" alt="${e(alt)}" width="${d.w}" height="${d.h}" style="--nat:${d.w}px"${sizes?` sizes="${sizes}"`:''} ${eager?'fetchpriority="high" decoding="async"':'loading="lazy" decoding="async"'}>`;
+  const tag=`<img src="${e(src)}" alt="${e(alt)}" width="${d.w}" height="${d.h}" style="--nat:${d.w}px;--ar:${+(d.w/d.h).toFixed(5)}"${sizes?` sizes="${sizes}"`:''} ${eager?'fetchpriority="high" decoding="async"':'loading="lazy" decoding="async"'}>`;
   // A same-crop WebP sibling, where one exists, is offered first; the original is the fallback.
   const webp=src.endsWith('.png')?src.slice(0,-4)+'.webp':'';
   return webp&&fs.existsSync(path.join(root,decodeURIComponent(webp)))
