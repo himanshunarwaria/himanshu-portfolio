@@ -25,7 +25,11 @@ function Resolve-LocalPath {
 }
 
 # Global local-link, anchor, duplicate-ID, and target-blank checks.
-$htmlFiles = Get-ChildItem -Path $root -Filter "*.html" -Recurse
+# content/ holds article fragments that build-blog.mjs assembles into blog/, so their relative
+# links resolve from blog/ and not from where the fragment sits. artifacts/, extra/ and
+# internal/ are local working folders. None of them is deployed, so none is a page.
+$notPages = '^\\(content|artifacts|extra|internal|node_modules|\.git)\\'
+$htmlFiles = Get-ChildItem -Path $root -Filter "*.html" -Recurse | Where-Object { $_.FullName.Substring($root.Length) -notmatch $notPages }
 foreach ($file in $htmlFiles) {
     $raw = [System.IO.File]::ReadAllText($file.FullName, [System.Text.Encoding]::UTF8)
     $content = [regex]::Replace($raw, '<!--.*?-->', '', [System.Text.RegularExpressions.RegexOptions]::Singleline)
@@ -97,8 +101,12 @@ if (Test-Path -LiteralPath $dataPath) {
             Add-Check ($project.video.width -gt 0 -and $project.video.height -gt 0) "$label film has no aspect ratio."
             Add-Check (Test-Path -LiteralPath (Resolve-LocalPath -SourceFile $sourceFile -Link $project.video.src) -PathType Leaf) "$label film is missing: $($project.video.src)"
         }
+    }
+    # Only projects are filtered by category. Films have their own homepage section, so a
+    # film's categories are descriptive and are not held to the filter list.
+    foreach ($project in $projects) {
         foreach ($category in $project.categories) {
-            Add-Check ($catalog.categories.id -contains $category) "$label has an unknown category: $category"
+            Add-Check ($catalog.categories.id -contains $category) "$($project.title) has an unknown category: $category"
         }
     }
 }
@@ -138,7 +146,10 @@ Add-Check ($css -match ':focus-visible') 'Visible focus styling is missing.'
 
 # Transfer-size budgets for files directly referenced by the homepage.
 $referenced = New-Object System.Collections.Generic.HashSet[string]
-foreach ($tag in [regex]::Matches($homeContent, '<(?:img|script|link)\b[^>]*>')) {
+# Inside <picture> the browser downloads the first matching <source>, not the <img> fallback.
+# Counting the fallback charged the page for PNGs that are never fetched.
+$budgetContent = [regex]::Replace($homeContent, '<picture>\s*<source\b[^>]*\bsrcset="([^" ,]+)[^"]*"[^>]*>\s*<img\b[^>]*>\s*</picture>', '<img src="$1">')
+foreach ($tag in [regex]::Matches($budgetContent, '<(?:img|script|link)\b[^>]*>')) {
     $match = [regex]::Match($tag.Value, '(?:href|src)="([^"]+)"')
     if (-not $match.Success) { continue }
     $link = $match.Groups[1].Value

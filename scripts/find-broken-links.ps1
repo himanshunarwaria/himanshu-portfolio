@@ -10,7 +10,9 @@
 Add-Type -AssemblyName System.Web
 
 $baseDir = Split-Path -Parent $PSScriptRoot
-$files = Get-ChildItem -Path $baseDir -Filter "*.html" -Recurse
+# Build inputs and local working folders are not pages (see validate-portfolio.ps1).
+$notPages = '^\\(content|artifacts|extra|internal|node_modules|\.git)\\'
+$files = Get-ChildItem -Path $baseDir -Filter "*.html" -Recurse | Where-Object { $_.FullName.Substring($baseDir.Length) -notmatch $notPages }
 
 $brokenLinks = @()
 
@@ -23,7 +25,7 @@ foreach ($file in $files) {
     foreach ($m in $matches) {
         $link = $m.Groups[1].Value
 
-        if ($link -match "^https?://" -or $link -match "^mailto:" -or $link -match "^tel:" -or $link.Trim() -eq "" -or $link.StartsWith("#") -or $link.StartsWith("data:") -or $link -match "^/\#") {
+        if ($link -match "^https?://" -or $link -match "^mailto:" -or $link -match "^tel:" -or $link.Trim() -eq "" -or $link.StartsWith("#") -or $link.StartsWith("data:") -or $link -match "^/\#" -or $link.StartsWith("/_vercel/")) {
             continue
         }
 
