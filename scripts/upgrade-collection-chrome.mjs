@@ -1,7 +1,8 @@
 // The brand collection pages (social-media/, listing/, meta-ads/, ads.html, banners.html)
 // are the destination of most primary actions on the site, but each shipped with a two-link
 // footer and no route to the rest of the site or to an enquiry. This gives them the shared
-// footer and turns their blank mailto links into a prepared draft.
+// header and footer, turns their blank mailto links into a prepared draft, and carries the
+// fixes that have to be made on every one of them (steps 3 to 11 below).
 // Idempotent: safe to re-run after editing any of those pages.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -41,8 +42,49 @@ function draftHref(brand,kind){
   return `mailto:himanshunarwaria@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
+// The header every other page family carries (see .cs-header, .cat-header, .blog-header),
+// styled for these pages by styles/collection-chrome.css.
+const escapeHtml=value=>String(value).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function siteHeader(prefix){
+  const home=prefix||'./';
+  return `<header class="collection-header">
+  <div class="collection-header-inner">
+    <a class="collection-brand" href="${home}" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+    <nav class="collection-nav" aria-label="Primary navigation">
+      <a href="${home}#work" aria-current="true">Work</a>
+      <a href="${prefix}services.html">Services</a>
+      <a href="${prefix}blog/">Blog</a>
+      <a href="${prefix}about.html">About</a>
+      <a class="collection-nav-cta" href="${home}#contact">Start a project</a>
+    </nav>
+  </div>
+</header>`;
+}
+// Which collection a brand page belongs to, by the page its old "back" link pointed at.
+// The names are the ones the category pages use for themselves.
+const collections={
+  'social-media.html':{file:'social-media.html',label:'Social Media'},
+  'listings.html':{file:'listings.html',label:'Listing'},
+  'meta-ads.html':{file:'meta-ads.html',label:'Ads'}
+};
+function breadcrumb(prefix,collection,current){
+  const home=prefix||'./';
+  const steps=[`<a href="${home}">Home</a>`,`<a href="${home}#work">Work</a>`];
+  if(collection)steps.push(`<a href="${prefix}${collection.file}">${collection.label}</a>`);
+  steps.push(`<span aria-current="page">${escapeHtml(current)}</span>`);
+  return `<nav class="collection-crumbs" aria-label="Breadcrumb">${steps.join('<span aria-hidden="true">/</span>')}</nav>`;
+}
+// The opening block's padding, before and after the header moved into the page flow.
+const openingPadding=[
+  ['.hero{padding:10rem 3rem 4rem;','.hero{padding:1.75rem 3rem 4rem;'],
+  ['.hero{padding:8rem 1.5rem 3rem}','.hero{padding:1.25rem 1.5rem 3rem}'],
+  ['.page-header{padding:8rem 3rem 4rem;','.page-header{padding:1.75rem 3rem 4rem;'],
+  ['.page-header{padding:8rem 1.5rem 3rem}','.page-header{padding:1.25rem 1.5rem 3rem}']
+];
+const smallLabel=/((?:\.hero \.label|\.page-header \.label|\.meta-item \.ml|\.stat-pill \.lbl|\.view-btn|\.tag|\.project-card \.card-img \.badge)\{[^}]*?font-size:)\.[56]\d*rem/g;
+
 let updated=0,skipped=0;
-const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0};
+const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0,header:0,labels:0,badge:0};
 // How many leading images load immediately. Four covers the first row of a gallery on a
 // phone and most of it on a desktop without pulling the whole page forward.
 const eagerImages=4;
@@ -123,9 +165,50 @@ for(const {file,prefix,kind} of files){
   const chMeasure=';max-width:55ch;';
   if(html.includes(chMeasure)){html=html.split(chMeasure).join(';max-width:36.135em;');changes.measure++;}
 
+  // 9. Site header. These pages had a wordmark and a "back" link and nothing else: a visitor
+  //    who landed on one could reach services, the blog, the about page or an enquiry only
+  //    from the footer. They now carry the header the other page families use, and the way
+  //    back to the collection becomes a breadcrumb at the top of the page's opening block.
+  //    The header is in the page flow (sticky), so the opening block no longer needs the
+  //    10rem of padding that cleared the old fixed bar.
+  const oldNav=html.match(/<nav>\s*<a href="[^"]*" class="logo">[^<]*<\/a>\s*<a href="([^"]*)" class="back-link">(?:<svg[\s\S]*?<\/svg>)?\s*[^<]*<\/a>\s*<\/nav>/);
+  if(oldNav&&!html.includes('class="collection-header"')){
+    const collection=collections[oldNav[1].split('/').pop()];
+    html=html.replace(oldNav[0],()=>siteHeader(prefix));
+    const opening=html.match(/<div class="(?:hero|page-header)">/);
+    if(!opening)throw Error(file+': no opening block to hold the breadcrumb');
+    html=html.replace(opening[0],()=>opening[0]+'\n  '+breadcrumb(prefix,collection,brand));
+    const sheet=`<link rel="stylesheet" href="${prefix}styles/collection-chrome.css">`;
+    const baseline=`<link rel="stylesheet" href="${prefix}styles/accessibility-baseline.css">`;
+    html=html.includes(baseline)?html.replace(baseline,()=>baseline+'\n'+sheet):html.replace('</head>',()=>sheet+'\n</head>');
+    html=html.replace(/<style>([\s\S]*?)<\/style>/,(all,css)=>{
+      // Rules for the old bar. They are written against the bare nav element, so left in
+      // place they would also catch the new header's nav and the breadcrumb.
+      let next=css.replace(/(?<=[{}])\s*nav(?:\s+\.(?:logo|back-link)[^{]*)?\{[^{}]*\}/g,'');
+      for(const [from,to] of openingPadding){
+        if(next.includes(from))next=next.split(from).join(to);
+      }
+      if(/[{}]\s*nav[\s{]/.test(next)||!openingPadding.some(([,to])=>next.includes(to)))
+        throw Error(file+': the old navigation styles were not fully replaced');
+      return '<style>'+next+'</style>';
+    });
+    changes.header++;
+  }
+
+  // 10. Labels. The small uppercase labels were set between 8.8px and 10.4px, which is below
+  //     what most people can read comfortably on a phone. They are now 11.2px.
+  const labelled=html.replace(smallLabel,'$1.7rem');
+  if(labelled!==html){html=labelled;changes.labels++;}
+
+  // 11. The badge on the brand case-study cards is white text on a 40% black pill, over a
+  //     gradient that is pale on some cards: 2.5:1 there, where 4.5:1 is the minimum.
+  const paleBadge='color:rgba(255,255,255,.85);background:rgba(0,0,0,.4);';
+  if(html.includes(paleBadge)){html=html.split(paleBadge).join('color:#fff;background:rgba(0,0,0,.68);');changes.badge++;}
+
   if(html!==before){fs.writeFileSync(full,html);updated++;}else skipped++;
 }
 
 console.log(`Collection chrome: ${updated} pages updated, ${skipped} already current.`);
 console.log(`  shared footer added: ${changes.footer} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
 console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images} · intro widths fixed: ${changes.measure}`);
+console.log(`  site header added: ${changes.header} · small labels enlarged: ${changes.labels} · badge contrast fixed: ${changes.badge}`);
