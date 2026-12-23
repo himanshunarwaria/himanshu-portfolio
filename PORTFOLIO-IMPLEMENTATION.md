@@ -1,53 +1,61 @@
-# Editorial portfolio
+# Kinetic portfolio
 
-Updated 7 September 2026.
+Updated 24 December 2026. Replaces the September 2026 editorial homepage; the content model, routes, palette and typefaces are unchanged.
 
 ## Diagnosis and result
 
-The previous homepage gave its oversized hero and four website projects most of the attention. Social, advertising, and product-listing work lived in separate sections, films were several clicks away, and the service directories repeated similar introductions. The decorative portrait treatment competed with the work.
+The editorial homepage was accurate and quiet, and read as a static document: still screenshots, text-led sections, no movement except hover states. For someone whose work is websites, brand creative and film, the page did not show any of the three in motion.
 
-The homepage now follows one sequence: introduction, selected work, films, four services, personal background and credits, a small notebook section, then contact. The real portrait, off-white and lime palette, and existing typography remain. The verified **Co-founder at Xavik Labs** role links to the team page; earlier brand work remains clearly historical.
+The homepage now demonstrates the work instead of describing it. The sequence is: hero, work ribbon, four website scenes, brand creative rail, films, services, how a project runs, about, notebook, contact. The off-white, ink and lime palette, Outfit / Playfair Display / Space Mono, the real portraits and every existing claim are kept. No price, availability, turnaround or outcome was added.
 
-## Content and interactions
+## What moves, and why
 
-- Seven initial projects, expandable to twelve. After All, work follows Websites → Social Media → E-commerce → Visual Experiments → Ads across filters, project order, collection links, and footer navigation. Social design and advertising are separate categories; client campaign films remain in Ads and self-initiated scene studies in Visual Experiments. The first matching project is featured; remaining projects form a responsive grid.
-- Website cards show real secondary screens with pointer, keyboard, and explicit touch controls. Case studies and live websites have separate labelled links.
-- Selected Work uses open captions and larger website screenshots instead of an enclosing featured card. Design previews pair two real pieces from the project gallery. The underlined filters show counts, use a three-column layout on phones, and provide a direct link to the complete collection for the active category. Website preview controls sit below the image so they do not cover the work.
-- Design galleries display uncropped artwork. Films open a native modal player with controls and their original aspect ratios. Escape closes the modal, focus returns to its trigger, and closing releases the media immediately.
-- Three existing films appear on the homepage. Posters load first; video files are requested only after a play action. Scene studies are labelled separately from client work. The film and clips collections retain their existing URLs and order.
-- Filter, scroll, and project focus are restored when returning from a case study. Existing homepage fragment links remain usable.
-- Four service groups retain links to all six service pages and representative work. All former “View All Work” links in the four website case studies now accurately read “View all websites.”
-- Contact sends the brief to the inbox through Web3Forms (`content/contact-form.json` holds the public access key) and keeps local draft storage. With no key, it opens an email draft instead. Project-type buttons populate the enquiry, and Copy email confirms success or selects the address as a fallback. A sent message appears only after Web3Forms confirms it; every failure keeps the text and offers an email link.
-- Interaction timings use 180ms feedback, 240ms changes, and 420ms entrances, with at most 70ms hero staggering. Reduced motion disables animations. Static HTML remains useful if JavaScript is unavailable.
+- **Hero stage.** A 14-second sequence replays NAFUME from brief to wireframe, design, code and the live storefront, then holds and rewinds. It can be paused, scrubbed by pointer or keyboard (it is a `role="slider"`; arrow keys pause it), or jumped to a stage. The brief lines come from the NAFUME case study. The wireframe and code are a reconstruction and the caption says so; the last frame is a capture of the real site.
+- **Work ribbon.** Sixteen pieces of real work drift under the hero, speed up with scrolling, pause on hover and can be dragged. It is decorative (`aria-hidden`); every piece is reachable from the sections below.
+- **Website scenes.** The four live sites are full-width scenes in each site's own palette. A tall capture of the real site scrolls inside a browser frame as the page scrolls. On screens at least 961px wide and 620px tall the scenes stack as a sticky deck. This replaces the old secondary-screen controls.
+- **Brand creative rail.** Social Media, Listing and Ads share one horizontal rail with filters, arrow buttons, mouse drag with momentum, and native touch scrolling. Websites are no longer a filter because they have the scenes; `?work=websites` scrolls to them.
+- **Films.** The section opens like a curtain. Each poster plays a short silent loop while it is on screen. The full film still loads only after a play action, in the same native dialog as before.
+- **About and contact.** The portrait changes with pointer position or taps, the paragraph comes into focus as it is read, the four figures count up once, and past brands run as a marquee. Contact opens with the chess portrait and "Your move."
+- **Everywhere.** Headings rise word by word, blocks rise in as they are reached, a lime rule in the header shows reading progress, and a small label follows the pointer over things that open, play or drag. The system cursor is never hidden.
+- **Other pages.** `scripts/site-motion.mjs` adds the same layer to every page outside AI-FILM: cross-page transitions, automatic reveals for blocks below the fold, and a reading-progress rule on long pages.
+
+## Rules the motion follows
+
+- Every animated property has a CSS default equal to the finished state. Without JavaScript the page is complete and static. If `motion.js` fails to load, a failsafe shows everything after 2.5 seconds.
+- `prefers-reduced-motion: reduce` turns the layer off: no sequence, no previews, no marquees, no reveals. The hero keeps its stage buttons so each frame can still be viewed.
+- Save-Data or a 2G connection keeps the motion and skips extra media (film previews, the hero's tall capture, the portrait frames).
+- Only `transform`, `opacity` and `clip-path` are animated. One `requestAnimationFrame` loop runs, and only while something on screen needs it. There is no animation library, canvas or WebGL.
+- Existing behaviour is kept: filter, scroll and focus restore when returning from a case study; the dialog closes on Escape, returns focus and releases media; the contact form, saved draft, project-type buttons and Copy email work as before.
 
 ## Source files and regeneration
 
-`content/portfolio.json` contains category order and collection routes, project membership, curated flags, case-study/live URLs, artwork dimensions and descriptions, secondary screens, galleries, and films. The builder groups projects by their earliest matching category, preserving their relative order within each category. Filters and primary collection/footer links share this category source. Only use verified assets and project claims when extending it.
+`content/portfolio.json` remains the source for categories, projects, galleries and films. `content/case-studies.json` supplies each website scene's role and build line. Only use verified assets and project claims when extending either.
 
-`scripts/build-portfolio.mjs` generates the homepage body, preserving the existing head metadata and shared navigation. `content/contact-form.template` is the form source. `styles/portfolio.css` controls the homepage; `scripts/portfolio.js` provides work/media enhancements. The retained `scripts/project-worlds.js` handles navigation and the existing enquiry workflow.
+`scripts/build-portfolio.mjs` generates the homepage body, preserving the head metadata and shared navigation. `styles/portfolio.css` and `scripts/portfolio.js` are the homepage's own layout and behaviour. `styles/motion.css` and `scripts/motion.js` are the shared layer used by every page (`window.HNMotion`). `scripts/project-worlds.js` still handles navigation and the enquiry workflow.
+
+`scripts/build-motion-media.mjs` makes the derived media with ffmpeg: three silent preview loops in `AI-FILM/assets/previews/`, ribbon tiles in `images/ribbon/`, portrait frames in `images/hero/faces/`, the two resting portraits, and the cropped tops in `images/web/scroll/`. It writes sizes to `content/motion-media.json`, which the generator reads. The four tall captures in `images/web/scroll/` (`<site>.webp` and `<site>-720.webp`) are screenshots of the live sites taken by hand; re-capture them when a site changes.
 
 Identity and current employment are sourced from `scripts/seo-config.mjs`. Service content remains in `content/services.json`. Generated HTML is committed and served directly by Vercel, with no framework or runtime build dependency.
 
-`scripts/analytics.mjs` holds the Vercel Web Analytics tag. Generators print it, `refresh-search-assets.mjs` adds it to hand-maintained pages, and `audit-seo.mjs` reports any page without it.
+`scripts/analytics.mjs` holds the Vercel Web Analytics tag and `scripts/site-motion.mjs` the motion layer tags. `refresh-search-assets.mjs` adds both to any page that lacks them, so it must run last.
 
 Run in this order after editing source content:
 
 ```powershell
+node scripts/build-motion-media.mjs   # only when films, portraits or ribbon sources change
 node scripts/build-portfolio.mjs
 node scripts/build-seo-pages.mjs
 node scripts/refresh-search-assets.mjs
-node scripts/audit-seo.mjs --check --report artifacts/editorial/seo-report.json
+node scripts/audit-seo.mjs --check --report artifacts/kinetic/seo-report.json
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/validate-portfolio.ps1
 ```
 
-The old Project Worlds data and style files are historical assets, no longer loaded by the homepage. Their previous implementation record is retained for context.
-
 ## Verification and limits
 
-Chrome interaction checks cover 390px, 768px, and 1440px layouts: categories, secondary screens, artwork navigation, keyboard focus, Escape, actual film playback, immediate cleanup, menu inertness, enquiry validation, saved drafts, clipboard success/failure, and case-study return state. Additional checks cover a complete static homepage with JavaScript disabled, reduced motion, and Selected Work appearing at the 1280×720 and 1440×800 laptop fold.
+Headless Chrome checks at 390px, 820px and 1440px cover: the hero sequence at each stage, stage buttons and keyboard scrubbing, rail filters, arrows and deep links, silent previews starting and pausing, film and gallery dialogs with Escape and focus return, the mobile menu, a complete page with JavaScript disabled, and a complete static page under reduced motion. Eight inner pages were scrolled end to end to confirm nothing stays hidden.
 
-The local SEO audit covers 76 HTML documents and 71 indexable sitemap URLs. Repository validation checks local routes, anchors, metadata-related structure, image dimensions, the real media catalog, and a conservative 3MB homepage asset budget. The homepage references approximately 2.23MB of local rendering assets, including lazy images; this is not a measured first-load transfer or a field performance score.
+`validate-portfolio.ps1` changed with the design. It still forbids canvas and still requires the film player to load only after a play action. It no longer forbids all homepage video: it caps each silent preview at 400 KB and the set at 1 MB. The old `class="cursor"` test is replaced by a check that no stylesheet hides the system cursor. It adds a 2 MB ceiling for media loaded on demand and checks that every page outside AI-FILM carries the motion layer. The 3 MB budget for files referenced in markup is unchanged.
 
-Screenshots and browser reports are in the ignored `artifacts/editorial/` directory. The browser checks use desktop Chrome viewport emulation; physical-device Safari testing and field Core Web Vitals are outside this verification.
+Current figures: 2.92 MB referenced in markup (251 KB of it not lazy) and 1.76 MB loadable on demand. These are file sizes, not a measured first-load transfer or a field performance score.
 
-No standalone showreel was identified, so individual films keep their own titles. Existing video encodes are reused and may be large, but they never download automatically. Web3Forms blocks automated clients, so real delivery has to be tested by hand from a normal browser. Existing search metadata, canonical URLs, profile/service schema, and crawlable content are preserved; search or AI placement is not guaranteed.
+Not verified: physical-device Safari and Android, real touch dragging, field Core Web Vitals, and cross-page transitions in browsers other than Chrome (they fall back to ordinary navigation where unsupported). Web3Forms blocks automated clients, so real delivery has to be tested by hand from a normal browser. Search metadata, canonical URLs, schema and crawlable content are preserved; search or AI placement is not guaranteed.

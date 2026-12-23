@@ -120,10 +120,39 @@ Add-Check ([regex]::Matches($homeContent, '<h1\b').Count -eq 1) 'Homepage must c
 Add-Check ($homeContent -match 'class="skip-link"') 'Homepage is missing a skip link.'
 Add-Check ($homeContent -notmatch '<canvas\b') 'Homepage must not depend on canvas/WebGL.'
 foreach ($videoTag in [regex]::Matches($homeContent, '<video\b[^>]*>')) {
-    Add-Check ($videoTag.Value -notmatch '\b(?:src|autoplay)\b' -and $videoTag.Value -match 'preload="none"') 'Homepage video must load only after an explicit play action.'
+    Add-Check ($videoTag.Value -notmatch '\b(?:src|autoplay)\b' -and $videoTag.Value -match 'preload="none"') 'The film player must load the full film only after an explicit play action.'
     Add-Check ($videoTag.Value -match '\bcontrols\b' -and $videoTag.Value -match '\bplaysinline\b') 'The film player needs visible controls and inline mobile playback.'
 }
-Add-Check ($homeContent -notmatch 'class="cursor"') 'Homepage still contains a custom cursor.'
+# Silent previews are the one piece of video the homepage plays unprompted. They are added by
+# script (so nothing loads without JavaScript, on Save-Data, or under reduced motion) and each
+# has to stay small enough to be worth it.
+$previewTotal = 0
+$previewSeen = New-Object System.Collections.Generic.HashSet[string]
+foreach ($preview in [regex]::Matches($homeContent, 'data-preview="([^"]+)"')) {
+    if (-not $previewSeen.Add($preview.Groups[1].Value)) { continue } # A film can have a card and a ribbon tile.
+    $previewPath = Join-Path $root ($preview.Groups[1].Value -replace '/', '\')
+    if (Test-Path -LiteralPath $previewPath -PathType Leaf) {
+        $previewSize = (Get-Item -LiteralPath $previewPath).Length
+        $previewTotal += $previewSize
+        Add-Check ($previewSize -le 400KB) "Film preview is over 400 KB: $($preview.Groups[1].Value)"
+    } else {
+        Add-Check $false "Film preview is missing: $($preview.Groups[1].Value)"
+    }
+}
+Add-Check ($previewTotal -le 1MB) 'Film previews together are over 1 MB.'
+# The pointer label follows the system cursor. It must never replace it.
+foreach ($sheet in @('styles\portfolio.css', 'styles\motion.css')) {
+    $sheetText = [System.IO.File]::ReadAllText((Join-Path $root $sheet), [System.Text.Encoding]::UTF8)
+    Add-Check ($sheetText -notmatch 'cursor\s*:\s*none') "$sheet hides the system cursor."
+}
+Add-Check ($homeContent -match 'styles/motion\.css' -and $homeContent -match 'scripts/motion\.js') 'Homepage is missing the shared motion layer.'
+# Every other page gets the layer from refresh-search-assets.mjs. AI-FILM is a separate design.
+foreach ($file in $htmlFiles) {
+    $route = $file.FullName.Substring($root.Length).TrimStart('\') -replace '\\', '/'
+    if ($route -like 'AI-FILM/*') { continue }
+    $pageText = [System.IO.File]::ReadAllText($file.FullName, [System.Text.Encoding]::UTF8)
+    Add-Check ($pageText -match 'styles/motion\.css' -and $pageText -match 'scripts/motion\.js') "$route is missing the shared motion layer. Run scripts/refresh-search-assets.mjs."
+}
 
 foreach ($imageTag in [regex]::Matches($homeContent, '<img\b[^>]*>', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
     if ($imageTag.Value -match '\bid="gallery-image"') { continue } # The dialog reserves its viewport; dimensions are set with the chosen artwork.
@@ -163,6 +192,26 @@ foreach ($path in $referenced) { $assetBytes += (Get-Item $path).Length }
 $totalBytes = $homeBytes + $assetBytes
 Add-Check ($totalBytes -lt 3MB) "Homepage referenced local transfer exceeds 3 MB: $([math]::Round($totalBytes / 1MB, 2)) MB."
 
+# Motion media the budget above cannot see: files a script adds (film previews, the portrait
+# frames, the hero's tall capture) and the larger srcset candidates wide screens pick. None of
+# it loads up front, but it is real transfer, so it gets its own ceiling.
+$motionMedia = New-Object System.Collections.Generic.HashSet[string]
+foreach ($found in [regex]::Matches($homeContent, 'data-(?:preview|stage-long|faces)="([^"]+)"')) {
+    foreach ($link in $found.Groups[1].Value.Split(',')) { if ($link) { [void]$motionMedia.Add($link.Trim()) } }
+}
+foreach ($found in [regex]::Matches($homeContent, '<img\b[^>]*\bsrcset="([^"]+)"[^>]*>')) {
+    $candidates = $found.Groups[1].Value.Split(',') | ForEach-Object { ($_.Trim() -split '\s+')[0] }
+    $srcMatch = [regex]::Match($found.Value, '\bsrc="([^"]+)"')
+    foreach ($candidate in $candidates) { if ($candidate -and $candidate -ne $srcMatch.Groups[1].Value) { [void]$motionMedia.Add($candidate) } }
+}
+$motionBytes = 0
+foreach ($link in $motionMedia) {
+    $motionPath = Resolve-LocalPath -SourceFile (Get-Item $homePath) -Link $link
+    if (Test-Path -LiteralPath $motionPath -PathType Leaf) { $motionBytes += (Get-Item -LiteralPath $motionPath).Length }
+    else { Add-Check $false "Homepage motion media is missing: $link" }
+}
+Add-Check ($motionBytes -lt 2MB) "Homepage on-demand motion media exceeds 2 MB: $([math]::Round($motionBytes / 1MB, 2)) MB."
+
 if (-not $Quiet) {
     Write-Host "Portfolio validation"
     Write-Host "HTML routes: $($htmlFiles.Count)"
@@ -170,6 +219,7 @@ if (-not $Quiet) {
     Write-Host "Homepage HTML: $([math]::Round($homeBytes / 1KB, 1)) KB"
     Write-Host "Homepage referenced local files: $($referenced.Count)"
     Write-Host "Homepage referenced local transfer: $([math]::Round($totalBytes / 1MB, 2)) MB"
+    Write-Host "Homepage on-demand motion media: $([math]::Round($motionBytes / 1MB, 2)) MB in $($motionMedia.Count) files"
 }
 
 if ($warnings.Count -gt 0 -and -not $Quiet) {

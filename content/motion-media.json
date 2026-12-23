@@ -1,0 +1,178 @@
+{
+ "AI-FILM/assets/previews/kavya-pay.mp4": {
+  "width": 432,
+  "height": 768
+ },
+ "AI-FILM/assets/previews/in-the-app.mp4": {
+  "width": 432,
+  "height": 768
+ },
+ "AI-FILM/assets/previews/market-street.mp4": {
+  "width": 768,
+  "height": 432
+ },
+ "images/web/scroll/nafume-top.webp": {
+  "width": 1120,
+  "height": 700
+ },
+ "images/web/scroll/xavik-labs-top.webp": {
+  "width": 1120,
+  "height": 700
+ },
+ "images/web/scroll/padma-shree-travels-top.webp": {
+  "width": 1120,
+  "height": 700
+ },
+ "images/web/scroll/pankhuri-top.webp": {
+  "width": 1120,
+  "height": 700
+ },
+ "images/ribbon/nafume.webp": {
+  "width": 576,
+  "height": 360
+ },
+ "images/ribbon/nomme.webp": {
+  "width": 288,
+  "height": 360
+ },
+ "images/ribbon/kavya-pay.webp": {
+  "width": 202,
+  "height": 360
+ },
+ "images/ribbon/dub.webp": {
+  "width": 270,
+  "height": 360
+ },
+ "images/ribbon/xavik-labs.webp": {
+  "width": 576,
+  "height": 360
+ },
+ "images/ribbon/pista.webp": {
+  "width": 288,
+  "height": 360
+ },
+ "images/ribbon/umai.webp": {
+  "width": 360,
+  "height": 360
+ },
+ "images/ribbon/market-street.webp": {
+  "width": 640,
+  "height": 360
+ },
+ "images/ribbon/tradejini.webp": {
+  "width": 360,
+  "height": 360
+ },
+ "images/ribbon/padma-shree-travels.webp": {
+  "width": 576,
+  "height": 360
+ },
+ "images/ribbon/dr-foot.webp": {
+  "width": 360,
+  "height": 360
+ },
+ "images/ribbon/in-the-app.webp": {
+  "width": 202,
+  "height": 360
+ },
+ "images/ribbon/pankhuri.webp": {
+  "width": 576,
+  "height": 360
+ },
+ "images/ribbon/navodayan.webp": {
+  "width": 360,
+  "height": 360
+ },
+ "images/ribbon/gourmet-baklava.webp": {
+  "width": 270,
+  "height": 360
+ },
+ "images/ribbon/mush.webp": {
+  "width": 544,
+  "height": 360
+ },
+ "images/hero/faces/01.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/02.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/03.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/04.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/05.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/06.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/07.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/08.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/09.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/10.webp": {
+  "width": 560,
+  "height": 700
+ },
+ "images/hero/faces/avatar.webp": {
+  "width": 160,
+  "height": 160
+ },
+ "images/hero/portrait-studio.webp": {
+  "width": 720,
+  "height": 900
+ },
+ "images/hero/portrait-chess.webp": {
+  "width": 720,
+  "height": 900
+ },
+ "images/web/scroll/nafume.webp": {
+  "width": 1120,
+  "height": 3850
+ },
+ "images/web/scroll/nafume-720.webp": {
+  "width": 720,
+  "height": 2476
+ },
+ "images/web/scroll/xavik-labs.webp": {
+  "width": 1120,
+  "height": 3850
+ },
+ "images/web/scroll/xavik-labs-720.webp": {
+  "width": 720,
+  "height": 2476
+ },
+ "images/web/scroll/padma-shree-travels.webp": {
+  "width": 1120,
+  "height": 3850
+ },
+ "images/web/scroll/padma-shree-travels-720.webp": {
+  "width": 720,
+  "height": 2476
+ },
+ "images/web/scroll/pankhuri.webp": {
+  "width": 1120,
+  "height": 3850
+ },
+ "images/web/scroll/pankhuri-720.webp": {
+  "width": 720,
+  "height": 2476
+ }
+}
