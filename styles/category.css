@@ -56,7 +56,7 @@
 .cat-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding-block:1.5rem .25rem;color:var(--ink-soft);font-family:var(--mono);font-size:.68rem;letter-spacing:.04em}
 .cat-breadcrumb a{text-decoration:none}
 .cat-breadcrumb a:hover{text-decoration:underline}
-.cat-breadcrumb [aria-current='page']{color:var(--ink-faint)}
+.cat-breadcrumb [aria-current='page']{color:var(--ink)}
 
 .cat-open{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);align-items:end;gap:1.5rem 3rem;padding-block:clamp(1.25rem,2.5vw,2rem) clamp(1.5rem,3vw,2.25rem)}
 .cat-open h1{font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,1.5rem + 2vw,3.1rem);line-height:1.08;letter-spacing:-.03em}
