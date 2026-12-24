@@ -9,6 +9,8 @@ import {globalFooter} from './site-footer.mjs';
 const nlChar=String.fromCharCode(10);
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/portfolio.json'),'utf8'));
+// Counted before the filter below, so the homepage agrees with the Social Media page.
+const socialBrands=data.projects.filter(project=>project.categories.includes('social')).length;
 // "homepage": false keeps a project on its category page only. The images here already fill
 // the 3 MB homepage budget in scripts/validate-portfolio.ps1.
 data.projects=data.projects.filter(project=>project.homepage!==false);
@@ -67,7 +69,7 @@ const engagements=[
     deliverables:'Feed, carousel and story artwork; campaign and festive sets; one visual system carried across every format.',
     boundaries:'Design and art direction. Not media buying, not community management, not copywriting for captions.',
     inputs:'Photography or a shoot plan, the month’s promotions, and one approver.',
-    proof:[['nomme.html','Nomme'],['pista.html','Pista House'],['navodayan.html','Navodayan Academy'],['social-media.html','13 brands']]
+    proof:[['nomme.html','Nomme'],['pista.html','Pista House'],['navodayan.html','Navodayan Academy'],['social-media.html',`${socialBrands} brands`]]
   },
   {
     title:'Marketplace and campaign assets',
