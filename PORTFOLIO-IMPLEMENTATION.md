@@ -29,7 +29,7 @@ The homepage now demonstrates the work instead of describing it. The sequence is
 
 ## Source files and regeneration
 
-`content/portfolio.json` remains the source for categories, projects, galleries and films. `content/case-studies.json` supplies each website scene's role and build line. Only use verified assets and project claims when extending either.
+`content/portfolio.json` remains the source for categories, projects, galleries and films. A project marked `"homepage": false` appears on its category page but not in the homepage rail. `content/case-studies.json` supplies each website scene's role and build line. Only use verified assets and project claims when extending either.
 
 `scripts/build-portfolio.mjs` generates the homepage body, preserving the head metadata and shared navigation. `styles/portfolio.css` and `scripts/portfolio.js` are the homepage's own layout and behaviour. `styles/motion.css` and `scripts/motion.js` are the shared layer used by every page (`window.HNMotion`). `scripts/project-worlds.js` still handles navigation and the enquiry workflow.
 

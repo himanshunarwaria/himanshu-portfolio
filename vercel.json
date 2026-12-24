@@ -15,6 +15,16 @@
       "source": "/AI-FILM/clips/index.html",
       "destination": "/AI-FILM/clips/",
       "permanent": true
+    },
+    {
+      "source": "/social-media/social-gaj-kesari.html",
+      "destination": "/social-media/social-gaj-kesri.html",
+      "permanent": true
+    },
+    {
+      "source": "/social-media/social-gotravel.html",
+      "destination": "/social-media/social-gotravelab.html",
+      "permanent": true
     }
   ],
   "headers": [

@@ -644,6 +644,66 @@
       "curated": false
     },
     {
+      "id": "hotel-gaj-kesri",
+      "title": "Hotel Gaj Kesri",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a Bikaner hotel: weddings, dining and festival greetings.",
+      "image": {
+        "src": "images/social-media/hotel-gaj-kesri/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Hotel Gaj Kesri destination wedding post by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-gaj-kesri.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "homepage": false
+    },
+    {
+      "id": "gotravelab",
+      "title": "GoTraveLab",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for an Indian travel company: destinations, packages and seasonal posts.",
+      "image": {
+        "src": "images/social-media/gotravelab/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "GoTraveLab weekend getaways post by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-gotravelab.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "homepage": false
+    },
+    {
+      "id": "treehack",
+      "title": "Treehack",
+      "type": "design",
+      "categories": [
+        "social"
+      ],
+      "discipline": "Social media design",
+      "summary": "Social media for a digital marketing agency: services, tips and festival greetings.",
+      "image": {
+        "src": "images/social-media/treehack/image-1.webp",
+        "width": 640,
+        "height": 640,
+        "alt": "Treehack digital marketing post by Himanshu Narwaria"
+      },
+      "caseStudy": "social-media/social-tree-hack.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "homepage": false
+    },
+    {
       "id": "ads-nomme",
       "title": "Nomme",
       "type": "design",

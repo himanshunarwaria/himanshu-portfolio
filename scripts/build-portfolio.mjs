@@ -9,6 +9,9 @@ import {globalFooter} from './site-footer.mjs';
 const nlChar=String.fromCharCode(10);
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=JSON.parse(fs.readFileSync(path.join(root,'content/portfolio.json'),'utf8'));
+// "homepage": false keeps a project on its category page only. The images here already fill
+// the 3 MB homepage budget in scripts/validate-portfolio.ps1.
+data.projects=data.projects.filter(project=>project.homepage!==false);
 const categoryRank=project=>Math.min(...project.categories.map(id=>data.categories.findIndex(category=>category.id===id)));
 data.projects.sort((a,b)=>categoryRank(a)-categoryRank(b));
 const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
