@@ -78,7 +78,7 @@ const engagements=[
     deliverables:'Main images, infographic panels, comparison charts and A+ content; Meta ad sets in the formats each placement needs.',
     boundaries:'Creative only. Not listing operations, not ad account management, not performance reporting.',
     inputs:'Product photography, claims you can substantiate, and the competitor set you are measured against.',
-    proof:[['listings.html','16 listing brands'],['meta-ads.html','7 ad clients']]
+    proof:[['listings.html','17 listing brands'],['meta-ads.html','7 ad clients']]
   }
 ];
 

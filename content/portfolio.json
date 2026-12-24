@@ -856,6 +856,26 @@
       "curated": false
     },
     {
+      "id": "butternut-co",
+      "title": "The Butternut Co.",
+      "type": "design",
+      "categories": [
+        "listing"
+      ],
+      "discipline": "Amazon listing design",
+      "summary": "Peanut Butter — ingredients · nutrition · ways to eat it",
+      "image": {
+        "src": "images/listing/butternut-co/peanut-butter-1.webp",
+        "width": 288,
+        "height": 288,
+        "alt": "The Butternut Co. unsweetened peanut butter jar on a wooden board with peanuts"
+      },
+      "caseStudy": "listing/listing-butternut-co.html",
+      "actionLabel": "View the work",
+      "curated": false,
+      "homepage": false
+    },
+    {
       "id": "better-home",
       "title": "The Better Home",
       "type": "design",

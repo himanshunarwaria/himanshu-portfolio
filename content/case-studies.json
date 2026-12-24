@@ -1612,15 +1612,15 @@
       "kind": "Amazon listing design",
       "collectionHref": "listings.html",
       "collectionLabel": "Listing",
-      "summary": "Amazon listing design for a peanut butter brand. The artwork for this project is not published in this portfolio, so this page describes the scope and points to listing work that can be inspected.",
+      "summary": "Amazon listing design for The Butternut Co.’s unsweetened peanut butter, from the first image a shopper sees to the nutrition facts.",
       "role": {
         "did": "Amazon listing design",
         "forWhat": "Full listing suite · health and beauty category"
       },
       "openLinks": [
         {
-          "href": "listings.html",
-          "label": "See the listing work that is published"
+          "href": "listing/listing-butternut-co.html",
+          "label": "See all eight listing images"
         }
       ],
       "facts": [
@@ -1644,19 +1644,47 @@
       "sections": [
         {
           "type": "lede",
-          "text": "The listing covered the claims the brand leads with — **100% peanuts, no refined sugar, 32g protein per serve, no added oil** — along with nutrition facts and a comparison panel against other brands. That scope is recorded on the listing collection page."
+          "text": "The listing covers the claims the brand leads with — **100% peanuts, no refined sugar, no added oil** — along with nutrition facts, ways to eat it, and a comparison panel against other brands."
         },
         {
-          "type": "figure",
-          "heading": "The artwork is not published here",
-          "intro": "This page shows no Butternut panels because none are in this portfolio. Rather than fill the gap with a mockup, here is a panel from a listing that is published, to show the format.",
-          "image": "images/listing/umai/Picture1.webp",
-          "alt": "A published Amazon listing panel from the UMAI project, shown as an example of the format",
-          "caption": "From the **UMAI** listing, not Butternut. If you want to judge listing work, the UMAI and MUSH case studies are the ones with artwork you can actually inspect."
+          "type": "gallery",
+          "heading": "One question, one image",
+          "intro": "Each image answers a single question a shopper might have before choosing a jar: what is in it, what is left out, and how to eat it.",
+          "images": [
+            {
+              "src": "images/listing/butternut-co/peanut-butter-1.webp",
+              "alt": "The Butternut Co. unsweetened peanut butter jar on a wooden board with peanuts"
+            },
+            {
+              "src": "images/listing/butternut-co/peanut-butter-2.webp",
+              "alt": "Peanut butter jar with the line “Made with 100% Peanuts and No Refined Sugar”"
+            },
+            {
+              "src": "images/listing/butternut-co/peanut-butter-3.webp",
+              "alt": "Peanuts pouring into the jar, with callouts for no added oil, no refined sugar, and no artificial additives"
+            },
+            {
+              "src": "images/listing/butternut-co/peanut-butter-5.webp",
+              "alt": "Peanut butter spread on toast with banana, showing three ways to use it"
+            },
+            {
+              "src": "images/listing/butternut-co/peanut-butter-7.webp",
+              "alt": "Comparison of The Butternut Co. peanut butter with other brands"
+            },
+            {
+              "src": "images/listing/butternut-co/peanut-butter-8.webp",
+              "alt": "Nutrition facts panel above a slice of bread with peanut butter"
+            }
+          ],
+          "count": "6 of 8 shown",
+          "link": {
+            "href": "listing/listing-butternut-co.html",
+            "label": "View the complete listing"
+          }
         },
         {
           "type": "links",
-          "heading": "Listing work you can inspect",
+          "heading": "More listing work",
           "items": [
             {
               "href": "listing/listing-umai.html",
@@ -1674,9 +1702,9 @@
               "note": "Collection"
             },
             {
-              "href": "listing/listing-butternut-co.html",
-              "label": "Butternut Co. listing entry",
-              "note": "Scope only"
+              "href": "amazon-listing-design.html",
+              "label": "Amazon listing design",
+              "note": "Service"
             }
           ]
         }
