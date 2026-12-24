@@ -65,7 +65,9 @@ const breadcrumb=(name,service=false)=>`<nav class="directory-breadcrumb" aria-l
 const cards=(items)=>`<div class="service-directory">${items.map((s,index)=>`<a class="service-directory-card" href="${s.slug}.html"><span class="service-directory-number">${String(index+1).padStart(2,'0')} <span aria-hidden="true">↗</span></span><h3>${e(s.name)}</h3><p>${e(s.summary)}</p></a>`).join('\n')}</div>`;
 // Optional reel showcase, driven by a "showcase" block in content/services.json.
 // Media lives at videos/editing/<file>.mp4 with a poster at images/video-editing/<file>.jpg.
+// "credits" is optional: it names third-party work inside a video whose licence asks for attribution.
 const showcaseItem=v=>`<li><figure class="edit-card"><div class="edit-frame"><video src="videos/editing/${e(v.file)}.mp4" poster="images/video-editing/${e(v.file)}.jpg" preload="none" playsinline controls aria-label="${e(v.alt)}"></video><button class="edit-play" type="button" aria-label="Play ${e(v.title)}"><span aria-hidden="true">▶</span></button></div><figcaption><h3>${e(v.title)}</h3><span class="edit-tag">${e(v.tag)}</span><p>${e(v.text)}</p></figcaption></figure></li>`;
+const showcaseCredit=c=>`<p class="edit-credits">Photo in ${e(c.video)}: <a href="${e(c.href)}" target="_blank" rel="noopener noreferrer">${e(c.work)}</a> by ${e(c.by)}, <a href="${e(c.licenceHref)}" target="_blank" rel="noopener noreferrer">${e(c.licence)}</a>, ${e(c.changes)}.</p>`;
 const showcase=x=>`
     <section class="edit-showcase" id="selected-edits" aria-labelledby="selected-edits-title">
       <div class="edit-showcase-heading">
@@ -75,7 +77,7 @@ const showcase=x=>`
 ${x.rows.map(r=>`      <p class="edit-row-label">${e(r.label)}</p>
       <ul class="edit-grid edit-grid--${e(r.layout)}">
 ${r.items.map(v=>'        '+showcaseItem(v)).join('\n')}
-      </ul>`).join('\n')}
+      </ul>`).join('\n')}${(x.credits||[]).map(c=>'\n      '+showcaseCredit(c)).join('')}
     </section>`;
 const showcaseExtra={head:'\n  <link rel="stylesheet" href="styles/video-showcase.css">',foot:`
   <script>

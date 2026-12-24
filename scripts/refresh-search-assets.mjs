@@ -17,7 +17,8 @@ const meta=(html,name)=>decode((html.match(new RegExp('<meta\\b[^>]*(?:name|prop
 const addMeta=(html,name,value,property=false)=>meta(html,name)?html:html.replace('</head>',`<meta ${property?'property':'name'}="${name}" content="${e(value)}">\n</head>`);
 const oldMap=new Map([...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<url>\s*<loc>(.*?)<\/loc>([\s\S]*?)<\/url>/g)].map(m=>[new URL(m[1]).pathname,m[2].match(/<lastmod>(.*?)<\/lastmod>/)?.[1]]));
 const collection=new Set(['ads.html','banners.html','websites.html','social-media.html','meta-ads.html','listings.html','AI-FILM/clips/index.html']);
-const serviceRoutes=new Set(JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8')).map(s=>s.slug+'.html'));
+// A service page can carry its own "updated" date; the others share the site-wide one.
+const serviceRoutes=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8')).map(s=>[s.slug+'.html',s.updated||modified]));
 const indexable=[];let changed=0;
 for(const file of walk(root)){
   const route=path.relative(root,file).split(path.sep).join('/');
@@ -78,7 +79,7 @@ for(const file of walk(root)){
       html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}styles/seo-links.css">\n</head>`);
       html=html.replace(/<footer\b/,`<aside class="related-service-note" aria-label="Related services"><p>${e(context.text)}</p><div>${context.links.map(([label,href])=>`<a href="${href}">${e(label)} <span aria-hidden="true">↗</span></a>`).join('')}</div></aside>\n<footer`);
     }
-    indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'||serviceRoutes.has(route)?modified:oldMap.get(pathname)});
+    indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'?modified:serviceRoutes.get(route)||oldMap.get(pathname)});
   }
   html=withFonts(withAnalytics(html),route);
   html=withMotion(html,route);

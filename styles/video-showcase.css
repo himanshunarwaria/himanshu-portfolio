@@ -24,6 +24,11 @@
 .edit-card h3{font-size:1.1rem;font-weight:500;letter-spacing:-.02em}
 .edit-tag{display:block;margin-top:.3rem;font-family:'Space Mono',Consolas,monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:#59604f}
 .edit-card p{margin-top:.5rem;color:#656c5b;font-size:.92rem;line-height:1.65}
+.edit-showcase .edit-credits{margin-top:-1rem;color:#656c5b;font-size:.8rem;line-height:1.6}
+.edit-credits a{text-decoration:underline;text-underline-offset:.15em}
+/* Tablets: keep each row on one line; the narrowest vertical cards show the title and tag only. */
+@media(min-width:621px) and (max-width:1064px){.edit-grid{gap:1rem}.edit-grid--vertical{grid-template-columns:repeat(4,minmax(0,1fr))}.edit-grid--wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:621px) and (max-width:900px){.edit-grid--vertical .edit-card p{display:none}}
 @media(max-width:620px){.edit-showcase{padding-block:2.5rem}.edit-showcase-heading{margin-bottom:1.75rem}.edit-grid--vertical{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.edit-card p{display:none}.edit-play span{width:3rem;height:3rem;font-size:1rem}}
 @media(prefers-reduced-motion:reduce){.edit-play span{transition:none}}
 @media print{.edit-showcase{display:none}}

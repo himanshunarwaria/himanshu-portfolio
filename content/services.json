@@ -38,6 +38,7 @@
   },
   {
     "slug": "video-editing",
+    "updated": "2026-12-24",
     "name": "Video editing",
     "title": "Video Editing Services | Himanshu Narwaria",
     "description": "Video editing by Himanshu Narwaria in Agra for reels, YouTube, brand stories, and ads. Clear pacing, captions, sound, and platform-ready delivery.",
@@ -49,20 +50,23 @@
       "cta": "Watch my edits",
       "eyebrow": "Recent work",
       "heading": "Selected edits",
-      "intro": "Every reel here is my own edit, from first cut to final colour grade. Each one uses a different style: talking-head captions, kinetic type, compositing, masking, and cinematic grading.",
+      "intro": "Shorts that passed a million views, YouTube explainers, and animated ads for a travel company. I edited or animated every one of them.",
       "offer": ["New here?", "Send me one long video and I’ll cut a free sample reel from it."],
       "rows": [
         {"label": "Reels · 9:16", "layout": "vertical", "items": [
-          {"file": "ai-bubble", "title": "AI Bubble", "alt": "AI Bubble, captioned talking-head reel", "tag": "Talking head · captions", "text": "A 5-minute Hindi recording cut to 50 seconds: jump cuts, English captions, and key words set behind the speaker."},
-          {"file": "breaks", "title": "Breaks", "alt": "Breaks, black-and-white kinetic typography reel", "tag": "Kinetic typography", "text": "Black-and-white grade with one red word per beat, set behind the subject and cut to the voiceover."},
-          {"file": "thunder", "title": "Thunder", "alt": "Thunder, storm-graded 4K reel", "tag": "4K footage · storm grade", "text": "4K footage reframed for vertical, with a graduated stormy sky and lyrics placed behind the subject."},
-          {"file": "udke", "title": "Udke", "alt": "Udke, golden-hour cinematic reel", "tag": "Golden-hour cinematic", "text": "Filmic colour grade, depth parallax and beat-synced punch-ins built from a single photo shoot."}
+          {"file": "iron-man-reactor", "title": "Iron Man reactor", "alt": "Iron Man reactor, YouTube Short", "tag": "3.4M views on YouTube", "text": "A 73-second Hindi Short about a homemade Iron Man reactor. Quick cuts, short captions, and labelled shots make the science easy."},
+          {"file": "sarkhel-robot", "title": "Sarkhel robot", "alt": "Sarkhel robot, YouTube Short", "tag": "1.3M views on YouTube", "text": "A 96-second Short about a student-built combat robot, with split screens, tracked callouts, and a 3D model of its weapon."},
+          {"file": "ghadi-ad", "title": "Ghadi", "alt": "Ghadi, 3D animated ad for Padma Shree Travels", "tag": "3D animated ad", "text": "For Padma Shree Travels: a giant clock rushes a Taj Mahal trip until the cab takes it away. Modelled and animated in 3D."},
+          {"file": "raat-ko-neend-ad", "title": "Raat Ko Neend", "alt": "Raat Ko Neend, motion graphics ad for Padma Shree Travels", "tag": "Motion graphics ad", "text": "For Padma Shree Travels: one phone screen tells the whole story, from a worried 10 pm message to sunrise on the beat drop."}
         ]},
-        {"label": "Cinematic · 16:9", "layout": "wide", "items": [
-          {"file": "nikli-andhere-mein", "title": "Nikli Andhere Mein", "alt": "Nikli Andhere Mein, black-and-white night edit with Hindi typography", "tag": "Hindi typography · night", "text": "A 45-second black-and-white night edit, with one red Hindi word per line placed behind the subject."},
-          {"file": "masking", "title": "Masking", "alt": "Masking, silhouette masking edit", "tag": "Silhouette masking", "text": "Black silhouettes melt into a white cut-out while blurred portraits swap behind it on every beat of the track."},
-          {"file": "weightless", "title": "Weightless", "alt": "Weightless, high-key compositing edit", "tag": "Compositing · high-key", "text": "A sky burned to white, five floating clones composited from one shot, and an upside-down transition."}
+        {"label": "Widescreen · 16:9", "layout": "wide", "items": [
+          {"file": "kaun-kaun-ad", "title": "Kaun Kaun", "alt": "Kaun Kaun, 3D animated ad for Padma Shree Travels", "tag": "3D animated ad", "text": "For Padma Shree Travels: a booking box turns into the family’s cab, in one 3D set with one unbroken camera move."},
+          {"file": "quantum-link", "title": "Quantum link", "alt": "Quantum link, Hindi YouTube explainer", "tag": "YouTube explainer · 2:44", "text": "A Hindi explainer that makes quantum communication easy to follow, with map animation, split screens, and a 3D globe."},
+          {"file": "tesla-roadster", "title": "Flying Tesla Roadster", "alt": "Flying Tesla Roadster, Hindi YouTube explainer", "tag": "YouTube explainer · 3:37", "text": "A Hindi explainer on how the car hangs upside down, flips, and lands, told with animated diagrams and highlighted captions."}
         ]}
+      ],
+      "credits": [
+        {"video": "Sarkhel robot", "work": "Bust of Admiral Kanhoji Angre", "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg", "by": "Krishna Chaitanya Velaga", "licence": "CC BY-SA 4.0", "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/", "changes": "cut out, cropped, and colour-graded"}
       ]
     },
     "deliverables": [
