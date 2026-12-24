@@ -5,7 +5,7 @@ export const contextualLinks={
   'social-media.html':{text:'Need consistent content for your brand? Explore design and ongoing social media support.',links:[['Social media management','social-media-management.html'],['Graphic design','graphic-design.html']]},
   'meta-ads.html':{text:'Build a coordinated set of campaign assets for your next launch.',links:[['Graphic design','graphic-design.html'],['Video editing','video-editing.html']]},
   'banners.html':{text:'Explore the creative services behind brand and campaign design.',links:[['Graphic design','graphic-design.html'],['All services','services.html']]},
-  'listings.html':{text:'Need clearer product visuals? Start with a focused design brief.',links:[['Graphic design','graphic-design.html'],['All services','services.html']]},
+  'listings.html':{text:'Selling on Amazon? See how I design main images, gallery images, and A+ content.',links:[['Amazon listing design','amazon-listing-design.html'],['All services','services.html']]},
   'ads.html':{text:'Connect your advertising creative with the rest of your brand.',links:[['Graphic design','graphic-design.html'],['Video editing','video-editing.html']]}
 };
 

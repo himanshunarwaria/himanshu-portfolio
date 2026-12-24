@@ -66,6 +66,7 @@
 .directory-intro{padding-block:2.5rem 4rem}
 .directory-intro h1{max-width:11.135em}
 .service-page .directory-subtitle{margin-bottom:1.5rem;font-size:1.25rem;font-weight:500}
+.directory-subtitle+.service-directory{margin-bottom:4rem}
 .service-prose p+p{margin-top:1.2rem}
 .service-prose{color:#565d4c}
 .service-prose>a{display:inline-block;margin-top:1.5rem}
@@ -84,6 +85,8 @@
 .service-directory-number{display:flex;justify-content:space-between;margin-bottom:1.8rem;color:#626b52;font-family:'Space Mono',Consolas,monospace;font-size:.65rem}
 .service-directory-card h3{margin:0;font-size:1.3rem;font-weight:500;line-height:1.2;letter-spacing:-.02em}
 .service-directory-card p{margin:.8rem 0 0;color:#656c5b;font-size:.9rem;line-height:1.6}
+/* Seven services: the first card takes a full row so no card is left alone at the end. */
+.service-directory-card:first-child:nth-last-child(7){grid-column:1/-1}
 .home-service-directory{margin-top:4rem}
 .home-service-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.5rem}
 .home-service-heading h3{font-size:1.75rem;font-weight:500;letter-spacing:-.035em}

@@ -1,0 +1,15 @@
+/* Still-image showcase (amazon-listing-design.html only). Matches services.css tokens. */
+.listing-showcase{padding-block:4rem;border-top:1px solid #d5d7cb}
+.listing-showcase-heading{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem 3rem;margin-bottom:2.5rem}
+.listing-showcase-heading h2{margin-top:.9rem;font-size:clamp(2rem,3.4vw,3rem);font-weight:500;line-height:1.13;letter-spacing:-.04em}
+.listing-showcase-heading>p{max-width:34rem;color:#656c5b;line-height:1.7}
+.listing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 1.5rem;margin:0;padding:0;list-style:none}
+.service-page .listing-card img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid #d5d7cb;border-radius:.4rem;background:#fff}
+.listing-card figcaption{margin-top:1rem}
+.listing-card h3{font-size:1.1rem;font-weight:500;letter-spacing:-.02em}
+.listing-tag{display:block;margin-top:.3rem;font-family:'Space Mono',Consolas,monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:#59604f}
+.listing-card p{margin-top:.5rem;color:#656c5b;font-size:.92rem;line-height:1.65}
+.listing-more{display:inline-flex;gap:.5rem;margin-top:2.5rem;padding-block:.5rem;font-weight:500}
+.service-page .listing-sources{margin-top:2rem;padding-top:1.25rem;border-top:1px solid #d5d7cb;color:#656c5b;font-size:.85rem;line-height:1.6}
+@media(max-width:900px){.listing-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}}
+@media(max-width:560px){.listing-showcase{padding-block:2.5rem}.listing-showcase-heading{margin-bottom:1.75rem}.listing-grid{grid-template-columns:minmax(0,1fr);gap:2rem}}

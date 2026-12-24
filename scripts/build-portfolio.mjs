@@ -45,7 +45,7 @@ const workCollections=data.categories.filter(category=>category.collection).map(
 const collections=workCollections;
 const services=[
   {title:'Websites & Development',text:'Thoughtful interfaces and working websites, from the first structure to the final interaction.',project:'nafume',links:[['web-design.html','Web design'],['web-development.html','Development']]},
-  {title:'Social & E-commerce Creative',text:'Campaign assets, social content, and product stories made for the places your customers browse.',project:'umai',links:[['social-media-management.html','Social media'],['listings.html','E-commerce work']]},
+  {title:'Social & E-commerce Creative',text:'Campaign assets, social content, and product stories made for the places your customers browse.',project:'umai',links:[['social-media-management.html','Social media'],['amazon-listing-design.html','Amazon listings']]},
   {title:'Video & AI Films',text:'Ideas shaped into moving stories: direction, editing, generated scenes, and a considered finish.',project:'kavya-pay',links:[['video-editing.html','Video editing'],['ai-video-production.html','AI production']]},
   {title:'Brand & Campaign Design',text:'A clear visual identity, carried through launches, campaigns, and the details people remember.',project:'nomme',links:[['graphic-design.html','Graphic design & branding']]}
 ];

@@ -1,5 +1,203 @@
 [
   {
+    "slug": "amazon-listing-design",
+    "updated": "2026-12-24",
+    "name": "Amazon listing design",
+    "title": "Amazon Listing & A+ Content Design | Himanshu Narwaria",
+    "description": "Amazon listing design by Himanshu Narwaria: main images, gallery infographics, and A+ content for sellers worldwide. See listing work for 16 brands.",
+    "eyebrow": "Amazon listing design · Worldwide",
+    "headline": "Amazon listings buyers understand at a glance.",
+    "intro": "I’m Himanshu Narwaria, an Amazon listing designer based in Agra, India, available to sellers in any country. I design the main image, gallery images, and A+ content that show what your product does and why it’s worth buying.",
+    "summary": "Main images, infographics, and A+ content that explain your product at a glance.",
+    "fit": "For brands launching on Amazon, sellers whose images look dated, and teams that need one consistent look across many products.",
+    "gallery": {
+      "eyebrow": "Selected work",
+      "heading": "Six images, six jobs",
+      "intro": "Good product images answer a buyer’s questions one at a time. These six are finished work for five brands.",
+      "cta": "See the work",
+      "more": {
+        "label": "See all 16 Amazon listing projects",
+        "href": "listings.html"
+      },
+      "items": [
+        {
+          "src": "images/amazon-listing/nafume-main-image.webp",
+          "width": 900,
+          "height": 900,
+          "alt": "NAFUME Dark Oud perfume box and bottle on a white background",
+          "title": "Main image",
+          "tag": "NAFUME",
+          "text": "Shows exactly what arrives: the box and the bottle, large in the frame, on white."
+        },
+        {
+          "src": "images/listing/candes/Picture75.webp",
+          "width": 509,
+          "height": 510,
+          "alt": "Candes ceiling fan above a woman resting on a sofa, with icons for air delivery, sweep, speed, and blade pitch",
+          "title": "Key features",
+          "tag": "Candes",
+          "text": "Four facts a fan buyer compares, beside the result they want: a cool, restful room."
+        },
+        {
+          "src": "images/amazon-listing/nafume-fragrance-notes.webp",
+          "width": 900,
+          "height": 900,
+          "alt": "NAFUME Dark Oud bottle beside a three-step pyramid of its top, middle, and base fragrance notes",
+          "title": "What’s inside",
+          "tag": "NAFUME",
+          "text": "Nobody can smell a perfume online, so each layer of the scent is shown as its ingredients."
+        },
+        {
+          "src": "images/listing/rejusure/Picture10.webp",
+          "width": 497,
+          "height": 498,
+          "alt": "Rejusure retinol serum shown as step two of an evening routine, between face wash and moisturizer",
+          "title": "How to use it",
+          "tag": "Rejusure",
+          "text": "One look tells the buyer when to use the serum, and what comes before and after it."
+        },
+        {
+          "src": "images/listing/umai/Picture4.webp",
+          "width": 563,
+          "height": 562,
+          "alt": "Runner on an open road carrying a black UMAI steel bottle by its handle",
+          "title": "In use",
+          "tag": "UMAI",
+          "text": "A runner carrying the bottle shows its size and who it’s for, without a line of explanation."
+        },
+        {
+          "src": "images/listing/thebathstore/Picture30.webp",
+          "width": 517,
+          "height": 518,
+          "alt": "Five The Bath Store body washes in different scents, arranged on grey blocks",
+          "title": "The full range",
+          "tag": "The Bath Store",
+          "text": "All five body washes in one frame, so a buyer can switch scent without leaving the brand."
+        }
+      ]
+    },
+    "deliverables": [
+      [
+        "Main image",
+        "A clean, white-background image with the product large in the frame, made to be recognised in search results on a phone."
+      ],
+      [
+        "Gallery images",
+        "Features, materials, sizes, steps, and real-life use. Each image makes one point in a few words."
+      ],
+      [
+        "A+ content",
+        "Basic or Premium A+ layouts and Brand Story images, planned for both desktop and mobile."
+      ],
+      [
+        "Variants and ranges",
+        "One design system carried across colours, sizes, and packs, so your whole range looks like one brand."
+      ]
+    ],
+    "rules": {
+      "eyebrow": "Amazon’s rules",
+      "heading": "Designed around what Amazon allows",
+      "intro": "Amazon can reject content that breaks its rules, so I check these points before I send you the files.",
+      "items": [
+        [
+          "Big enough to zoom",
+          "Amazon prefers images larger than 1,000 pixels on each side. The product should fill at least 85% of the frame."
+        ],
+        [
+          "What A+ content can’t show",
+          "Prices, offers, shipping details, contact information, warranty text, and claims like “best-selling” or “top-rated”."
+        ],
+        [
+          "No competitor comparisons in A+",
+          "Amazon doesn’t allow them. A comparison chart can still help buyers choose between your own products."
+        ],
+        [
+          "The right account and modules",
+          "Basic A+ content allows up to five modules per product. It needs a Professional selling plan and, in most cases, a brand in Amazon Brand Registry."
+        ]
+      ],
+      "sources": {
+        "checked": "24 December 2026",
+        "links": [
+          [
+            "product photos",
+            "https://sell.amazon.com/blog/product-photos"
+          ],
+          [
+            "A+ content",
+            "https://sell.amazon.com/blog/a-plus-content-design-guide"
+          ]
+        ]
+      }
+    },
+    "approach": [
+      [
+        "Read the listing",
+        "I study your current images, customer reviews, and competing listings to find the questions buyers still have."
+      ],
+      [
+        "Plan every image",
+        "You get a simple plan first: what each image shows, what it says, and in which order. We agree on it before design starts."
+      ],
+      [
+        "Design and deliver",
+        "I design the full set, make the agreed changes, and send files sized and named for upload."
+      ]
+    ],
+    "inputs": "Send your product link or name, the country you sell in, product photos from several angles, your logo and brand colours, and the three things buyers should remember. Include proof for any claims, such as test reports or certificates, and tell me how many products you have and when you need them.",
+    "proofHeading": "Explore my Amazon work",
+    "proofIntro": "Each project shows the image set for one brand.",
+    "proof": [
+      {
+        "label": "All Amazon listing projects",
+        "href": "listings.html"
+      },
+      {
+        "label": "The Bath Store body wash",
+        "href": "listing/listing-bathstore.html"
+      },
+      {
+        "label": "Rejusure retinol serum",
+        "href": "listing/listing-rejusure.html"
+      },
+      {
+        "label": "Candes ceiling fan",
+        "href": "listing/listing-candes.html"
+      }
+    ],
+    "faqs": [
+      [
+        "How much does Amazon listing design cost?",
+        "I quote per product, based on the number of images, A+ modules, and variants. Send your product link and list of needs for a project-specific quote before any work starts."
+      ],
+      [
+        "Can I hire you if I sell outside India?",
+        "Yes. I work remotely with sellers in any country. Tell me which Amazon store you sell on, because the language, units, and some product rules change from country to country."
+      ],
+      [
+        "Do I need Brand Registry for A+ content?",
+        "In most cases, yes. Amazon asks for a Professional selling account and a role on a brand enrolled in Amazon Brand Registry, or generic products in your catalogue. You don’t need it for the main image and gallery images."
+      ],
+      [
+        "Can you improve a listing that’s already live?",
+        "Yes. Send me the link. I’ll tell you which images to change first, so you can start there instead of paying for a full redesign."
+      ],
+      [
+        "Do you photograph the product?",
+        "This service covers design, using product photos you supply. If you need a shoot or generated scenes, mention it in your brief and we’ll discuss it separately."
+      ],
+      [
+        "Will better images increase my sales?",
+        "They can help, but no designer can promise you a number, because price, reviews, and ads matter too. Amazon says Basic A+ content can increase sales by up to 8%, and well-made Premium A+ content by up to 20%."
+      ]
+    ],
+    "related": [
+      "graphic-design",
+      "ai-video-production",
+      "web-design"
+    ]
+  },
+  {
     "slug": "graphic-design",
     "name": "Graphic design",
     "title": "Graphic Design & Brand Identity | Himanshu Narwaria",
@@ -34,7 +232,7 @@
       ["How is graphic design priced?", "Pricing depends on the number of concepts, deliverables, formats, and review rounds. Send the asset list and timeline for a project-specific quote."],
       ["Can I hire you outside Agra?", "Yes. I work remotely with businesses across India and worldwide, using a shared brief and scheduled design reviews."]
     ],
-    "related": ["social-media-management", "web-design", "video-editing"]
+    "related": ["amazon-listing-design", "social-media-management", "web-design"]
   },
   {
     "slug": "video-editing",

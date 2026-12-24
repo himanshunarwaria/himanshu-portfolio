@@ -84,7 +84,7 @@ const openingPadding=[
 const smallLabel=/((?:\.hero \.label|\.page-header \.label|\.meta-item \.ml|\.stat-pill \.lbl|\.view-btn|\.tag|\.project-card \.card-img \.badge)\{[^}]*?font-size:)\.[56]\d*rem/g;
 
 let updated=0,skipped=0;
-const changes={footer:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0,header:0,labels:0,badge:0};
+const changes={footer:0,footerRefreshed:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0,header:0,labels:0,badge:0};
 // How many leading images load immediately. Four covers the first row of a gallery on a
 // phone and most of it on a desktop without pulling the whole page forward.
 const eagerImages=4;
@@ -105,6 +105,11 @@ for(const {file,prefix,kind} of files){
       ? html.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,footer)
       : html.replace(/<\/body>/,footer+'\n</body>');
     changes.footer++;
+  }else{
+    // Pages that already carry it follow later edits to site-footer.mjs.
+    const footer=globalFooter(prefix);
+    const current=(html.match(/<footer class="global-footer">[\s\S]*?<\/footer>/)||[])[0];
+    if(current&&current.replace(/\r\n/g,'\n')!==footer){html=html.replace(current,()=>footer);changes.footerRefreshed++;}
   }
 
   // 2. Blank mailto links become a prepared draft naming the work.
@@ -209,6 +214,6 @@ for(const {file,prefix,kind} of files){
 }
 
 console.log(`Collection chrome: ${updated} pages updated, ${skipped} already current.`);
-console.log(`  shared footer added: ${changes.footer} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
+console.log(`  shared footer added: ${changes.footer} · refreshed: ${changes.footerRefreshed} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
 console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images} · intro widths fixed: ${changes.measure}`);
 console.log(`  site header added: ${changes.header} · small labels enlarged: ${changes.labels} · badge contrast fixed: ${changes.badge}`);
