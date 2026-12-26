@@ -4,10 +4,10 @@
   display:block;
   padding-inline:0;
   text-align:left;
-  --gf-ink:#151713;
-  --gf-soft:#62675b;
-  --gf-line:#d6d9cd;
-  --gf-paper:#f4f4ef;
+  --gf-ink:#0a0b0d;
+  --gf-soft:#5c6068;
+  --gf-line:#d5d8dc;
+  --gf-paper:#f2f4f6;
   width:min(calc(100% - 2.5rem),82rem);
   margin-inline:auto;
   padding-block:clamp(2.5rem,5vw,4rem) 1.5rem;

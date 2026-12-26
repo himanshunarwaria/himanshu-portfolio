@@ -9,15 +9,14 @@
 /* Editorial system for the blog: index, articles, and the long-form reading furniture.
    Every rule is scoped to .blog-page so portfolio and service pages are untouched. */
 .blog-page{
-  --ink:#151713;
-  --ink-soft:#62675b;
-  --ink-faint:#8a8f80;/* decorative marks only: 3:1 on paper */
-  --paper:#f4f4ef;
-  --surface:#e9ebe1;
-  --surface-deep:#e2e5d8;
-  --line:#d6d9cd;
-  --rule:#c9cdbe;
-  --accent:#d8ff33;
+  --ink:#0a0b0d;
+  --ink-soft:#5c6068;
+  --ink-faint:#898d95;/* decorative marks only: 3:1 on paper */
+  --paper:#f2f4f6;
+  --surface:#e8eaed;
+  --surface-deep:#e1e4e7;
+  --line:#d5d8dc;
+  --rule:#c8cbd0;
   --header-height:5.5rem;
   --shell:min(calc(100% - 2.5rem),82rem);
   --measure:30.176em;/* ~68-70 characters in Outfit at the sizes below. In em, not ch: ch follows
@@ -39,19 +38,20 @@
 .blog-page :where(h1,h2,h3,h4,p,figure,ul,ol,blockquote,table){margin:0}
 .blog-page a{color:inherit;text-underline-offset:.22em}
 .blog-page img{display:block;max-width:100%;height:auto}
-.blog-page ::selection{background:var(--accent);color:var(--ink)}
+.blog-page ::selection{background:var(--ink);color:var(--paper)}
 .blog-root{scroll-padding-top:calc(5.5rem + 1.5rem);scroll-behavior:smooth}
 
 /* ---------- Site chrome ---------- */
 .blog-header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
 .blog-header-inner{width:var(--shell);margin-inline:auto;min-height:var(--header-height);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .blog-brand{display:inline-flex;align-items:center;gap:.8rem;font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap}
-.blog-brand>span{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--ink);color:var(--paper);border-radius:.25rem;font-size:.7rem;transform:rotate(-5deg)}
+.blog-brand img{display:block;width:auto;height:2.5rem}
 .blog-nav{display:flex;align-items:center;gap:1.75rem;font-size:.88rem}
 .blog-nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none}
 .blog-nav a:hover{text-decoration:underline}
 .blog-nav a[aria-current='page']{font-weight:500;text-decoration:underline;text-underline-offset:.35em}
-.blog-nav .blog-nav-cta{padding:.6rem 1rem;min-height:2.6rem;background:var(--accent);border-radius:999px;white-space:nowrap}
+.blog-nav .blog-nav-cta{padding:.6rem 1rem;min-height:2.6rem;border:1px solid var(--ink);border-radius:999px;white-space:nowrap}
+.blog-nav .blog-nav-cta:hover{background:var(--ink);color:var(--paper);text-decoration:none}
 
 .blog-shell{width:var(--shell);margin-inline:auto}
 .blog-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding-block:1.75rem .5rem;color:var(--ink-soft);font-family:var(--mono);font-size:.68rem;letter-spacing:.04em}
@@ -192,7 +192,7 @@
 .article-body table caption{margin-bottom:.85rem;color:var(--ink-soft);font-size:.8rem;text-align:left}
 .article-body th,.article-body td{padding:.8rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .article-body thead th{border-bottom:1px solid var(--ink);font-weight:600;font-size:.78rem;letter-spacing:.03em;text-transform:uppercase}
-.article-body tbody tr:nth-child(even){background:rgba(21,23,19,.025)}
+.article-body tbody tr:nth-child(even){background:rgba(10,11,13,.025)}
 
 .article-body .faq-section{margin-top:1rem}
 .article-body .faq-item{padding-block:1.15rem;border-bottom:1px solid var(--line)}
@@ -212,7 +212,7 @@
   transition:background-color 180ms,color 180ms;
 }
 .article-body .btn:first-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.article-body .btn:first-child:hover{background:#2a2e26}
+.article-body .btn:first-child:hover{background:#232529}
 .article-body .btn:not(:first-child):hover{background:var(--surface-deep)}
 .article-body .btn svg{flex:none}
 
@@ -242,7 +242,7 @@
 .article-related a{display:flex;align-items:baseline;justify-content:space-between;gap:1.25rem;min-height:3.25rem;padding-block:.85rem;text-decoration:none;line-height:1.4}
 .article-related a:hover .related-title{text-decoration:underline;text-underline-offset:.2em}
 .article-related .related-title{font-size:1rem}
-.article-related .related-mark{flex:none;color:var(--ink-faint);font-size:.85rem}
+.article-related .related-mark{flex:none;color:var(--ink-soft);font-size:.85rem}
 /* The SEO internal-link band sits below the article; keep it quiet and on-palette. */
 .blog-page .related-service-note{width:var(--shell);margin-inline:auto;padding-inline:0;border-top:1px solid var(--rule);background:transparent;color:var(--ink-soft);font-family:var(--sans);font-size:.85rem}
 .blog-page .related-service-note a{color:var(--ink);text-decoration-color:var(--rule)}

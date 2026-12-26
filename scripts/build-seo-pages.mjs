@@ -6,6 +6,7 @@ import {origin,person,website,modified,currentRole} from './seo-config.mjs';
 import {analyticsTag} from './analytics.mjs';
 import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
+import {logo,icons,themeColor,shareImage} from './brand.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const services=JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8'));
 const e=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -14,10 +15,10 @@ const json=value=>JSON.stringify(value,null,2).replace(/</g,'\\u003c');
 const roleBadge=`<p class="current-role">${e(currentRole.title)} at <a href="${e(currentRole.source)}" target="_blank" rel="noopener noreferrer">${e(currentRole.organization.name)} <span aria-hidden="true">↗</span></a></p>`;
 const crumbs=(items)=>({'@type':'BreadcrumbList',itemListElement:items.map(([name,url],index)=>({'@type':'ListItem',position:index+1,name,item:origin+url}))});
 const serviceEntity=s=>({'@type':'Service','@id':origin+'/'+s.slug+'.html#service',name:s.name+' by Himanshu Narwaria',serviceType:s.name,description:s.summary,url:origin+'/'+s.slug+'.html',provider:ref,areaServed:{'@type':'Place',name:'Worldwide'}});
-const nav=`<header class="directory-header"><div class="directory-header-inner"><a class="directory-brand" href="/" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a><nav aria-label="Primary navigation"><a href="./#work">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a class="directory-nav-cta" href="#project-contact">Let’s talk <span aria-hidden="true">↗</span></a></nav></div></header>`;
+const nav=`<header class="directory-header"><div class="directory-header-inner"><a class="directory-brand" href="/" aria-label="Himanshu Narwaria, home">${logo()}</a><nav aria-label="Primary navigation"><a href="./#work">Work</a><a href="services.html">Services</a><a href="about.html">About</a><a class="directory-nav-cta" href="#project-contact">Let’s talk <span aria-hidden="true">↗</span></a></nav></div></header>`;
 const contact=`<section class="service-contact" id="project-contact" aria-labelledby="project-contact-title"><div><p class="directory-eyebrow">Start a conversation</p><h2 id="project-contact-title">What are you working on?</h2><p>Share the idea, deliverables, and timeline. I’ll help define the scope and the next step.</p></div><div class="service-contact-links"><a class="directory-button" href="./#contact">Send a project brief <span aria-hidden="true">↗</span></a><a href="mailto:himanshunarwaria@gmail.com">himanshunarwaria@gmail.com</a><a href="https://wa.me/917089271701" target="_blank" rel="noopener noreferrer">WhatsApp · +91 7089271701</a></div></section>`;
 const footer=globalFooter();
-function page(file,title,description,graph,body,image='images/hero/og-cover.jpg',extra={head:'',foot:''}){
+function page(file,title,description,graph,body,image=shareImage,extra={head:'',foot:''}){
   const url=origin+'/'+file;
   return `<!DOCTYPE html>
 <html lang="en">
@@ -28,7 +29,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <meta name="description" content="${e(description)}">
   <meta name="author" content="Himanshu Narwaria">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#f4f4ef">
+  ${themeColor}
   <link rel="canonical" href="${url}">
   <meta property="og:type" content="${file==='about.html'?'profile':'website'}">
   <meta property="og:url" content="${url}">
@@ -42,7 +43,7 @@ function page(file,title,description,graph,body,image='images/hero/og-cover.jpg'
   <meta name="twitter:title" content="${e(title)}">
   <meta name="twitter:description" content="${e(description)}">
   <meta name="twitter:image" content="${origin}/${image}">
-  <link rel="icon" type="image/png" href="images/Icons/fav.png">
+  ${icons()}
 ${fontLinks('','service')}
   <link rel="stylesheet" href="styles/services.css">
   <link rel="stylesheet" href="styles/site-footer.css">

@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {analyticsTag} from './analytics.mjs';
 import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
+import {logo,icons,themeColor} from './brand.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const read=file=>JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
@@ -40,7 +41,7 @@ const linkOut=(href,label,{note=''}={})=>{
 
 const header=current=>`  <header class="cs-header">
     <div class="cs-header-inner">
-      <a class="cs-brand" href="./" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="cs-brand" href="./" aria-label="Himanshu Narwaria, home">${logo()}</a>
       <nav class="cs-nav" aria-label="Primary navigation">
         <a href="./#work"${current==='work'?' aria-current="page"':''}>Work</a>
         <a href="services.html">Services</a>
@@ -162,7 +163,7 @@ ${next}
   <meta name="description" content="${e(m.description)}">
 ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta name="author" content="Himanshu Narwaria">
   <meta name="robots" content="${e(m.robots||'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1')}">
-  <meta name="theme-color" content="#f4f4ef">
+  ${themeColor}
   <link rel="canonical" href="${e(m.canonical)}">
   <meta property="og:type" content="${e(m.ogType||'website')}">
   <meta property="og:url" content="${e(m.canonical)}">
@@ -176,8 +177,7 @@ ${m.keywords?`  <meta name="keywords" content="${e(m.keywords)}">\n`:''}  <meta 
   <meta name="twitter:title" content="${e(m.twitterTitle||m.ogTitle||m.title)}">
   <meta name="twitter:description" content="${e(m.twitterDescription||m.ogDescription||m.description)}">
   <meta name="twitter:image" content="${e(m.twitterImage||m.ogImage)}">
-  <link rel="icon" type="image/png" href="images/Icons/fav.png">
-  <link rel="apple-touch-icon" href="images/Icons/fav.png">
+  ${icons()}
 ${fontLinks('','case')}
   <link rel="stylesheet" href="styles/case-study.css">
   <link rel="stylesheet" href="styles/site-footer.css">

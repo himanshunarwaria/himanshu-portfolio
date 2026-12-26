@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {globalFooter} from './site-footer.mjs';
+import {logo,icons,themeColor,shareImage,night,moonlight} from './brand.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const groups=[
@@ -49,7 +50,7 @@ function siteHeader(prefix){
   const home=prefix||'./';
   return `<header class="collection-header">
   <div class="collection-header-inner">
-    <a class="collection-brand" href="${home}" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+    <a class="collection-brand" href="${home}" aria-label="Himanshu Narwaria, home">${logo(prefix)}</a>
     <nav class="collection-nav" aria-label="Primary navigation">
       <a href="${home}#work" aria-current="true">Work</a>
       <a href="${prefix}services.html">Services</a>
@@ -74,6 +75,12 @@ function breadcrumb(prefix,collection,current){
   steps.push(`<span aria-current="page">${escapeHtml(current)}</span>`);
   return `<nav class="collection-crumbs" aria-label="Breadcrumb">${steps.join('<span aria-hidden="true">/</span>')}</nav>`;
 }
+// The colours these pages were built with, and the brand colours that replace them. Gradients
+// that stand for a client's own colours are not in this list and stay as they are.
+const brandColours=[
+  [/#faf9f6/gi,moonlight],[/#0f172a/gi,night],[/#475569|#64748b/gi,'#5c6068'],[/#f1f5f9/gi,'#e9ebee'],
+  [/rgba\(15,23,42,/g,'rgba(10,11,13,'],[/rgba\(250,249,246,/g,'rgba(242,244,246,']
+];
 // The opening block's padding, before and after the header moved into the page flow.
 const openingPadding=[
   ['.hero{padding:10rem 3rem 4rem;','.hero{padding:1.75rem 3rem 4rem;'],
@@ -84,7 +91,7 @@ const openingPadding=[
 const smallLabel=/((?:\.hero \.label|\.page-header \.label|\.meta-item \.ml|\.stat-pill \.lbl|\.view-btn|\.tag|\.project-card \.card-img \.badge)\{[^}]*?font-size:)\.[56]\d*rem/g;
 
 let updated=0,skipped=0;
-const changes={footer:0,footerRefreshed:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0,header:0,labels:0,badge:0};
+const changes={footer:0,footerRefreshed:0,drafts:0,lazy:0,filler:0,reveal:0,cursor:0,images:0,measure:0,header:0,labels:0,badge:0,brand:0};
 // How many leading images load immediately. Four covers the first row of a gallery on a
 // phone and most of it on a desktop without pulling the whole page forward.
 const eagerImages=4;
@@ -120,7 +127,7 @@ for(const {file,prefix,kind} of files){
   }
 
   // 3. Gallery images below the fold should not compete with the first screen.
-  const lazied=html.replace(/<img\b(?![^>]*\bloading=)(?![^>]*fetchpriority)([^>]*)>/g,(tag,attrs)=>{
+  const lazied=html.replace(/<img\b(?![^>]*images\/brand\/)(?![^>]*\bloading=)(?![^>]*fetchpriority)([^>]*)>/g,(tag,attrs)=>{
     changes.lazy++;
     return `<img${attrs} loading="lazy" decoding="async">`;
   });
@@ -152,6 +159,8 @@ for(const {file,prefix,kind} of files){
   //    loading="eager" is written out so step 3 leaves these alone on the next run.
   let position=0;
   html=html.replace(/<img\b[^>]*>/g,tag=>{
+    // The logo in the header is not part of the gallery.
+    if(tag.includes('images/brand/'))return tag;
     const index=position++;
     // A doubled attribute is invalid HTML; an earlier pass appended a second decoding.
     let next=tag.replace(/(\sdecoding="async")([^>]*?)\sdecoding="async"/,'$1$2');
@@ -210,10 +219,22 @@ for(const {file,prefix,kind} of files){
   const paleBadge='color:rgba(255,255,255,.85);background:rgba(0,0,0,.4);';
   if(html.includes(paleBadge)){html=html.split(paleBadge).join('color:#fff;background:rgba(0,0,0,.68);');changes.badge++;}
 
+  // 12. The brand: logo, tab icons, browser colour, share image and the five brand colours.
+  //     Values come from brand.mjs, so a later change there reaches these pages on the next run.
+  const unbranded=html;
+  html=html.replace(/<header class="collection-header">[\s\S]*?<\/header>/,()=>siteHeader(prefix));
+  html=html.replace(/<link rel="icon"[^>]*>(?:\s*<link rel="(?:icon|apple-touch-icon)"[^>]*>)*/,()=>icons(prefix,''));
+  html=/<meta name="theme-color"[^>]*>/.test(html)
+    ?html.replace(/<meta name="theme-color"[^>]*>/,()=>themeColor)
+    :html.replace('</title>',()=>'</title>\n'+themeColor);
+  html=html.split('images/hero/og-cover.jpg').join(shareImage);
+  html=html.replace(/<style>[\s\S]*?<\/style>/g,css=>brandColours.reduce((text,[from,to])=>text.replace(from,to),css));
+  if(html!==unbranded)changes.brand++;
+
   if(html!==before){fs.writeFileSync(full,html);updated++;}else skipped++;
 }
 
 console.log(`Collection chrome: ${updated} pages updated, ${skipped} already current.`);
 console.log(`  shared footer added: ${changes.footer} · refreshed: ${changes.footerRefreshed} · mailto drafts prepared: ${changes.drafts} · images lazied: ${changes.lazy} · filler copy replaced: ${changes.filler}`);
 console.log(`  reveal timing fixed: ${changes.reveal} · cursor start fixed: ${changes.cursor} · image tags normalised: ${changes.images} · intro widths fixed: ${changes.measure}`);
-console.log(`  site header added: ${changes.header} · small labels enlarged: ${changes.labels} · badge contrast fixed: ${changes.badge}`);
+console.log(`  site header added: ${changes.header} · small labels enlarged: ${changes.labels} · badge contrast fixed: ${changes.badge} · brand refreshed: ${changes.brand}`);

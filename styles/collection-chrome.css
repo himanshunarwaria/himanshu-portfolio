@@ -1,26 +1,27 @@
 /* Header and breadcrumb for the gallery pages: social-media/, listing/, meta-ads/, ads.html
    and banners.html. It is the header the case-study, category and blog pages use, with the
-   same mark, links and sizes, so the navigation does not change when a visitor opens a brand.
+   same logo, links and sizes, so the navigation does not change when a visitor opens a brand.
    These pages are full-bleed with a 3rem gutter of their own, so the header keeps to that
    gutter instead of the centred shell the other page families use.
    The markup is written by scripts/upgrade-collection-chrome.mjs. Colours fall back to the
    values the gallery pages define, so the file also works on a page without those variables. */
-.collection-header{position:sticky;top:0;z-index:1000;background:var(--white,#faf9f6);border-bottom:1px solid rgba(15,23,42,.1);color:#151713;font-family:'Outfit','Segoe UI',system-ui,sans-serif;line-height:1.7}
+.collection-header{position:sticky;top:0;z-index:1000;background:var(--white,#f2f4f6);border-bottom:1px solid rgba(10,11,13,.1);color:#0a0b0d;font-family:'Outfit','Segoe UI',system-ui,sans-serif;line-height:1.7}
 .collection-header-inner{min-height:5.5rem;padding-inline:3rem;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .collection-brand{display:inline-flex;align-items:center;gap:.8rem;color:inherit;font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap}
-.collection-brand>span{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:#151713;color:#f4f4ef;border-radius:.25rem;font-size:.7rem;transform:rotate(-5deg)}
+.collection-brand img{display:block;width:auto;height:2.5rem}
 .collection-nav{display:flex;align-items:center;gap:1.75rem;font-size:.88rem}
 .collection-nav a{display:inline-flex;align-items:center;min-height:2.75rem;color:inherit;text-decoration:none}
 .collection-nav a:hover{text-decoration:underline;text-underline-offset:.22em}
 .collection-nav a[aria-current]{font-weight:500;text-decoration:underline;text-underline-offset:.35em}
-.collection-nav .collection-nav-cta{padding:.6rem 1rem;min-height:2.6rem;background:#d8ff33;border-radius:999px;white-space:nowrap}
+.collection-nav .collection-nav-cta{padding:.6rem 1rem;min-height:2.6rem;border:1px solid #0a0b0d;border-radius:999px;white-space:nowrap}
+.collection-nav .collection-nav-cta:hover{background:#0a0b0d;color:#f2f4f6;text-decoration:none}
 
 /* The way back to the collection the brand belongs to. It sits at the top of the page's own
    opening block, which is why it carries the gap below it. */
-.collection-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem;margin-bottom:2.25rem;color:var(--grey,#475569);font-family:var(--font-mono,'Space Mono',monospace);font-size:.75rem;line-height:1.7;letter-spacing:.02em}
+.collection-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem;margin-bottom:2.25rem;color:var(--grey,#5c6068);font-family:var(--font-mono,'Space Mono',monospace);font-size:.75rem;line-height:1.7;letter-spacing:.02em}
 .collection-crumbs a{color:inherit;text-decoration:none;padding-block:.55rem;margin-block:-.55rem}
 .collection-crumbs a:hover{text-decoration:underline;text-underline-offset:.22em}
-.collection-crumbs [aria-current='page']{color:var(--black,#0f172a)}
+.collection-crumbs [aria-current='page']{color:var(--black,#0a0b0d)}
 
 @media(max-width:768px){
   .collection-header-inner{min-height:4.5rem;padding:.75rem 1.5rem;flex-wrap:wrap;gap:.5rem 1rem}

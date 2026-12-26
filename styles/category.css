@@ -9,15 +9,14 @@
 /* Category landing pages. Tokens, type, spacing and interaction are lifted from the
    homepage so these read as the same site; everything is scoped to .category-page. */
 .category-page{
-  --ink:#151713;
-  --ink-soft:#62675b;
-  --ink-faint:#8a8f80;
-  --paper:#f4f4ef;
-  --surface:#e9ebe1;
-  --frame:#e4e5df;
-  --line:#d6d9cd;
-  --rule:#c9cdbe;
-  --accent:#d8ff33;
+  --ink:#0a0b0d;
+  --ink-soft:#5c6068;
+  --ink-faint:#898d95;
+  --paper:#f2f4f6;
+  --surface:#e8eaed;
+  --frame:#e2e5e8;
+  --line:#d5d8dc;
+  --rule:#c8cbd0;
   --header-height:5.5rem;
   --shell:min(calc(100% - 2.5rem),82rem);
   --measure:30.176em;
@@ -37,19 +36,20 @@
 .category-page :where(h1,h2,h3,p,figure,figcaption,ul,ol){margin:0}
 .category-page a{color:inherit;text-underline-offset:.22em}
 .category-page img{display:block;max-width:100%;height:auto}
-.category-page ::selection{background:var(--accent);color:var(--ink)}
+.category-page ::selection{background:var(--ink);color:var(--paper)}
 .cat-root{scroll-padding-top:calc(5.5rem + 1.5rem);scroll-behavior:smooth}
 
 /* ---------- Chrome, identical to the case-study and blog headers ---------- */
 .cat-header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
 .cat-header-inner{width:var(--shell);margin-inline:auto;min-height:var(--header-height);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .cat-brand{display:inline-flex;align-items:center;gap:.8rem;font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap}
-.cat-brand>span{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--ink);color:var(--paper);border-radius:.25rem;font-size:.7rem;transform:rotate(-5deg)}
+.cat-brand img{display:block;width:auto;height:2.5rem}
 .cat-nav{display:flex;align-items:center;gap:1.75rem;font-size:.88rem}
 .cat-nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none}
 .cat-nav a:hover{text-decoration:underline}
 .cat-nav a[aria-current='page']{font-weight:500;text-decoration:underline;text-underline-offset:.35em}
-.cat-nav .cat-nav-cta{padding:.6rem 1rem;min-height:2.6rem;background:var(--accent);border-radius:999px;white-space:nowrap}
+.cat-nav .cat-nav-cta{padding:.6rem 1rem;min-height:2.6rem;border:1px solid var(--ink);border-radius:999px;white-space:nowrap}
+.cat-nav .cat-nav-cta:hover{background:var(--ink);color:var(--paper);text-decoration:none}
 .cat-shell{width:var(--shell);margin-inline:auto}
 
 /* ---------- Compact opening ---------- */
@@ -72,9 +72,9 @@
   color:var(--ink-soft);font-size:1rem;text-decoration:none;
   transition:background-color .2s,color .2s;
 }
-.cat-switch a:hover{background:#e5e6df;color:var(--ink)}
+.cat-switch a:hover{background:#e3e6e9;color:var(--ink)}
 .cat-switch a[aria-current='page']{background:var(--ink);color:var(--paper);font-weight:500}
-.cat-switch .cat-switch-count{font-family:var(--mono);font-size:.75rem;opacity:.7}
+.cat-switch .cat-switch-count{font-family:var(--mono);font-size:.75rem}
 
 /* ---------- Gallery ---------- */
 .cat-grid{
@@ -108,7 +108,7 @@
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
   display:grid;place-items:center;width:3rem;height:3rem;
   border:1px solid rgba(244,244,239,.55);border-radius:50%;
-  background:rgba(21,23,19,.62);color:#f4f4ef;font-size:.85rem;
+  background:rgba(10,11,13,.62);color:#f2f4f6;font-size:.85rem;
   pointer-events:none;
 }
 .cat-body{padding-top:1rem}

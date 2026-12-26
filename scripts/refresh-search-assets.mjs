@@ -7,6 +7,7 @@ import {contextualLinks} from './contextual-links.mjs';
 import {withAnalytics} from './analytics.mjs';
 import {withFonts} from './site-fonts.mjs';
 import {withMotion} from './site-motion.mjs';
+import {shareImage} from './brand.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // content/ holds build inputs (blog prose fragments, JSON), never shipped pages.
 const excluded=new Set(['.git','.agents','.codex','artifacts','node_modules','images','content']);
@@ -31,7 +32,7 @@ for(const file of walk(root)){
     const description=meta(html,'description');
     let firstImage=(html.match(/<img\b[^>]*src="([^"]+)"/)||[])[1];
     if(firstImage&&/^(data:|https?:)/.test(firstImage))firstImage=null;
-    const image=meta(html,'og:image')||(firstImage?new URL(firstImage,origin+'/'+route).href:origin+'/images/hero/og-cover.jpg');
+    const image=meta(html,'og:image')||(firstImage?new URL(firstImage,origin+'/'+route).href:origin+'/'+shareImage);
     html=addMeta(html,'og:image',image,true);
     html=addMeta(html,'og:image:alt',title,true);
     html=addMeta(html,'twitter:card','summary_large_image');

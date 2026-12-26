@@ -1,5 +1,6 @@
-:focus-visible{outline:3px solid #0b63ce;outline-offset:4px}
-.skip-link{position:fixed;z-index:10000;left:1rem;top:1rem;transform:translateY(-180%);padding:.75rem 1rem;border-radius:.25rem;background:#101214;color:#fff;font:700 .78rem/1.2 Arial,sans-serif;text-decoration:none;transition:transform .2s ease}
+/* Night on light pages; dark sections set --focus to Moonlight. */
+:focus-visible{outline:3px solid var(--focus,#0a0b0d);outline-offset:4px}
+.skip-link{position:fixed;z-index:10000;left:1rem;top:1rem;transform:translateY(-180%);padding:.75rem 1rem;border-radius:.25rem;background:#0a0b0d;color:#fff;font:700 .78rem/1.2 Arial,sans-serif;text-decoration:none;transition:transform .2s ease}
 /* Page stylesheets reset link colour with rules such as ".blog-page a{color:inherit}", which
    outrank a single class and left this link as dark text on its dark chip. */
 a.skip-link:any-link{color:#fff}

@@ -11,14 +11,13 @@ picture{display:contents}
 /* Case-study system. Shared chrome, typography and components; each page varies its own
    section sequence. Everything is scoped to .case-study-page so nothing else is affected. */
 .case-study-page{
-  --ink:#151713;
-  --ink-soft:#62675b;
-  --ink-faint:#8a8f80;
-  --paper:#f4f4ef;
-  --surface:#e9ebe1;
-  --line:#d6d9cd;
-  --rule:#c9cdbe;
-  --accent:#d8ff33;
+  --ink:#0a0b0d;
+  --ink-soft:#5c6068;
+  --ink-faint:#898d95;
+  --paper:#f2f4f6;
+  --surface:#e8eaed;
+  --line:#d5d8dc;
+  --rule:#c8cbd0;
   --header-height:5.5rem;
   --shell:min(calc(100% - 2.5rem),82rem);
   --measure:30.176em;
@@ -40,19 +39,20 @@ picture{display:contents}
    is the weight bold has always been drawn at; the browser default of 700 is heavier. */
 .case-study-page :where(b,strong){font-weight:600}
 .case-study-page img{display:block;max-width:min(100%,var(--nat,100%));height:auto}
-.case-study-page ::selection{background:var(--accent);color:var(--ink)}
+.case-study-page ::selection{background:var(--ink);color:var(--paper)}
 .cs-root{scroll-padding-top:calc(5.5rem + 1.5rem);scroll-behavior:smooth}
 
 /* ---------- Chrome ---------- */
 .cs-header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
 .cs-header-inner{width:var(--shell);margin-inline:auto;min-height:var(--header-height);display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .cs-brand{display:inline-flex;align-items:center;gap:.8rem;font-weight:600;font-size:.95rem;text-decoration:none;white-space:nowrap}
-.cs-brand>span{display:grid;place-items:center;width:2.5rem;height:2.5rem;background:var(--ink);color:var(--paper);border-radius:.25rem;font-size:.7rem;transform:rotate(-5deg)}
+.cs-brand img{display:block;width:auto;height:2.5rem}
 .cs-nav{display:flex;align-items:center;gap:1.75rem;font-size:.88rem}
 .cs-nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none}
 .cs-nav a:hover{text-decoration:underline}
 .cs-nav a[aria-current='page']{font-weight:500;text-decoration:underline;text-underline-offset:.35em}
-.cs-nav .cs-nav-cta{padding:.6rem 1rem;min-height:2.6rem;background:var(--accent);border-radius:999px;white-space:nowrap}
+.cs-nav .cs-nav-cta{padding:.6rem 1rem;min-height:2.6rem;border:1px solid var(--ink);border-radius:999px;white-space:nowrap}
+.cs-nav .cs-nav-cta:hover{background:var(--ink);color:var(--paper);text-decoration:none}
 .cs-shell{width:var(--shell);margin-inline:auto}
 .cs-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;padding-block:1.5rem .25rem;color:var(--ink-soft);font-family:var(--mono);font-size:.68rem;letter-spacing:.04em}
 .cs-breadcrumb a{text-decoration:none}

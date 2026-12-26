@@ -39,15 +39,14 @@
 :root{
   /* ground */
   --black:        #000000;
-  --ink:          #08090A;   /* page ground                                  */
-  --ink-2:        #101214;   /* raised surface on dark                       */
-  --paper:        #FFFFFF;   /* light band                                   */
-  --paper-2:      #F4F3EF;   /* warm light band                              */
+  --ink:          #0A0B0D;   /* Night: page ground                           */
+  --ink-2:        #15171A;   /* raised surface on dark                       */
+  --paper:        #F2F4F6;   /* Moonlight: light band                        */
+  --paper-2:      #E6E9EB;   /* second light band                            */
 
   /* signal */
-  --accent:       #2FE07E;
-  --accent-deep:  #22C55E;
-  --accent-shade: #0E6B3C;   /* hard offset under a green button on black    */
+  --accent:       #F2F4F6;   /* Moonlight. The film is the only colour here. */
+  --accent-shade: #5C6068;   /* hard offset under a light button on black    */
 
   /* text on dark */
   --fg:           #FFFFFF;
@@ -57,11 +56,11 @@
   --line-2:       rgba(255,255,255,.26);
 
   /* text on light */
-  --fg-d:         #08090A;
-  --fg-d2:        rgba(8,9,10,.70);
-  --fg-d3:        rgba(8,9,10,.60);        /* >=4.5:1 on white at small sizes */
-  --line-d:       rgba(8,9,10,.14);
-  --line-d2:      rgba(8,9,10,.30);
+  --fg-d:         #0A0B0D;
+  --fg-d2:        rgba(10,11,13,.70);
+  --fg-d3:        rgba(10,11,13,.60);        /* >=4.5:1 on white at small sizes */
+  --line-d:       rgba(10,11,13,.14);
+  --line-d2:      rgba(10,11,13,.30);
 
   /* type */
   --sans: 'Archivo', 'Helvetica Neue', Helvetica, Arial, system-ui, sans-serif;
@@ -126,7 +125,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   outline-offset: 3px;
   border-radius: 2px;
 }
-.on-light :focus-visible{ outline-color: #0E6B3C; }
+.on-light :focus-visible{ outline-color: #0A0B0D; }
 
 .skip-link{
   position: absolute; left: 12px; top: -100px; z-index: 200;
@@ -182,7 +181,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 }
 .on-light .sec-index{ color: var(--fg-d3); border-top-color: var(--line-d); }
 .sec-index b{ color: var(--accent); font-weight: 700; }
-.on-light .sec-index b{ color: #0E6B3C; }
+.on-light .sec-index b{ color: #0A0B0D; }
 
 .sec-title{ font-size: var(--t-h2); text-wrap: balance; }
 .sec-lede{
@@ -204,7 +203,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   line-height: 1.5;
 }
 .accent{ color: var(--accent); }
-.on-light .accent{ color: #0E6B3C; }
+.on-light .accent{ color: #0A0B0D; }
 .dim{ color: var(--fg-2); }
 .on-light .dim{ color: var(--fg-d2); }
 
@@ -239,7 +238,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   border-color: #000;
   box-shadow: 6px 6px 0 var(--btn-shadow);
 }
-.on-light .btn--primary{ --btn-shadow: #000; }
+.on-light .btn--primary{ --btn-shadow: #A3A7AE; background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .btn--primary:hover{ transform: translate(3px, 3px); box-shadow: 3px 3px 0 var(--btn-shadow); }
 .btn--primary:active{ transform: translate(6px, 6px); box-shadow: 0 0 0 var(--btn-shadow); }
 
@@ -250,7 +249,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 }
 .btn--ghost:hover{ border-color: var(--accent); color: var(--accent); }
 .on-light .btn--ghost{ color: var(--fg-d); border-color: var(--line-d2); }
-.on-light .btn--ghost:hover{ border-color: #0E6B3C; color: #0E6B3C; }
+.on-light .btn--ghost:hover{ border-color: #0A0B0D; color: #0A0B0D; }
 
 .btn--sm{ min-height: 40px; padding: 8px 16px; font-size: 0.8125rem; box-shadow: 4px 4px 0 var(--btn-shadow); }
 .btn--sm:hover{ transform: translate(2px,2px); box-shadow: 2px 2px 0 var(--btn-shadow); }
@@ -260,7 +259,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 /* ---------- 6  HEADER ---------------------------------------------------- */
 .site-header{
   position: sticky; top: 0; z-index: 60;
-  background: rgba(8,9,10,.86);
+  background: rgba(10,11,13,.86);
   -webkit-backdrop-filter: saturate(140%) blur(10px);
           backdrop-filter: saturate(140%) blur(10px);
   border-bottom: 1px solid var(--line);
@@ -270,19 +269,17 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   display: flex; align-items: center; justify-content: space-between; gap: 20px;
 }
 .brandmark{ display: flex; align-items: center; gap: 11px; min-width: 0; }
-/* The mark is a PNG that already carries its own green rounded square, so this
-   only sizes it — no background or radius of our own underneath. */
-.brandmark__glyph{
-  flex: none;
-  width: 30px; height: auto;
-  display: block;
-}
-.brandmark__text{ display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
-.brandmark__name{ font-weight: 700; font-size: 0.9375rem; letter-spacing: -0.02em; white-space: nowrap; }
+/* The logo file already holds the name, so only the line of work is set as text.
+   The gap is the logo's own clear space: a quarter of its height. */
+.brandmark__logo{ flex: none; width: auto; height: 36px; display: block; }
 .brandmark__role{
+  display: none; padding-left: 14px; border-left: 1px solid var(--line-2); margin-left: 3px;
   font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em;
   text-transform: uppercase; color: var(--fg-3); white-space: nowrap;
 }
+
+@media (min-width: 640px) and (max-width: 939px), (min-width: 1240px){ .brandmark__role{ display: block; } }
+.site-footer .brandmark__role{ display: block; }
 
 .site-nav{ display: none; align-items: center; gap: clamp(18px, 2.2vw, 34px); }
 .site-nav a{
@@ -686,7 +683,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 .adv__n{
   font-family: var(--mono); font-weight: 700;
   font-size: clamp(1.6rem, 3vw, 2.4rem); line-height: 1;
-  color: #0E6B3C; letter-spacing: -0.02em;
+  color: #0A0B0D; letter-spacing: -0.02em;
 }
 .adv__t{ margin-top: 14px; font-size: clamp(1.06rem, 1.4vw, 1.32rem); font-weight: 800; letter-spacing: -0.026em; }
 .adv__d{ margin-top: 11px; color: var(--fg-d2); max-width: 25.212em; }
@@ -694,7 +691,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   margin-top: 14px; display: inline-flex; align-items: center; gap: 8px;
   color: var(--fg-d3); border-bottom: 1px solid var(--line-d); padding-bottom: 4px;
 }
-.adv__ref:hover{ color: #0E6B3C; border-bottom-color: #0E6B3C; }
+.adv__ref:hover{ color: #0A0B0D; border-bottom-color: #0A0B0D; }
 
 .adv-note{
   margin-top: clamp(40px, 5vw, 70px);
@@ -738,7 +735,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   aspect-ratio: 4 / 5;
   object-fit: cover; object-position: center 22%;
   border: 2px solid var(--fg-d);
-  box-shadow: 12px 12px 0 var(--accent-deep);   /* zero blur — the signature */
+  box-shadow: 12px 12px 0 #A3A7AE;   /* zero blur — the signature */
   border-radius: 2px;
 }
 .about-portrait figcaption{
@@ -755,7 +752,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   font-weight: 600;
   line-height: 1.34;
   letter-spacing: -0.028em;
-  border-left: 3px solid var(--accent-deep);
+  border-left: 3px solid #0A0B0D;
   padding-left: clamp(16px, 1.8vw, 24px);
   max-width: 23em;
 }
@@ -868,12 +865,12 @@ body.is-locked{ overflow: hidden; }
   z-index: 70;
   width: 54px; height: 54px; border-radius: 50%;
   display: grid; place-items: center;
-  background: #25D366; color: #000;
+  background: var(--accent); color: #000;
   border: 2px solid #000;
   box-shadow: 4px 4px 0 rgba(0,0,0,.9);
   transition: transform 180ms ease, box-shadow 180ms ease, opacity 260ms ease, visibility 260ms;
 }
-.wa-float svg{ width: 26px; height: 26px; fill: #fff; }
+.wa-float svg{ width: 26px; height: 26px; fill: #000; }
 .wa-float:hover{ transform: translate(2px,2px); box-shadow: 2px 2px 0 rgba(0,0,0,.9); }
 .wa-float.is-hidden{ opacity: 0; visibility: hidden; pointer-events: none; }
 

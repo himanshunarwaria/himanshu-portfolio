@@ -44,13 +44,13 @@
 
 /* A label that travels with the pointer over things that can be opened, played or dragged.
    The system cursor stays visible; this is an addition, not a replacement. */
-.cursor-tag{position:fixed;z-index:4000;left:0;top:0;display:grid;place-items:center;min-width:4.5rem;height:4.5rem;padding:0 1.1rem;border-radius:999px;background:#d8ff33;color:#151713;font:500 .8rem/1 'Outfit','Segoe UI',sans-serif;letter-spacing:-.01em;white-space:nowrap;pointer-events:none;translate:var(--cx,-10rem) var(--cy,-10rem);scale:0;opacity:0;transform:translate(-50%,-50%);transition:scale .32s var(--ease-soft),opacity .2s linear;will-change:translate,scale}
+.cursor-tag{position:fixed;z-index:4000;left:0;top:0;display:grid;place-items:center;min-width:4.5rem;height:4.5rem;padding:0 1.1rem;border-radius:999px;background:#0a0b0d;color:#f2f4f6;box-shadow:0 0 0 1.5px #f2f4f6;font:500 .8rem/1 'Outfit','Segoe UI',sans-serif;letter-spacing:-.01em;white-space:nowrap;pointer-events:none;translate:var(--cx,-10rem) var(--cy,-10rem);scale:0;opacity:0;transform:translate(-50%,-50%);transition:scale .32s var(--ease-soft),opacity .2s linear;will-change:translate,scale}
 .cursor-tag.is-on{scale:1;opacity:1}
 .cursor-tag.is-down{scale:.86}
 @media (hover:none),(pointer:coarse){.cursor-tag{display:none}}
 
 /* Reading progress for long inner pages (motion.js adds the element). */
-.motion-progress{position:fixed;z-index:3000;inset:0 0 auto 0;height:3px;background:#d8ff33;transform-origin:0 50%;transform:scaleX(var(--page-progress,0));pointer-events:none}
+.motion-progress{position:fixed;z-index:3000;inset:0 0 auto 0;height:3px;background:#0a0b0d;transform-origin:0 50%;transform:scaleX(var(--page-progress,0));pointer-events:none}
 
 /* Marquees: a single row that drifts and answers to scroll speed. */
 [data-marquee]{overflow:hidden}

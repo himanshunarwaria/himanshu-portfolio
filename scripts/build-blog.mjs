@@ -7,6 +7,7 @@ import {origin,person,website} from './seo-config.mjs';
 import {analyticsTag} from './analytics.mjs';
 import {fontLinks} from './site-fonts.mjs';
 import {globalFooter} from './site-footer.mjs';
+import {logo,icons,themeColor,shareImage} from './brand.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const {articles}=JSON.parse(fs.readFileSync(path.join(root,'content/blog.json'),'utf8'));
@@ -29,7 +30,7 @@ const head=({title,description,keywords,canonical,ogTitle,ogDescription,ogImage,
   <meta name="description" content="${e(description)}">
 ${keywords?`  <meta name="keywords" content="${e(keywords)}">\n`:''}  <meta name="author" content="Himanshu Narwaria">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <meta name="theme-color" content="#f4f4ef">
+  ${themeColor}
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="${ogType}">
   <meta property="og:url" content="${canonical}">
@@ -43,8 +44,7 @@ ${keywords?`  <meta name="keywords" content="${e(keywords)}">\n`:''}  <meta name
   <meta name="twitter:title" content="${e(twitterTitle||ogTitle)}">
   <meta name="twitter:description" content="${e(twitterDescription||ogDescription)}">
   <meta name="twitter:image" content="${twitterImage||ogImage}">
-  <link rel="icon" type="image/png" href="${prefix}images/Icons/fav.png">
-  <link rel="apple-touch-icon" href="${prefix}images/Icons/fav.png">
+  ${icons(prefix)}
 ${fontLinks(prefix,'blog')}
   <link rel="stylesheet" href="${prefix}styles/blog.css">
   <link rel="stylesheet" href="${prefix}styles/site-footer.css">
@@ -54,7 +54,7 @@ ${fontLinks(prefix,'blog')}
 
 const header=(prefix,current)=>`  <header class="blog-header">
     <div class="blog-header-inner">
-      <a class="blog-brand" href="${prefix}" aria-label="Himanshu Narwaria, home"><span aria-hidden="true">HN</span>Himanshu Narwaria</a>
+      <a class="blog-brand" href="${prefix}" aria-label="Himanshu Narwaria, home">${logo(prefix)}</a>
       <nav class="blog-nav" aria-label="Primary navigation">
         <a href="${prefix}#work">Work</a>
         <a href="${prefix}services.html">Services</a>
@@ -221,7 +221,7 @@ ${cards}
 
 fs.writeFileSync(path.join(root,'blog/index.html'),shell({
   headHtml:head({title:indexTitle,description:indexDescription,keywords:'design blog, social media design, amazon listing design, freelance design, Himanshu Narwaria',
-    canonical:blogUrl,ogTitle:'Notes & insights',ogDescription:indexDescription,ogImage:origin+'/images/hero/og-cover.jpg',ogType:'website',prefix:'../',graph:indexGraph}),
+    canonical:blogUrl,ogTitle:'Notes & insights',ogDescription:indexDescription,ogImage:origin+'/'+shareImage,ogType:'website',prefix:'../',graph:indexGraph}),
   content:indexContent,prefix:'../'
 }));
 

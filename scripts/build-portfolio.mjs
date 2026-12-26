@@ -222,7 +222,7 @@ const stage=`<figure class="stage" id="stage" data-stage data-stage-long="${e(st
               </div>
             </div>
             <div class="stage-tools" aria-hidden="true"><span class="stage-swatch" style="--c:#0c0c0b"></span><span class="stage-swatch" style="--c:#f6f1e7"></span><span class="stage-swatch" style="--c:#c7a36b"></span><span class="stage-type">Aa<small>N A F U M E</small></span></div>
-            <span class="stage-pointer" aria-hidden="true"><svg viewBox="0 0 16 20" width="16" height="20"><path d="M1 1v15l4.2-3.6 2.6 6 2.4-1-2.6-6H13z" fill="#151713" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><b>Himanshu</b></span>
+            <span class="stage-pointer" aria-hidden="true"><svg viewBox="0 0 16 20" width="16" height="20"><path d="M1 1v15l4.2-3.6 2.6 6 2.4-1-2.6-6H13z" fill="#0a0b0d" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg><b>Himanshu</b></span>
             <div class="stage-code" aria-hidden="true"><p class="stage-code-tab">index.html</p><pre>${stageCode}</pre><p class="stage-term"><span class="stage-term-cmd">$ git push origin main</span><span class="stage-term-ok">✓ Live at nafume.com</span></p></div>
             <div class="stage-brief" aria-hidden="true"><p class="stage-brief-tag">Brief · NAFUME · D2C perfume</p><p class="stage-brief-line"><span>Sell a perfume to someone</span><span>who can’t smell it.</span></p><ul><li>The photograph gets the whole frame</li><li>Type: a name and one action</li><li>Cart, confirmed over WhatsApp</li></ul></div>
           </div>

@@ -9,12 +9,12 @@
     "ogType": "website",
     "ogTitle": "Website Case Studies — Himanshu Narwaria",
     "ogDescription": "Website design and development case studies — travel, e-commerce, studio, restaurant, and education projects.",
-    "ogImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "ogImage": "https://www.himanshunarwaria.in/images/brand/share.jpg",
     "ogImageAlt": "Website Case Studies — Himanshu Narwaria",
     "twitterCard": "summary_large_image",
     "twitterTitle": "Website Case Studies — Himanshu Narwaria",
     "twitterDescription": "Website design and development case studies — travel, e-commerce, studio, restaurant, and education projects.",
-    "twitterImage": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+    "twitterImage": "https://www.himanshunarwaria.in/images/brand/share.jpg",
     "schema": {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -22,7 +22,7 @@
       "url": "https://www.himanshunarwaria.in/websites.html",
       "name": "Website Case Studies — Himanshu Narwaria",
       "description": "Website design and development case studies by Himanshu Narwaria — Padma Shree Travels, NAFUME, Xavik Labs, Pankhuri, and a UPSC quiz app. Real projects, live links.",
-      "image": "https://www.himanshunarwaria.in/images/hero/og-cover.jpg",
+      "image": "https://www.himanshunarwaria.in/images/brand/share.jpg",
       "inLanguage": "en",
       "creator": {
         "@type": "Person",
