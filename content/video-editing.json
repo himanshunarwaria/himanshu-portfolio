@@ -6,25 +6,25 @@
   "prices": {
     "en": {
       "currency": "USD",
-      "ad2d": 1500,
-      "ad3d": 2400,
-      "explainer": 950,
-      "short": 200,
-      "monthly": 1500,
-      "storyboard": 300,
-      "round": 50,
-      "minute": 400
+      "ad2d": 1050,
+      "ad3d": 1680,
+      "explainer": 665,
+      "short": 140,
+      "monthly": 1050,
+      "storyboard": 210,
+      "round": 35,
+      "minute": 280
     },
     "hi": {
       "currency": "INR",
-      "ad2d": 139000,
-      "ad3d": 222000,
-      "explainer": 88000,
-      "short": 18500,
-      "monthly": 139000,
-      "storyboard": 28000,
-      "round": 4600,
-      "minute": 37000
+      "ad2d": 97300,
+      "ad3d": 155400,
+      "explainer": 61600,
+      "short": 12950,
+      "monthly": 97300,
+      "storyboard": 19600,
+      "round": 3220,
+      "minute": 25900
     }
   },
   "videos": {
