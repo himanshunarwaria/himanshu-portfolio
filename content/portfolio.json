@@ -373,7 +373,7 @@
       "discipline": "AI film direction, editing & sound",
       "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
       "image": {
-        "src": "AI-FILM/assets/posters/kavya-store.jpg",
+        "src": "AI-FILM/assets/posters/kavya-store.webp",
         "width": 720,
         "height": 1280,
         "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
@@ -1077,7 +1077,7 @@
       "discipline": "AI film direction, editing & sound",
       "summary": "A 71-second story for a Mumbai payments business. Concept, production, edit, grade, and sound.",
       "image": {
-        "src": "AI-FILM/assets/posters/kavya-store.jpg",
+        "src": "AI-FILM/assets/posters/kavya-store.webp",
         "width": 720,
         "height": 1280,
         "alt": "The Kavya Enterprises shopfront in a Mumbai mall, two men walking in past the payments signage."
@@ -1100,7 +1100,7 @@
       "discipline": "Kavya Pay · 0:50 · Client work",
       "summary": "A home-set narrative with the payment journey held inside the frame.",
       "image": {
-        "src": "AI-FILM/assets/posters/kavya-app.jpg",
+        "src": "AI-FILM/assets/posters/kavya-app.webp",
         "width": 720,
         "height": 1280,
         "alt": "Hands holding a phone showing the Kavya Pay payment screen mid-transaction, in a warm home interior."
@@ -1123,7 +1123,7 @@
       "discipline": "Self-initiated AI scene study",
       "summary": "A self-initiated scene study exploring a moving crowd, close focus, and golden-hour light.",
       "image": {
-        "src": "AI-FILM/assets/posters/market-street.jpg",
+        "src": "AI-FILM/assets/posters/market-street.webp",
         "width": 1280,
         "height": 720,
         "alt": "A man walking toward camera through a crowded market street at golden hour, faces and stalls falling out of focus behind him."
@@ -1134,6 +1134,126 @@
         "height": 9
       },
       "caseStudy": "AI-FILM/#work",
+      "curated": false
+    },
+    {
+      "id": "typing",
+      "title": "Typing…",
+      "type": "film",
+      "series": "home",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:24",
+      "summary": "Papa asked a question 11 months ago. Three typing dots act out what gets in the way of an answer.",
+      "image": {
+        "src": "images/home-films/typing-card.webp",
+        "width": 540,
+        "height": 960,
+        "alt": "A message from Papa asks “Have you eaten?”, sent 11 months ago. Below it, three typing dots wait: two are cracked."
+      },
+      "video": {
+        "src": "videos/home-films/typing-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/home-films/typing-wide.mp4",
+          "poster": "images/home-films/typing-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#home-films",
+      "curated": false
+    },
+    {
+      "id": "the-roof-leaks",
+      "title": "The roof leaks",
+      "type": "film",
+      "series": "home",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:28",
+      "summary": "A rainy night, two leaking roofs, and two neighbours who can’t stand each other’s noise. Then the rain stops.",
+      "image": {
+        "src": "images/home-films/the-roof-leaks-card.webp",
+        "width": 540,
+        "height": 960,
+        "alt": "An old man lies on a cot under a leaking tiled roof at night. Drops in his bucket throw rings of lamplight on the blue wall."
+      },
+      "video": {
+        "src": "videos/home-films/the-roof-leaks-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/home-films/the-roof-leaks-wide.mp4",
+          "poster": "images/home-films/the-roof-leaks-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#home-films",
+      "curated": false
+    },
+    {
+      "id": "count-the-bounces",
+      "title": "Count the bounces",
+      "type": "film",
+      "series": "home",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:27",
+      "summary": "Count how many times the ball hits the floor. It is harder than it looks.",
+      "image": {
+        "src": "images/home-films/count-the-bounces-card.webp",
+        "width": 540,
+        "height": 960,
+        "alt": "Two hands hold a red ball with a white stripe in an empty room. The floor says “Count the bounces.”"
+      },
+      "video": {
+        "src": "videos/home-films/count-the-bounces-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/home-films/count-the-bounces-wide.mp4",
+          "poster": "images/home-films/count-the-bounces-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#home-films",
+      "curated": false
+    },
+    {
+      "id": "power-cut",
+      "title": "Power cut",
+      "type": "film",
+      "series": "home",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:30",
+      "summary": "The lights go out, the phones go down, and a family plays with shadows on the wall.",
+      "image": {
+        "src": "images/home-films/power-cut-card.webp",
+        "width": 540,
+        "height": 960,
+        "alt": "A family of four sits by a candle, seen from behind, making hand shadows on the wall beside a framed portrait."
+      },
+      "video": {
+        "src": "videos/home-films/power-cut-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/home-films/power-cut-wide.mp4",
+          "poster": "images/home-films/power-cut-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#home-films",
       "curated": false
     }
   ]

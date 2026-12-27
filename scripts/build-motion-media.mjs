@@ -24,17 +24,23 @@ const webp=(source,target,filter,quality=62)=>{
   made.push(target);
 };
 
-// 1. Silent preview loops for the three homepage films. Short, small, and never the film
-//    itself: the full film still loads only when someone presses play.
+// 1. Silent preview loops for the homepage films. Short, small, and never the film itself:
+//    the full film still loads only when someone presses play. The four "Home" films keep
+//    their previews beside them, and each loop is chosen so it gives nothing away.
+//    "Count the bounces" has none on purpose: any moving part of it shows what the viewer is
+//    meant to miss, so its card stays a still picture.
 const previews=[
   {id:'kavya-pay',source:'AI-FILM/assets/videos/Kavya (4).mp4',start:25.5,length:6,size:'432:768'},
   {id:'in-the-app',source:'AI-FILM/assets/videos/Kavya (3).mp4',start:0.4,length:6,size:'432:768'},
-  {id:'market-street',source:'AI-FILM/assets/videos/Action (1).mp4',start:5.6,length:4.4,size:'768:432'}
+  {id:'market-street',source:'AI-FILM/assets/videos/Action (1).mp4',start:5.6,length:4.4,size:'768:432'},
+  {id:'typing',source:'videos/home-films/typing-tall.mp4',start:4.6,length:3.4,size:'360:640',crf:30,dir:'videos/home-films/previews'},
+  {id:'the-roof-leaks',source:'videos/home-films/the-roof-leaks-tall.mp4',start:4.5,length:3,size:'360:640',crf:37,dir:'videos/home-films/previews'},
+  {id:'power-cut',source:'videos/home-films/power-cut-tall.mp4',start:8.3,length:3,size:'360:640',crf:32,dir:'videos/home-films/previews'}
 ];
 for(const clip of previews){
-  const target=`AI-FILM/assets/previews/${clip.id}.mp4`;
+  const target=`${clip.dir||'AI-FILM/assets/previews'}/${clip.id}.mp4`;
   fs.mkdirSync(path.dirname(at(target)),{recursive:true});
-  ffmpeg(['-ss',String(clip.start),'-t',String(clip.length),'-i',at(clip.source),'-an','-vf',`scale=${clip.size}:flags=lanczos,fps=24,format=yuv420p`,'-c:v','libx264','-preset','veryslow','-crf','30','-profile:v','main','-movflags','+faststart',at(target)]);
+  ffmpeg(['-ss',String(clip.start),'-t',String(clip.length),'-i',at(clip.source),'-an','-vf',`scale=${clip.size}:flags=lanczos,fps=24,format=yuv420p`,'-c:v','libx264','-preset','veryslow','-crf',String(clip.crf||30),'-profile:v','main','-movflags','+faststart',at(target)]);
   made.push(target);
 }
 

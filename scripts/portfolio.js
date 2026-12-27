@@ -230,11 +230,14 @@
     error.hidden = true;
     player.hidden = type !== 'film'; galleryImage.hidden = type === 'film'; galleryControls.hidden = type === 'film';
     if (type === 'film') {
-      player.poster = project.image.src;
-      player.src = project.video.src;
-      player.style.aspectRatio = `${project.video.width} / ${project.video.height}`;
+      // Some films exist in two shapes: the wide cut fills a landscape screen, the tall one a phone.
+      const wide = project.video.wide;
+      const cut = wide && matchMedia('(min-aspect-ratio: 1/1)').matches ? wide : project.video;
+      player.poster = cut.poster || project.image.src;
+      player.src = cut.src;
+      player.style.aspectRatio = `${cut.width} / ${cut.height}`;
       player.muted = false;
-      original.href = project.video.src;
+      original.href = cut.src;
       caption.textContent = project.summary;
     } else { imageIndex = 0; showImage(); }
     dialog.showModal();

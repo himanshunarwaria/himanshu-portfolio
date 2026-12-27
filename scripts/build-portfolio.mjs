@@ -133,8 +133,13 @@ const sized=file=>{
 };
 const caseFacts=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/case-studies.json'),'utf8')).projects.map(project=>[project.slug,project]));
 const everything=new Map([...data.films,...data.projects].map(project=>[project.id,project]));
-const previewFor=id=>{const file=`AI-FILM/assets/previews/${id}.mp4`;return fs.existsSync(path.join(root,file))?file:'';};
+const previewFor=id=>['AI-FILM/assets/previews','videos/home-films/previews'].map(dir=>`${dir}/${id}.mp4`).find(file=>fs.existsSync(path.join(root,file)))||'';
 const pad=n=>String(n).padStart(2,'0');
+// Films with series "home" are one set of four and get their own row under the client films.
+// Their tall cut is the default; portfolio.js opens the wide cut on landscape screens.
+const leadFilms=data.films.filter(film=>film.series!=='home'),homeFilms=data.films.filter(film=>film.series==='home');
+for(const film of homeFilms)for(const file of [film.video.wide.src,film.video.wide.poster])if(!fs.existsSync(path.join(root,file)))throw Error('Missing film file: '+file);
+const seriesCard=p=>`<li class="film-series-card" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${previewFor(p.id)?` data-preview="${e(previewFor(p.id))}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><p class="eyebrow">${e(p.discipline)}</p><h4>${e(p.title)}</h4><p>${e(p.summary)}</p></li>`;
 
 // The four websites each get a full scene. Colours are taken from the sites themselves;
 // role and build facts come from content/case-studies.json so there is one source for them.
@@ -279,8 +284,12 @@ const main=`<main id="main-content" tabindex="-1">
     <div class="films-marquee" data-marquee aria-hidden="true"><div data-marquee-track><span>Direction</span><span>Editing</span><span>AI production</span><span>Grade</span><span>Sound</span></div></div>
     <div class="container">
     <div class="section-heading-row"><div><p class="eyebrow">02 / Films & motion</p><h2 id="films-title" data-split>Stories with<br>a little more movement.</h2></div><div data-reveal><p>Direction, editing, and AI production. Real client work alongside clearly labelled scene studies.</p>${link('AI-FILM/','Explore all films','class="text-link"')}</div></div>
-    <div class="film-grid">${data.films.map((p,i)=>{const preview=previewFor(p.id);return `<article class="film-card${i===0?' film-feature':''}${p.image.width>p.image.height?' film-card--landscape':''}" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${preview?` data-preview="${e(preview)}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><div><p class="eyebrow">${i===0?'Kavya Pay · 1:11 · Client work':e(p.discipline)}</p><h3>${e(p.title)}</h3><p>${e(p.summary)}</p>${link(p.video.src,'Play film',`class="film-play" data-play="${p.id}"`)}</div></article>`;}).join('')}</div>
-    <p class="film-note">Posters play a short silent preview. The full film loads when you press play. ${link('AI-FILM/clips/','Browse the visual experiments')}</p>
+    <div class="film-grid">${leadFilms.map((p,i)=>{const preview=previewFor(p.id);return `<article class="film-card${i===0?' film-feature':''}${p.image.width>p.image.height?' film-card--landscape':''}" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${preview?` data-preview="${e(preview)}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><div><p class="eyebrow">${i===0?'Kavya Pay · 1:11 · Client work':e(p.discipline)}</p><h3>${e(p.title)}</h3><p>${e(p.summary)}</p>${link(p.video.src,'Play film',`class="film-play" data-play="${p.id}"`)}</div></article>`;}).join('')}</div>
+    <div class="film-series" id="home-films" role="group" aria-labelledby="home-films-title">
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="home-films-title">Home, in four films</h3></div><div><p>Four short animated stories about home, with almost no words. Personal work, not made for a client. Best with the sound on.</p>${link('video-editing.html#home-films','See all four films large','class="text-link"')}</div></div>
+      <ol class="film-series-grid">${homeFilms.map(seriesCard).join('')}</ol>
+    </div>
+    <p class="film-note">Most posters play a short silent preview. The full film loads when you press play. ${link('AI-FILM/clips/','Browse the visual experiments')}</p>
   </div></section>
 
   <section class="section services-section" id="services" aria-labelledby="services-title"><div class="container">

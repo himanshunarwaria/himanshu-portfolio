@@ -236,7 +236,7 @@
   },
   {
     "slug": "video-editing",
-    "updated": "2026-12-24",
+    "updated": "2026-12-27",
     "name": "Video editing",
     "title": "Video Editing Services | Himanshu Narwaria",
     "description": "Video editing by Himanshu Narwaria in Agra for reels, YouTube, brand stories, and ads. Clear pacing, captions, sound, and platform-ready delivery.",
@@ -265,6 +265,17 @@
       ],
       "credits": [
         {"video": "Sarkhel robot", "work": "Bust of Admiral Kanhoji Angre", "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg", "by": "Krishna Chaitanya Velaga", "licence": "CC BY-SA 4.0", "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/", "changes": "cut out, cropped, and colour-graded"}
+      ]
+    },
+    "films": {
+      "eyebrow": "Concept films",
+      "heading": "Home, in four films",
+      "intro": "Four short animated stories about home, with almost no words. This is personal work, not made for a client. The sound was made for each film too, so please turn it on.",
+      "items": [
+        {"file": "typing", "title": "Typing…", "alt": "Typing…, a short animated concept film", "tag": "3D animation · 0:24", "text": "Papa asked a question 11 months ago. Three typing dots act out what gets in the way of an answer."},
+        {"file": "the-roof-leaks", "title": "The roof leaks", "alt": "The roof leaks, a short animated concept film", "tag": "3D animation · 0:28", "text": "A rainy night, two leaking roofs, and two neighbours who can’t stand each other’s noise. Then the rain stops."},
+        {"file": "count-the-bounces", "title": "Count the bounces", "alt": "Count the bounces, a short animated concept film", "tag": "3D animation · 0:27", "text": "Count how many times the ball hits the floor. It is harder than it looks."},
+        {"file": "power-cut", "title": "Power cut", "alt": "Power cut, a short animated concept film", "tag": "2D animation · 0:30", "text": "The lights go out, the phones go down, and a family plays with shadows on the wall. Then Grandmother raises her hands."}
       ]
     },
     "deliverables": [

@@ -323,6 +323,15 @@ button{color:inherit}
 .film-card>div>p:not(.eyebrow){margin-top:.8rem;color:var(--night-soft);font-size:.9rem;line-height:1.7}
 .film-card .eyebrow{font-size:.58rem}
 .film-play{display:inline-flex;align-items:center;gap:1rem;min-height:44px;margin-top:.75rem;font-size:.84rem;color:var(--paper)}
+.film-series{margin-top:clamp(3.5rem,6vw,5.5rem);padding-top:clamp(2rem,3.5vw,3rem);border-top:1px solid #232529}
+.film-series-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:1rem clamp(2rem,4vw,4rem);align-items:end;margin-bottom:clamp(1.75rem,3vw,2.5rem)}
+.film-series-head h3{margin-top:.75rem;font-size:clamp(2rem,4vw,3.4rem);font-weight:500;line-height:1.05;letter-spacing:-.05em}
+.film-series-head>div>p:not(.eyebrow){color:var(--night-soft);font-size:.94rem;line-height:1.7}
+.film-series-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(1rem,2vw,1.75rem);margin:0;padding:0;list-style:none}
+.film-series-card{min-width:0}
+.film-series-card .eyebrow{margin-top:1rem;font-size:.58rem}
+.film-series-card h4{margin-top:.5rem;font-size:1.25rem;line-height:1.2;font-weight:500;letter-spacing:-.03em}
+.film-series-card>p:not(.eyebrow){margin-top:.55rem;color:var(--night-soft);font-size:.88rem;line-height:1.65}
 .film-note{display:flex;flex-wrap:wrap;gap:.25rem 1rem;align-items:center;margin-top:2.5rem;padding-top:1rem;border-top:1px solid #232529;font-size:.76rem;color:var(--night-soft)}
 .film-note a{display:inline-flex;gap:.5rem;align-items:center;min-height:44px;color:#f2f4f6}
 
@@ -515,6 +524,8 @@ button{color:inherit}
   .site-scene h3{font-size:clamp(2.2rem,9vw,3.6rem)}
   .film-grid{grid-template-columns:minmax(0,1fr)}
   .film-feature{grid-row:auto}
+  .film-series-head{grid-template-columns:minmax(0,1fr);align-items:start}
+  .film-series-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.25rem}
   .service-row{grid-template-columns:1.1fr 1.1fr .5fr;gap:1rem}
   .service-row-title{gap:.6rem}
   .engage-grid{grid-template-columns:minmax(0,1fr)}
@@ -566,6 +577,9 @@ button{color:inherit}
   .film-card--landscape{grid-template-columns:minmax(0,1fr)}
   .film-feature h3{font-size:1.6rem}
   .film-card>div>p:not(.eyebrow){font-size:.84rem}
+  .film-series-grid{gap:1.75rem .9rem}
+  .film-series-card h4{font-size:1.1rem}
+  .film-series-card>p:not(.eyebrow){font-size:.82rem;line-height:1.55}
   .play-mark{width:2.9rem;height:2.9rem}
   .service-row{grid-template-columns:minmax(0,1fr) 6.5rem;gap:1rem;padding-block:1.5rem}
   .service-row-title{grid-column:1/-1}
