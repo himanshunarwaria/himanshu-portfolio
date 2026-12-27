@@ -267,17 +267,41 @@
         {"video": "Sarkhel robot", "work": "Bust of Admiral Kanhoji Angre", "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg", "by": "Krishna Chaitanya Velaga", "licence": "CC BY-SA 4.0", "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/", "changes": "cut out, cropped, and colour-graded"}
       ]
     },
-    "films": {
-      "eyebrow": "Concept films",
-      "heading": "Home, in four films",
-      "intro": "Four short animated stories about home, with almost no words. This is personal work, not made for a client. The sound was made for each film too, so please turn it on.",
-      "items": [
-        {"file": "typing", "title": "Typing…", "alt": "Typing…, a short animated concept film", "tag": "3D animation · 0:24", "text": "Papa asked a question 11 months ago. Three typing dots act out what gets in the way of an answer."},
-        {"file": "the-roof-leaks", "title": "The roof leaks", "alt": "The roof leaks, a short animated concept film", "tag": "3D animation · 0:28", "text": "A rainy night, two leaking roofs, and two neighbours who can’t stand each other’s noise. Then the rain stops."},
-        {"file": "count-the-bounces", "title": "Count the bounces", "alt": "Count the bounces, a short animated concept film", "tag": "3D animation · 0:27", "text": "Count how many times the ball hits the floor. It is harder than it looks."},
-        {"file": "power-cut", "title": "Power cut", "alt": "Power cut, a short animated concept film", "tag": "2D animation · 0:30", "text": "The lights go out, the phones go down, and a family plays with shadows on the wall. Then Grandmother raises her hands."}
-      ]
-    },
+    "films": [
+      {
+        "id": "home-films",
+        "dir": "home-films",
+        "eyebrow": "Concept films",
+        "heading": "Home, in four films",
+        "intro": "Four short animated stories about home, with almost no words. This is personal work, not made for a client. The sound was made for each film too, so please turn it on.",
+        "items": [
+          {"file": "typing", "title": "Typing…", "alt": "Typing…, a short animated concept film", "tag": "3D animation · 0:24", "text": "Papa asked a question 11 months ago. Three typing dots act out what gets in the way of an answer."},
+          {"file": "the-roof-leaks", "title": "The roof leaks", "alt": "The roof leaks, a short animated concept film", "tag": "3D animation · 0:28", "text": "A rainy night, two leaking roofs, and two neighbours who can’t stand each other’s noise. Then the rain stops."},
+          {"file": "count-the-bounces", "title": "Count the bounces", "alt": "Count the bounces, a short animated concept film", "tag": "3D animation · 0:27", "text": "Count how many times the ball hits the floor. It is harder than it looks."},
+          {"file": "power-cut", "title": "Power cut", "alt": "Power cut, a short animated concept film", "tag": "2D animation · 0:30", "text": "The lights go out, the phones go down, and a family plays with shadows on the wall. Then Grandmother raises her hands."}
+        ]
+      },
+      {
+        "id": "more-films",
+        "dir": "motion-films",
+        "columns": 3,
+        "eyebrow": "Concept films",
+        "heading": "Nine more short films",
+        "intro": "Five ideas that only work because they move, then four studies: packaging, type, an app, and science. This is personal work too, and the two brands are made up. The last four have no sound.",
+        "credit": "Moon map in One face: NASA.",
+        "items": [
+          {"file": "dont-pause", "title": "Don’t pause", "alt": "Don’t pause, a short animated concept film", "tag": "Motion illusion · 0:15", "text": "Press play and there is a tiger. Press pause and there is only orange static."},
+          {"file": "understood-twice", "title": "Understood twice", "alt": "Understood twice, a short animated concept film", "tag": "3D animation · 0:12", "text": "A cup of chai breaks, and two lamps turn the same pieces into two words: चाय and TEA."},
+          {"file": "it-only-spins", "title": "It only spins", "alt": "It only spins, a short animated concept film", "tag": "2D animation · 0:15", "text": "A painted disc of elephants, peacocks, and lotus flowers. Nothing on it moves until it spins."},
+          {"file": "play-it-backwards", "title": "Play it backwards", "alt": "Play it backwards, a short animated concept film", "tag": "3D animation · 0:13", "text": "A birthday cake has a very bad day. Then the same pictures run backwards."},
+          {"file": "three-claps-and-a-wave", "title": "Three claps and a wave", "alt": "Three claps and a wave, a short animated concept film", "tag": "Kinetic type · 0:14", "text": "Teentaal, a 16-beat tabla rhythm, drawn in Hindi letters. Heavy strokes are heavy letters."},
+          {"file": "flat-to-shelf", "title": "Flat to shelf", "alt": "Flat to shelf, a short animated concept film", "tag": "Product film · 0:14 · Silent", "text": "A flat label curls into a cold brew can and ends as a shop listing. The brand is made up."},
+          {"file": "principles", "title": "Principles", "alt": "Principles, a short animated concept film", "tag": "Kinetic type · 0:13 · Silent", "text": "One bouncing ball runs through the rules of animation, and each word acts out its own."},
+          {"file": "paisa-paudha", "title": "Paisa Paudha", "alt": "Paisa Paudha, a short animated concept film", "tag": "App promo · 0:14 · Silent", "text": "A made-up savings app where every saving grows a leaf."},
+          {"file": "one-face", "title": "One face", "alt": "One face, a short animated concept film", "tag": "Science explainer · 0:15 · Silent", "text": "Why we always see the same side of the Moon, in one camera move."}
+        ]
+      }
+    ],
     "deliverables": [
       ["Reels and short-form edits", "A focused opening, clear pacing, readable captions, and a closing action suited to the platform and the content."],
       ["YouTube and brand videos", "A structured edit of supplied interviews, presentations, or brand footage, with supporting titles and transitions."],

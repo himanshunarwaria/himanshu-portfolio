@@ -136,9 +136,9 @@
       "discipline": "Brand identity & social creative",
       "summary": "A considered visual identity, carried through the restaurant’s everyday communication.",
       "image": {
-        "src": "images/social-media/nomme/image-13.webp",
-        "width": 900,
-        "height": 1126,
+        "src": "images/social-media/nomme/image-13-720.webp",
+        "width": 720,
+        "height": 901,
         "alt": "Nomme Kitchen & Coffee Theatre Instagram design by Himanshu Narwaria"
       },
       "gallery": [
@@ -233,9 +233,9 @@
       "discipline": "Financial creative & market explainers",
       "summary": "Market events explained for retail investors, in the brands they already buy.",
       "image": {
-        "src": "images/social-media/tradejini/image-1.webp",
-        "width": 900,
-        "height": 900,
+        "src": "images/social-media/tradejini/image-1-720.webp",
+        "width": 720,
+        "height": 720,
         "alt": "TradeJini carousel cover explaining a Nestle India stock split"
       },
       "caseStudy": "tradejini.html",
@@ -252,9 +252,9 @@
       "discipline": "Admissions & campaign creative",
       "summary": "Parent-facing admissions creative for an IIT-JEE and NEET coaching institute.",
       "image": {
-        "src": "images/social-media/navodayan/image-1.webp",
-        "width": 900,
-        "height": 900,
+        "src": "images/social-media/navodayan/image-1-720.webp",
+        "width": 720,
+        "height": 720,
         "alt": "Navodayan Academy scholarship post with student result cards"
       },
       "caseStudy": "navodayan.html",
@@ -303,9 +303,9 @@
       "discipline": "Amazon listing design",
       "summary": "A visual product story for bamboo towels, from material to daily use.",
       "image": {
-        "src": "images/listing/mush/Picture86.webp",
-        "width": 1080,
-        "height": 716,
+        "src": "images/listing/mush/Picture86-720.webp",
+        "width": 720,
+        "height": 477,
         "alt": "MUSH listing design"
       },
       "gallery": [
@@ -1018,9 +1018,9 @@
       "discipline": "Amazon listing design",
       "summary": "Custom Car Cover — protection features · install guide",
       "image": {
-        "src": "images/listing/carbinic/Picture88.webp",
-        "width": 1080,
-        "height": 700,
+        "src": "images/listing/carbinic/Picture88-720.webp",
+        "width": 720,
+        "height": 467,
         "alt": "Carbinic Amazon listing design by Himanshu Narwaria"
       },
       "caseStudy": "listing/listing-carbinic.html",
@@ -1254,6 +1254,276 @@
         }
       },
       "caseStudy": "video-editing.html#home-films",
+      "curated": false
+    },
+    {
+      "id": "dont-pause",
+      "title": "Don’t pause",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:15",
+      "summary": "Press play and there is a tiger. Press pause and there is only orange static.",
+      "image": {
+        "src": "images/motion-films/dont-pause-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "Orange, black and cream squares spell out: There is a tiger in this picture. Press play."
+      },
+      "video": {
+        "src": "videos/motion-films/dont-pause-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/dont-pause-wide.mp4",
+          "poster": "images/motion-films/dont-pause-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "understood-twice",
+      "title": "Understood twice",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:12",
+      "summary": "A cup of chai breaks, and two lamps turn the same pieces into two words: चाय and TEA.",
+      "image": {
+        "src": "images/motion-films/understood-twice-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "Broken pieces of a clay cup hang in the air and throw two shadows on the wall: चाय and TEA."
+      },
+      "video": {
+        "src": "videos/motion-films/understood-twice-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/understood-twice-wide.mp4",
+          "poster": "images/motion-films/understood-twice-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "it-only-spins",
+      "title": "It only spins",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:15",
+      "summary": "A painted disc of elephants, peacocks, and lotus flowers. Nothing on it moves until it spins.",
+      "image": {
+        "src": "images/motion-films/it-only-spins-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A spinning rangoli disc with elephants, peacocks and lotus flowers around its edge."
+      },
+      "video": {
+        "src": "videos/motion-films/it-only-spins-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/it-only-spins-wide.mp4",
+          "poster": "images/motion-films/it-only-spins-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "play-it-backwards",
+      "title": "Play it backwards",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:13",
+      "summary": "A birthday cake has a very bad day. Then the same pictures run backwards.",
+      "image": {
+        "src": "images/motion-films/play-it-backwards-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A collapsed grey birthday cake with one pink tear, beside the words Bad day? and STRESSED."
+      },
+      "video": {
+        "src": "videos/motion-films/play-it-backwards-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/play-it-backwards-wide.mp4",
+          "poster": "images/motion-films/play-it-backwards-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "three-claps-and-a-wave",
+      "title": "Three claps and a wave",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:14",
+      "summary": "Teentaal, a 16-beat tabla rhythm, drawn in Hindi letters. Heavy strokes are heavy letters.",
+      "image": {
+        "src": "images/motion-films/three-claps-and-a-wave-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A wall of small Hindi letters in red, yellow and black that together form one giant letter."
+      },
+      "video": {
+        "src": "videos/motion-films/three-claps-and-a-wave-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/three-claps-and-a-wave-wide.mp4",
+          "poster": "images/motion-films/three-claps-and-a-wave-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "flat-to-shelf",
+      "title": "Flat to shelf",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:14",
+      "summary": "A flat label curls into a cold brew can and ends as a shop listing. The brand is made up.",
+      "image": {
+        "src": "images/motion-films/flat-to-shelf-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A yellow cold brew can with the made-up brand name Neend Nahi in Hindi and English."
+      },
+      "video": {
+        "src": "videos/motion-films/flat-to-shelf-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/flat-to-shelf-wide.mp4",
+          "poster": "images/motion-films/flat-to-shelf-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "principles",
+      "title": "Principles",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:13",
+      "summary": "One bouncing ball runs through the rules of animation, and each word acts out its own.",
+      "image": {
+        "src": "images/motion-films/principles-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "The words follow-through beside a black ball and its dotted path."
+      },
+      "video": {
+        "src": "videos/motion-films/principles-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/principles-wide.mp4",
+          "poster": "images/motion-films/principles-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "paisa-paudha",
+      "title": "Paisa Paudha",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:14",
+      "summary": "A made-up savings app where every saving grows a leaf.",
+      "image": {
+        "src": "images/motion-films/paisa-paudha-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A phone showing the made-up savings app Paisa Paudha, with a plant growing out of its screen."
+      },
+      "video": {
+        "src": "videos/motion-films/paisa-paudha-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/paisa-paudha-wide.mp4",
+          "poster": "images/motion-films/paisa-paudha-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
+      "curated": false
+    },
+    {
+      "id": "one-face",
+      "title": "One face",
+      "type": "film",
+      "series": "more",
+      "categories": [
+        "visual"
+      ],
+      "discipline": "Concept film · 0:15",
+      "summary": "Why we always see the same side of the Moon, in one camera move.",
+      "image": {
+        "src": "images/motion-films/one-face-card.webp",
+        "width": 324,
+        "height": 576,
+        "alt": "A full Moon under the question: Why always the same face?"
+      },
+      "video": {
+        "src": "videos/motion-films/one-face-tall.mp4",
+        "width": 9,
+        "height": 16,
+        "wide": {
+          "src": "videos/motion-films/one-face-wide.mp4",
+          "poster": "images/motion-films/one-face-wide.webp",
+          "width": 16,
+          "height": 9
+        }
+      },
+      "caseStudy": "video-editing.html#more-films",
       "curated": false
     }
   ]

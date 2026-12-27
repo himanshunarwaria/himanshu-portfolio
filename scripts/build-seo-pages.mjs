@@ -80,20 +80,21 @@ ${x.rows.map(r=>`      <p class="edit-row-label">${e(r.label)}</p>
 ${r.items.map(v=>'        '+showcaseItem(v)).join('\n')}
       </ul>`).join('\n')}${(x.credits||[]).map(c=>'\n      '+showcaseCredit(c)).join('')}
     </section>`;
-// Optional film series under the showcase, from a "films" block in content/services.json. Every film
-// exists wide and tall (videos/home-films/<file>-wide.mp4 and -tall.mp4, posters in images/home-films/).
+// Optional film series, above the showcase, from the "films" list in content/services.json. Each series
+// names its folder; every film exists wide and tall (videos/<dir>/<file>-wide.mp4 and -tall.mp4, posters
+// in images/<dir>/).
 // The page shows the wide cut, and a sideways row of tall ones on phones; the script below plays
 // whichever shape the frame has, so only that file is downloaded.
-const filmItem=(v,i,all)=>`<li><figure class="edit-card"><div class="edit-frame"><video src="videos/home-films/${e(v.file)}-wide.mp4" data-tall="videos/home-films/${e(v.file)}-tall.mp4" preload="none" playsinline controls aria-label="${e(v.alt)}"></video><button class="edit-play" type="button" aria-label="Play ${e(v.title)}"><picture><source media="(max-width: 620px)" srcset="images/home-films/${e(v.file)}-tall.webp"><img src="images/home-films/${e(v.file)}-wide.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><span aria-hidden="true">▶</span></button></div><figcaption><h3>${e(v.title)}</h3><span class="edit-tag">${i+1} of ${all.length} · ${e(v.tag)}</span><p>${e(v.text)}</p></figcaption></figure></li>`;
-const films=x=>`
-    <section class="edit-showcase" id="home-films" aria-labelledby="home-films-title">
+const filmItem=(v,i,all,dir)=>`<li><figure class="edit-card"><div class="edit-frame"><video src="videos/${dir}/${e(v.file)}-wide.mp4" data-tall="videos/${dir}/${e(v.file)}-tall.mp4" preload="none" playsinline controls aria-label="${e(v.alt)}"></video><button class="edit-play" type="button" aria-label="Play ${e(v.title)}"><picture><source media="(max-width: 620px)" srcset="images/${dir}/${e(v.file)}-tall.webp"><img src="images/${dir}/${e(v.file)}-wide.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></picture><span aria-hidden="true">▶</span></button></div><figcaption><h3>${e(v.title)}</h3><span class="edit-tag">${i+1} of ${all.length} · ${e(v.tag)}</span><p>${e(v.text)}</p></figcaption></figure></li>`;
+const filmSeries=x=>`
+    <section class="edit-showcase" id="${x.id}" aria-labelledby="${x.id}-title">
       <div class="edit-showcase-heading">
-        <div><p class="directory-eyebrow">${e(x.eyebrow)}</p><h2 id="home-films-title">${e(x.heading)}</h2></div>
+        <div><p class="directory-eyebrow">${e(x.eyebrow)}</p><h2 id="${x.id}-title">${e(x.heading)}</h2></div>
         <div><p>${e(x.intro)}</p></div>
       </div>
-      <ol class="edit-grid edit-grid--films">
-${x.items.map((v,i,all)=>'        '+filmItem(v,i,all)).join('\n')}
-      </ol>
+      <ol class="edit-grid edit-grid--films${x.columns===3?' edit-grid--three':''}">
+${x.items.map((v,i,all)=>'        '+filmItem(v,i,all,x.dir)).join('\n')}
+      </ol>${x.credit?`\n      <p class="edit-credits">${e(x.credit)}</p>`:''}
     </section>`;
 const showcaseExtra={head:'\n  <link rel="stylesheet" href="styles/video-showcase.css">',foot:`
   <script>
@@ -139,7 +140,7 @@ const rules=x=>`
     <section class="service-section" aria-labelledby="rules-title"><div class="service-section-heading"><p class="directory-eyebrow">${e(x.eyebrow)}</p><h2 id="rules-title">${e(x.heading)}</h2><p>${e(x.intro)}</p></div><div><div class="service-deliverables">${x.items.map(([title,text])=>`<article><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join('')}</div><p class="listing-sources">Checked on ${e(x.sources.checked)} against Amazon’s guides to ${x.sources.links.map(([label,href])=>`<a href="${e(href)}" target="_blank" rel="noopener noreferrer">${e(label)}</a>`).join(' and ')}.</p></div></section>`;
 const galleryExtra={head:'\n  <link rel="stylesheet" href="styles/listing-showcase.css">',foot:''};
 // Each showcase supplies its own call to action in the hero; pages without one point at the brief.
-const heroCta=s=>s.showcase?['#selected-edits',s.showcase.cta,'↓']:s.gallery?['#selected-work',s.gallery.cta,'↓']:['#project-contact','Discuss your project','↗'];
+const heroCta=s=>s.films?['#'+s.films[0].id,'Watch my films','↓']:s.showcase?['#selected-edits',s.showcase.cta,'↓']:s.gallery?['#selected-work',s.gallery.cta,'↓']:['#project-contact','Discuss your project','↗'];
 for(const s of services){
   const file=s.slug+'.html';
   const graph=[serviceEntity(s),{'@type':'WebPage','@id':origin+'/'+file+'#webpage',url:origin+'/'+file,name:s.title,description:s.description,inLanguage:'en',isPartOf:{'@id':website['@id']},mainEntity:{'@id':origin+'/'+file+'#service'},author:ref},crumbs([['Home','/'],['Services','/services.html'],[s.name,'/'+file]])];
@@ -147,7 +148,7 @@ for(const s of services){
     <section class="service-hero" aria-labelledby="service-title">
       <div><p class="directory-eyebrow">${e(s.eyebrow||s.name+' · Agra, India')}</p>${roleBadge}<h1 id="service-title">${e(s.headline)}</h1><p class="directory-lead">${e(s.intro)}</p>${(([href,label,arrow])=>`<a class="directory-button" href="${href}">${e(label)} <span aria-hidden="true">${arrow}</span></a>`)(heroCta(s))}</div>
       <aside class="service-fit"><span class="service-fit-symbol" aria-hidden="true">✳</span><h2>A good fit for</h2><p>${e(s.fit)}</p><a href="about.html">Work directly with Himanshu <span aria-hidden="true">↗</span></a></aside>
-    </section>${s.showcase?showcase(s.showcase):''}${s.films?films(s.films):''}${s.gallery?gallery(s.gallery):''}
+    </section>${(s.films||[]).map(filmSeries).join('')}${s.showcase?showcase(s.showcase):''}${s.gallery?gallery(s.gallery):''}
     <section class="service-section" aria-labelledby="deliverables-title"><div class="service-section-heading"><p class="directory-eyebrow">The scope</p><h2 id="deliverables-title">What I can help with</h2><p>We agree on the deliverables, review rounds, and handoff before work begins.</p></div><div class="service-deliverables">${s.deliverables.map(([title,text])=>`<article><h3>${e(title)}</h3><p>${e(text)}</p></article>`).join('')}</div></section>${s.rules?rules(s.rules):''}
     <section class="service-section" aria-labelledby="process-title"><div class="service-section-heading"><p class="directory-eyebrow">The process</p><h2 id="process-title">How we’ll work together</h2></div><ol class="service-process">${s.approach.map(([title,text])=>`<li><h3>${e(title)}</h3><p>${e(text)}</p></li>`).join('')}</ol></section>
     <section class="service-brief" aria-labelledby="brief-title"><h2 id="brief-title">What to include in your brief</h2><p>${e(s.inputs)}</p></section>

@@ -26,20 +26,23 @@
 .edit-card p{margin-top:.5rem;color:#5c6068;font-size:.92rem;line-height:1.65}
 .edit-showcase .edit-credits{margin-top:-1rem;color:#5c6068;font-size:.8rem;line-height:1.6}
 .edit-credits a{text-decoration:underline;text-underline-offset:.15em}
-/* The film series: two wide films a row, and on phones one row of tall ones to swipe through. */
+/* The film series: two or three wide films a row, and on phones one row of tall ones to swipe through. */
 .edit-grid--films{grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 1.5rem}
+.edit-grid--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.edit-grid--three .edit-play{align-items:flex-start;justify-content:flex-start;padding:.8rem}
+.edit-grid--three .edit-play span{width:2.75rem;height:2.75rem;font-size:.95rem}
 .edit-grid--films .edit-frame{aspect-ratio:16/9}
 .edit-grid--films .edit-frame video{object-fit:contain}
 .edit-play picture{position:absolute;inset:0}
 .edit-play img{display:block;width:100%;height:100%;object-fit:cover}
 .edit-play picture+span{position:relative}
 /* The posters carry words and faces in the middle, so the play button sits in the corner. */
-.edit-grid--films .edit-play{align-items:flex-end;justify-content:flex-start;padding:1rem}
+.edit-grid--films:not(.edit-grid--three) .edit-play{align-items:flex-end;justify-content:flex-start;padding:1rem}
 @media(scripting:none){.edit-play{display:none}}
 /* Tablets: keep each row on one line; the narrowest vertical cards show the title and tag only. */
-@media(min-width:621px) and (max-width:1064px){.edit-grid{gap:1rem}.edit-grid--vertical{grid-template-columns:repeat(4,minmax(0,1fr))}.edit-grid--wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:621px) and (max-width:1064px){.edit-grid{gap:1rem}.edit-grid--films{row-gap:2rem}.edit-grid--three .edit-play{padding:.5rem}.edit-grid--three .edit-play span{width:2rem;height:2rem;font-size:.7rem}.edit-grid--vertical{grid-template-columns:repeat(4,minmax(0,1fr))}.edit-grid--wide{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:621px) and (max-width:900px){.edit-grid--vertical .edit-card p{display:none}}
 @media(max-width:620px){.edit-showcase{padding-block:2.5rem}.edit-showcase-heading{margin-bottom:1.75rem}.edit-grid--vertical{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.edit-card p{display:none}.edit-play span{width:3rem;height:3rem;font-size:1rem}}
-@media(max-width:620px){.edit-grid--films{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76%;gap:1rem;margin-inline:calc(50% - 50vw);padding:0 calc(50vw - 50%) .75rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}.edit-grid--films>li{scroll-snap-align:center}.edit-grid--films .edit-frame{aspect-ratio:9/16}.edit-grid--films .edit-card p{display:block}.edit-grid--films .edit-play span{width:4rem;height:4rem;font-size:1.25rem}}
+@media(max-width:620px){.edit-grid--films+.edit-credits{margin-top:0}.edit-grid--films{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76%;gap:1rem;margin-inline:calc(50% - 50vw);padding:0 calc(50vw - 50%) .75rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain}.edit-grid--films>li{scroll-snap-align:center}.edit-grid--films .edit-frame{aspect-ratio:9/16}.edit-grid--films .edit-card p{display:block}.edit-grid--films:not(.edit-grid--three) .edit-play span{width:4rem;height:4rem;font-size:1.25rem}.edit-grid--three .edit-play span{width:3rem;height:3rem;font-size:1rem}}
 @media(prefers-reduced-motion:reduce){.edit-play span{transition:none}}
 @media print{.edit-showcase{display:none}}

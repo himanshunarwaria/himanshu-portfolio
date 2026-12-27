@@ -135,10 +135,11 @@ const caseFacts=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/case-
 const everything=new Map([...data.films,...data.projects].map(project=>[project.id,project]));
 const previewFor=id=>['AI-FILM/assets/previews','videos/home-films/previews'].map(dir=>`${dir}/${id}.mp4`).find(file=>fs.existsSync(path.join(root,file)))||'';
 const pad=n=>String(n).padStart(2,'0');
-// Films with series "home" are one set of four and get their own row under the client films.
-// Their tall cut is the default; portfolio.js opens the wide cut on landscape screens.
-const leadFilms=data.films.filter(film=>film.series!=='home'),homeFilms=data.films.filter(film=>film.series==='home');
-for(const film of homeFilms)for(const file of [film.video.wide.src,film.video.wide.poster])if(!fs.existsSync(path.join(root,file)))throw Error('Missing film file: '+file);
+// The films section opens with the concept films: series "home" (four large cards), then series
+// "more" (a strip of nine small ones). Client films follow. A concept film's tall cut is the default; portfolio.js opens the wide cut on landscape screens.
+const leadFilms=data.films.filter(film=>film.series!=='home'),homeFilms=data.films.filter(film=>film.series==='home'),moreFilms=data.films.filter(film=>film.series==='more');
+for(const film of [...homeFilms,...moreFilms])for(const file of [film.video.wide.src,film.video.wide.poster])if(!fs.existsSync(path.join(root,file)))throw Error('Missing film file: '+file);
+const stripCard=p=>`<li><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play" aria-label="Play ${e(p.title)}">${img(p.image)}</a><h4>${e(p.title)}</h4><p><span aria-hidden="true">▶</span> ${e(p.discipline.split(' · ').pop())}</p></li>`;
 const seriesCard=p=>`<li class="film-series-card" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${previewFor(p.id)?` data-preview="${e(previewFor(p.id))}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><p class="eyebrow">${e(p.discipline)}</p><h4>${e(p.title)}</h4><p>${e(p.summary)}</p></li>`;
 
 // The four websites each get a full scene. Colours are taken from the sites themselves;
@@ -261,12 +262,31 @@ const main=`<main id="main-content" tabindex="-1">
     </div>
     ${stage}
   </div>
-  <div class="container hero-foot"><p class="hero-place">Agra, India · Working worldwide</p><p class="hero-clock" data-clock hidden>Agra <span data-clock-time></span> IST</p><a class="hero-scroll" href="#work">Scroll <span aria-hidden="true">↓</span></a></div>
+  <div class="container hero-foot"><p class="hero-place">Agra, India · Working worldwide</p><p class="hero-clock" data-clock hidden>Agra <span data-clock-time></span> IST</p><a class="hero-scroll" href="#films">Scroll <span aria-hidden="true">↓</span></a></div>
   <div class="ribbon" data-marquee data-marquee-drag data-marquee-hover="pause" data-marquee-speed="34" data-cursor-drag aria-hidden="true"><div class="ribbon-track" data-marquee-track>${ribbon}</div></div>
   </section>
 
+  <section class="section films-section" id="films" aria-labelledby="films-title" data-curtain>
+    <div class="films-marquee" data-marquee aria-hidden="true"><div data-marquee-track><span>Animation</span><span>Direction</span><span>Editing</span><span>AI production</span><span>Grade</span><span>Sound</span></div></div>
+    <div class="container">
+    <div class="section-heading-row"><div><p class="eyebrow">01 / Films & motion</p><h2 id="films-title" data-split>Stories with<br>a little more movement.</h2></div><div data-reveal><p>Thirteen animated films of my own come first. Client films and AI scene studies follow.</p><a href="#client-films" class="text-link">Go to client films <span aria-hidden="true">↓</span></a></div></div>
+    <div class="film-series" id="home-films" role="group" aria-labelledby="home-films-title">
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="home-films-title">Home, in four films</h3></div><div><p>Four short animated stories about home, with almost no words. Personal work, not made for a client. Best with the sound on.</p>${link('video-editing.html#home-films','See all four films large','class="text-link"')}</div></div>
+      <ol class="film-series-grid">${homeFilms.map(seriesCard).join('')}</ol>
+    </div>
+    <div class="film-series" id="more-films" role="group" aria-labelledby="more-films-title">
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="more-films-title">Nine more short films</h3></div><div><p>Small ideas in motion, 12 to 15 seconds each. Personal work, and the two brands are made up.</p>${link('video-editing.html#more-films','See all nine large','class="text-link"')}</div></div>
+      <ol class="film-strip" data-reveal>${moreFilms.map(stripCard).join('')}</ol>
+    </div>
+    <div class="film-series" id="client-films" role="group" aria-labelledby="client-films-title">
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Client films & AI studies</p><h3 id="client-films-title">Directed, edited, delivered.</h3></div><div><p>Real client work alongside a clearly labelled scene study.</p>${link('AI-FILM/','Explore all AI films','class="text-link"')}</div></div>
+    <div class="film-grid">${leadFilms.map((p,i)=>{const preview=previewFor(p.id);return `<article class="film-card${i===0?' film-feature':''}${p.image.width>p.image.height?' film-card--landscape':''}" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${preview?` data-preview="${e(preview)}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><div><p class="eyebrow">${i===0?'Kavya Pay · 1:11 · Client work':e(p.discipline)}</p><h4>${e(p.title)}</h4><p>${e(p.summary)}</p>${link(p.video.src,'Play film',`class="film-play" data-play="${p.id}"`)}</div></article>`;}).join('')}</div>
+    </div>
+    <p class="film-note">Some posters play a short silent preview. The full film loads when you press play. ${link('AI-FILM/clips/','Browse the visual experiments')}</p>
+  </div></section>
+
   <section class="section selected-work" id="work" aria-labelledby="work-title"><div class="container">
-    <div class="section-heading-row"><div><p class="eyebrow">01 / The portfolio</p><h2 id="work-title" data-split>Selected work<span class="work-title-dot" aria-hidden="true">.</span></h2></div><p data-reveal>Four websites, designed, built and deployed.<br>Then the brand creative: social, listings and ads.</p></div>
+    <div class="section-heading-row"><div><p class="eyebrow">02 / The portfolio</p><h2 id="work-title" data-split>Selected work<span class="work-title-dot" aria-hidden="true">.</span></h2></div><p data-reveal>Four websites, designed, built and deployed.<br>Then the brand creative: social, listings and ads.</p></div>
     <div class="site-scenes" id="work-sites">${websites.map(siteScene).join('\n')}</div>
 
     <div class="creative" id="work-creative">
@@ -278,18 +298,6 @@ const main=`<main id="main-content" tabindex="-1">
     </div>
 
     <nav class="collection-links" id="work-collections" aria-label="Complete work collections">${collections.map(([href,label])=>link(href,label)).join('')}</nav>
-  </div></section>
-
-  <section class="section films-section" id="films" aria-labelledby="films-title" data-curtain>
-    <div class="films-marquee" data-marquee aria-hidden="true"><div data-marquee-track><span>Direction</span><span>Editing</span><span>AI production</span><span>Grade</span><span>Sound</span></div></div>
-    <div class="container">
-    <div class="section-heading-row"><div><p class="eyebrow">02 / Films & motion</p><h2 id="films-title" data-split>Stories with<br>a little more movement.</h2></div><div data-reveal><p>Direction, editing, and AI production. Real client work alongside clearly labelled scene studies.</p>${link('AI-FILM/','Explore all films','class="text-link"')}</div></div>
-    <div class="film-grid">${leadFilms.map((p,i)=>{const preview=previewFor(p.id);return `<article class="film-card${i===0?' film-feature':''}${p.image.width>p.image.height?' film-card--landscape':''}" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${preview?` data-preview="${e(preview)}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><div><p class="eyebrow">${i===0?'Kavya Pay · 1:11 · Client work':e(p.discipline)}</p><h3>${e(p.title)}</h3><p>${e(p.summary)}</p>${link(p.video.src,'Play film',`class="film-play" data-play="${p.id}"`)}</div></article>`;}).join('')}</div>
-    <div class="film-series" id="home-films" role="group" aria-labelledby="home-films-title">
-      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="home-films-title">Home, in four films</h3></div><div><p>Four short animated stories about home, with almost no words. Personal work, not made for a client. Best with the sound on.</p>${link('video-editing.html#home-films','See all four films large','class="text-link"')}</div></div>
-      <ol class="film-series-grid">${homeFilms.map(seriesCard).join('')}</ol>
-    </div>
-    <p class="film-note">Most posters play a short silent preview. The full film loads when you press play. ${link('AI-FILM/clips/','Browse the visual experiments')}</p>
   </div></section>
 
   <section class="section services-section" id="services" aria-labelledby="services-title"><div class="container">
