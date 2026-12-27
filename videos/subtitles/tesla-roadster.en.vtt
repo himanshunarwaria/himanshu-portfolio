@@ -1,0 +1,346 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.000 --> 00:00:03.420 line:1%
+Remember this electric sports car
+Elon Musk launched in 2017?
+
+2
+00:00:03.480 --> 00:00:06.240 line:1%
+Now Tesla has turned it
+into something like a flying rocket.
+
+3
+00:00:06.280 --> 00:00:09.030 line:1%
+You must be wondering:
+how did they make this car fly?
+
+4
+00:00:09.070 --> 00:00:12.450 line:1%
+Before we get to that,
+let's see which car this is.
+
+5
+00:00:12.490 --> 00:00:15.310 line:1%
+It's the Tesla Roadster
+with the SpaceX package,
+
+6
+00:00:15.350 --> 00:00:20.400 line:1%
+which uses very special automotive and
+aerospace tech that defies physics.
+
+7
+00:00:20.480 --> 00:00:24.500 line:1%
+This is no normal sports car. It's a car
+that moves through the air by itself.
+
+8
+00:00:24.550 --> 00:00:28.580 line:1%
+After 9 years of research, Elon Musk
+gave it a cold-gas thruster system,
+
+9
+00:00:28.620 --> 00:00:30.680 line:1%
+so it does aerial flips
+
+10
+00:00:30.720 --> 00:00:33.540 line:1%
+and can stay 360 degrees upside down
+without moving.
+
+11
+00:00:33.590 --> 00:00:36.610 line:1%
+And the craziest part: in Texas,
+in front of everyone,
+
+12
+00:00:36.650 --> 00:00:40.970 line:1%
+Elon Musk used this technology to flip
+the car in mid-air, and it went viral.
+
+13
+00:00:41.010 --> 00:00:43.700 line:1%
+But how did they pull off this magic?
+
+14
+00:00:43.760 --> 00:00:46.080 line:1%
+As the car began to climb the loop,
+
+15
+00:00:46.120 --> 00:00:49.420 line:1%
+the heavy electric fans under it
+sucked out all the air.
+
+16
+00:00:49.480 --> 00:00:51.640 line:1%
+The side seals stuck to the ground,
+
+17
+00:00:51.700 --> 00:00:54.060 line:1%
+and that created a vacuum
+under the car.
+
+18
+00:00:54.100 --> 00:00:58.560 line:1%
+But how can a vacuum
+keep the car stuck to the ramp?
+
+19
+00:00:58.600 --> 00:01:02.300 line:1%
+The vacuum makes the air pressure
+under the car very low,
+
+20
+00:01:02.340 --> 00:01:05.120 line:1%
+while the pressure above it
+stays the same.
+
+21
+00:01:05.160 --> 00:01:09.060 line:1%
+That difference makes the air above
+push the car with double force,
+
+22
+00:01:09.100 --> 00:01:10.780 line:1%
+so it stays stuck to the ramp.
+
+23
+00:01:10.820 --> 00:01:12.890 line:1%
+We call this suction force.
+
+24
+00:01:12.930 --> 00:01:15.590 line:1%
+It's stronger than the gravity
+acting on the car,
+
+25
+00:01:15.630 --> 00:01:17.510 line:1%
+so the car doesn't slip at any angle.
+
+26
+00:01:17.550 --> 00:01:19.800 line:1%
+But now for the most interesting part
+of this story.
+
+27
+00:01:19.850 --> 00:01:23.560 line:1%
+The concept comes from a 1978 F1 car
+called the Fan Car.
+
+28
+00:01:23.600 --> 00:01:25.380 line:1%
+It too had a big fan at the back
+
+29
+00:01:25.420 --> 00:01:27.400 line:1%
+that pulled air from under the car.
+
+30
+00:01:27.440 --> 00:01:30.560 line:1%
+But the FIA banned it
+for being so fast.
+
+31
+00:01:30.600 --> 00:01:33.000 line:1%
+Now Tesla has made that fan electric.
+
+32
+00:01:33.040 --> 00:01:35.240 line:1%
+The craziest moment of the demo came
+
+33
+00:01:35.280 --> 00:01:38.400 line:1%
+when the car rose 20 metres
+and did a mid-air flip. But how?
+
+34
+00:01:38.450 --> 00:01:41.800 line:1%
+No human can do this flip
+with a normal steering wheel.
+
+35
+00:01:41.840 --> 00:01:45.080 line:1%
+So this car has a military-grade
+flight controller system
+
+36
+00:01:45.120 --> 00:01:46.800 line:1%
+that took over automatically.
+
+37
+00:01:46.840 --> 00:01:50.320 line:1%
+As the car moved forward,
+its underbody vacuum fans shut off
+
+38
+00:01:50.360 --> 00:01:53.980 line:1%
+and SpaceX's cold-gas thrusters came on,
+lifting the car up.
+
+39
+00:01:54.040 --> 00:01:57.360 line:1%
+The car's IMU and gyroscope sensors
+measured its angle,
+
+40
+00:01:57.400 --> 00:01:59.500 line:1%
+calculated within microseconds,
+
+41
+00:01:59.540 --> 00:02:02.320 line:1%
+and switched on the nozzles
+at its corners and sides.
+
+42
+00:02:02.360 --> 00:02:05.340 line:1%
+As pressurised air burst from the
+upside-down car's nozzles,
+
+43
+00:02:05.380 --> 00:02:07.860 line:1%
+by Newton's third law
+the car flipped over in the air.
+
+44
+00:02:07.900 --> 00:02:11.620 line:1%
+But with all that pressure,
+how did it come down safely?
+
+45
+00:02:11.660 --> 00:02:14.360 line:1%
+When the car was about 3 metres
+above the ground,
+
+46
+00:02:14.400 --> 00:02:17.680 line:1%
+the thrusters under it fired air
+again at supersonic speed.
+
+47
+00:02:17.720 --> 00:02:21.460 line:1%
+These powerful air blasts created
+a strong air cushion below,
+
+48
+00:02:21.500 --> 00:02:23.980 line:1%
+which gave a huge upward thrust
+
+49
+00:02:24.020 --> 00:02:26.020 line:1%
+that completely countered gravity.
+
+50
+00:02:26.060 --> 00:02:28.180 line:1%
+The car's full weight became very light,
+
+51
+00:02:28.220 --> 00:02:30.300 line:1%
+and it landed very gently.
+
+52
+00:02:30.340 --> 00:02:32.820 line:1%
+But where did the air come from,
+you ask?
+
+53
+00:02:32.860 --> 00:02:37.560 line:1%
+The car has 2 tanks inside,
+filled with air at 10,000 PSI.
+
+54
+00:02:37.600 --> 00:02:40.740 line:1%
+And the most amazing part? The car runs
+on a Full Self-Driving chip
+
+55
+00:02:40.780 --> 00:02:42.720 line:1%
+that helps protect you from accidents.
+
+56
+00:02:42.760 --> 00:02:46.420 line:1%
+So if you hit the emergency brake
+at 300 km/h,
+
+57
+00:02:46.460 --> 00:02:49.200 line:1%
+this FSD chip will turn on
+the front thrusters.
+
+58
+00:02:49.240 --> 00:02:52.420 line:1%
+They'll blast air forward,
+and the car will stop at once.
+
+59
+00:02:52.460 --> 00:02:55.410 line:1%
+What's more, this Roadster is made
+for luxury car fans,
+
+60
+00:02:55.450 --> 00:02:59.210 line:1%
+to give them a superhuman, space-like
+driving experience on the ground.
+
+61
+00:02:59.250 --> 00:03:01.030 line:1%
+But this is no ordinary car.
+
+62
+00:03:01.070 --> 00:03:03.710 line:1%
+It's a machine with SpaceX technology,
+
+63
+00:03:03.750 --> 00:03:06.810 line:1%
+Optimus robot parts
+and an FSD chip for a brain.
+
+64
+00:03:06.850 --> 00:03:10.930 line:1%
+Just imagine: when this Tesla Roadster
+Rocket hits the road in 2028,
+
+65
+00:03:10.970 --> 00:03:13.530 line:1%
+the whole history of manually driven
+cars will have changed.
+
+66
+00:03:13.570 --> 00:03:16.950 line:1%
+Because this will be the world's last
+and best manually driven car.
+
+67
+00:03:17.000 --> 00:03:19.120 line:1%
+After it, Tesla won't make any car
+
+68
+00:03:19.160 --> 00:03:21.870 line:1%
+that needs a steering wheel, pedals
+or a driver.
+
+69
+00:03:21.920 --> 00:03:24.840 line:1%
+After making this Roadster
+an iconic engineering marvel,
+
+70
+00:03:24.880 --> 00:03:29.200 line:1%
+Musk will put 100% of his focus
+on fully autonomous, self-driving cars.
+
+71
+00:03:29.240 --> 00:03:31.140 line:1%
+And their next target is insane:
+
+72
+00:03:31.180 --> 00:03:33.940 line:1%
+to run this car at exactly
+half the speed of sound.
+
+73
+00:03:33.980 --> 00:03:37.050 line:1%
+That means a top speed
+of more than 600 km/h.

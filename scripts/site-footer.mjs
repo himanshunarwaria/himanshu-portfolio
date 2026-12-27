@@ -17,6 +17,7 @@ export const footerGroups=[
   ]],
   ['Services',[
     ['services.html','All services'],
+    ['video-editing.html','Video editing'],
     ['amazon-listing-design.html','Amazon listing design'],
     ['web-design.html','Web design'],
     ['social-media-management.html','Social media management'],

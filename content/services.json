@@ -237,97 +237,9 @@
   {
     "slug": "video-editing",
     "updated": "2026-12-27",
+    "page": "scripts/build-video-editing.mjs",
     "name": "Video editing",
-    "title": "Video Editing Services | Himanshu Narwaria",
-    "description": "Video editing by Himanshu Narwaria in Agra for reels, YouTube, brand stories, and ads. Clear pacing, captions, sound, and platform-ready delivery.",
-    "headline": "Video editing that gets to the point.",
-    "intro": "I’m Himanshu Narwaria, a designer and video editor based in Agra, India. I turn supplied footage into focused stories for social media, YouTube, product launches, and brand campaigns.",
-    "summary": "Reels, brand stories, and longer edits shaped around the message and the viewer.",
-    "fit": "For creators and businesses with footage to edit, a story to clarify, or a longer recording that needs a useful set of shorter clips.",
-    "showcase": {
-      "cta": "Watch my edits",
-      "eyebrow": "Recent work",
-      "heading": "Selected edits",
-      "intro": "Shorts that passed a million views, YouTube explainers, and animated ads for a travel company. I edited or animated every one of them.",
-      "offer": ["New here?", "Send me one long video and I’ll cut a free sample reel from it."],
-      "rows": [
-        {"label": "Reels · 9:16", "layout": "vertical", "items": [
-          {"file": "iron-man-reactor", "title": "Iron Man reactor", "alt": "Iron Man reactor, YouTube Short", "tag": "3.4M views on YouTube", "text": "A 73-second Hindi Short about a homemade Iron Man reactor. Quick cuts, short captions, and labelled shots make the science easy."},
-          {"file": "sarkhel-robot", "title": "Sarkhel robot", "alt": "Sarkhel robot, YouTube Short", "tag": "1.3M views on YouTube", "text": "A 96-second Short about a student-built combat robot, with split screens, tracked callouts, and a 3D model of its weapon."},
-          {"file": "ghadi-ad", "title": "Ghadi", "alt": "Ghadi, 3D animated ad for Padma Shree Travels", "tag": "3D animated ad", "text": "For Padma Shree Travels: a giant clock rushes a Taj Mahal trip until the cab takes it away. Modelled and animated in 3D."},
-          {"file": "raat-ko-neend-ad", "title": "Raat Ko Neend", "alt": "Raat Ko Neend, motion graphics ad for Padma Shree Travels", "tag": "Motion graphics ad", "text": "For Padma Shree Travels: one phone screen tells the whole story, from a worried 10 pm message to sunrise on the beat drop."}
-        ]},
-        {"label": "Widescreen · 16:9", "layout": "wide", "items": [
-          {"file": "kaun-kaun-ad", "title": "Kaun Kaun", "alt": "Kaun Kaun, 3D animated ad for Padma Shree Travels", "tag": "3D animated ad", "text": "For Padma Shree Travels: a booking box turns into the family’s cab, in one 3D set with one unbroken camera move."},
-          {"file": "quantum-link", "title": "Quantum link", "alt": "Quantum link, Hindi YouTube explainer", "tag": "YouTube explainer · 2:44", "text": "A Hindi explainer that makes quantum communication easy to follow, with map animation, split screens, and a 3D globe."},
-          {"file": "tesla-roadster", "title": "Flying Tesla Roadster", "alt": "Flying Tesla Roadster, Hindi YouTube explainer", "tag": "YouTube explainer · 3:37", "text": "A Hindi explainer on how the car hangs upside down, flips, and lands, told with animated diagrams and highlighted captions."}
-        ]}
-      ],
-      "credits": [
-        {"video": "Sarkhel robot", "work": "Bust of Admiral Kanhoji Angre", "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg", "by": "Krishna Chaitanya Velaga", "licence": "CC BY-SA 4.0", "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/", "changes": "cut out, cropped, and colour-graded"}
-      ]
-    },
-    "films": [
-      {
-        "id": "home-films",
-        "dir": "home-films",
-        "eyebrow": "Concept films",
-        "heading": "Home, in four films",
-        "intro": "Four short animated stories about home, with almost no words. This is personal work, not made for a client. The sound was made for each film too, so please turn it on.",
-        "items": [
-          {"file": "typing", "title": "Typing…", "alt": "Typing…, a short animated concept film", "tag": "3D animation · 0:24", "text": "Papa asked a question 11 months ago. Three typing dots act out what gets in the way of an answer."},
-          {"file": "the-roof-leaks", "title": "The roof leaks", "alt": "The roof leaks, a short animated concept film", "tag": "3D animation · 0:28", "text": "A rainy night, two leaking roofs, and two neighbours who can’t stand each other’s noise. Then the rain stops."},
-          {"file": "count-the-bounces", "title": "Count the bounces", "alt": "Count the bounces, a short animated concept film", "tag": "3D animation · 0:27", "text": "Count how many times the ball hits the floor. It is harder than it looks."},
-          {"file": "power-cut", "title": "Power cut", "alt": "Power cut, a short animated concept film", "tag": "2D animation · 0:30", "text": "The lights go out, the phones go down, and a family plays with shadows on the wall. Then Grandmother raises her hands."}
-        ]
-      },
-      {
-        "id": "more-films",
-        "dir": "motion-films",
-        "columns": 3,
-        "eyebrow": "Concept films",
-        "heading": "Nine more short films",
-        "intro": "Five ideas that only work because they move, then four studies: packaging, type, an app, and science. This is personal work too, and the two brands are made up. The last four have no sound.",
-        "credit": "Moon map in One face: NASA.",
-        "items": [
-          {"file": "dont-pause", "title": "Don’t pause", "alt": "Don’t pause, a short animated concept film", "tag": "Motion illusion · 0:15", "text": "Press play and there is a tiger. Press pause and there is only orange static."},
-          {"file": "understood-twice", "title": "Understood twice", "alt": "Understood twice, a short animated concept film", "tag": "3D animation · 0:12", "text": "A cup of chai breaks, and two lamps turn the same pieces into two words: चाय and TEA."},
-          {"file": "it-only-spins", "title": "It only spins", "alt": "It only spins, a short animated concept film", "tag": "2D animation · 0:15", "text": "A painted disc of elephants, peacocks, and lotus flowers. Nothing on it moves until it spins."},
-          {"file": "play-it-backwards", "title": "Play it backwards", "alt": "Play it backwards, a short animated concept film", "tag": "3D animation · 0:13", "text": "A birthday cake has a very bad day. Then the same pictures run backwards."},
-          {"file": "three-claps-and-a-wave", "title": "Three claps and a wave", "alt": "Three claps and a wave, a short animated concept film", "tag": "Kinetic type · 0:14", "text": "Teentaal, a 16-beat tabla rhythm, drawn in Hindi letters. Heavy strokes are heavy letters."},
-          {"file": "flat-to-shelf", "title": "Flat to shelf", "alt": "Flat to shelf, a short animated concept film", "tag": "Product film · 0:14 · Silent", "text": "A flat label curls into a cold brew can and ends as a shop listing. The brand is made up."},
-          {"file": "principles", "title": "Principles", "alt": "Principles, a short animated concept film", "tag": "Kinetic type · 0:13 · Silent", "text": "One bouncing ball runs through the rules of animation, and each word acts out its own."},
-          {"file": "paisa-paudha", "title": "Paisa Paudha", "alt": "Paisa Paudha, a short animated concept film", "tag": "App promo · 0:14 · Silent", "text": "A made-up savings app where every saving grows a leaf."},
-          {"file": "one-face", "title": "One face", "alt": "One face, a short animated concept film", "tag": "Science explainer · 0:15 · Silent", "text": "Why we always see the same side of the Moon, in one camera move."}
-        ]
-      }
-    ],
-    "deliverables": [
-      ["Reels and short-form edits", "A focused opening, clear pacing, readable captions, and a closing action suited to the platform and the content."],
-      ["YouTube and brand videos", "A structured edit of supplied interviews, presentations, or brand footage, with supporting titles and transitions."],
-      ["Sound and visual consistency", "Basic audio cleanup, level balancing, colour correction, and music placement appropriate to the agreed scope."],
-      ["Versions and exports", "Agreed aspect ratios, caption treatments, and delivery formats. Cutdowns and alternate openings can be planned as a set."]
-    ],
-    "approach": [
-      ["Find the story", "We define the audience, platform, final length, key message, and what must stay in or out of the edit."],
-      ["Review the rough cut", "I assemble the story and pacing first. Your consolidated feedback helps resolve structural changes before finishing."],
-      ["Finish and deliver", "Titles, sound, colour, and exports follow the approved cut, with a final check of captions and on-screen information."]
-    ],
-    "inputs": "Send the footage, any script or transcript, brand assets, reference videos, target platform, desired duration, and deadline. Tell me whether captions, voiceover, music sourcing, or additional footage are required.",
-    "proofHeading": "Explore my film and design work",
-    "proofIntro": "My AI film portfolio shows generated footage shaped into finished sequences. The design galleries provide additional visual context; your supplied-footage edit is scoped around its own brief.",
-    "proof": [
-      {"label": "AI film production portfolio", "href": "AI-FILM/"},
-      {"label": "Social media design portfolio", "href": "social-media.html"},
-      {"label": "Campaign and advertising design", "href": "meta-ads.html"}
-    ],
-    "faqs": [
-      ["Do you edit reels and YouTube videos?", "Yes. The edit is planned for the format, audience, footage, and intended length. A short reel and a longer interview require different pacing and review time."],
-      ["Is filming included?", "This service focuses on editing supplied footage. If a project needs a shoot, voice recording, stock footage, or generated visuals, those needs are discussed separately in the brief."],
-      ["Can one video become several social clips?", "Yes. We can plan a main edit and a set of cutdowns, choosing moments that work as standalone stories and adapting captions and framing for each format."],
-      ["How long does an edit take?", "The schedule depends on footage length and condition, edit complexity, the number of versions, and review rounds. I confirm a timeline after reviewing the material."]
-    ],
-    "related": ["ai-video-production", "social-media-management", "graphic-design"]
+    "summary": "Shorts, YouTube videos and animated ads: cutting, captions, motion graphics, 3D and sound, with package prices."
   },
   {
     "slug": "ai-video-production",
@@ -355,7 +267,7 @@
     "proof": [
       {"label": "AI films and the Kavya Pay campaign", "href": "AI-FILM/"},
       {"label": "Self-initiated AI visual experiments", "href": "AI-FILM/clips/"},
-      {"label": "Explore conventional video editing", "href": "video-editing.html"},
+      {"label": "Video editing and motion graphics", "href": "video-editing.html"},
       {"label": "Explore brand and graphic design", "href": "graphic-design.html"}
     ],
     "faqs": [

@@ -20,6 +20,8 @@ const oldMap=new Map([...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').m
 const collection=new Set(['ads.html','banners.html','websites.html','social-media.html','meta-ads.html','listings.html','AI-FILM/clips/index.html']);
 // A service page can carry its own "updated" date; the others share the site-wide one.
 const serviceRoutes=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8')).map(s=>[s.slug+'.html',s.updated||modified]));
+// The Hindi version of the Video Editing page shares its date.
+serviceRoutes.set('hi/video-editing.html',serviceRoutes.get('video-editing.html'));
 const indexable=[];let changed=0;
 for(const file of walk(root)){
   const route=path.relative(root,file).split(path.sep).join('/');

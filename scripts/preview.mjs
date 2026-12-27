@@ -12,7 +12,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const flag=process.argv.indexOf('--port');
 const port=flag>-1?Number(process.argv[flag+1]):4173;
-const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.avif':'image/avif','.gif':'image/gif','.svg':'image/svg+xml','.mp4':'video/mp4','.webm':'video/webm','.txt':'text/plain; charset=utf-8','.xml':'application/xml','.woff2':'font/woff2','.ico':'image/x-icon','.pdf':'application/pdf'};
+const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp','.avif':'image/avif','.gif':'image/gif','.svg':'image/svg+xml','.mp4':'video/mp4','.webm':'video/webm','.vtt':'text/vtt; charset=utf-8','.txt':'text/plain; charset=utf-8','.xml':'application/xml','.woff2':'font/woff2','.ico':'image/x-icon','.pdf':'application/pdf'};
 
 http.createServer((request,response)=>{
   let pathname;

@@ -1,0 +1,240 @@
+WEBVTT
+Kind: captions
+Language: en
+
+1
+00:00:00.000 --> 00:00:02.720
+India has built a communication link
+through the air.
+
+2
+00:00:02.760 --> 00:00:06.520
+If anyone secretly tries to hack it,
+physics itself sounds the alarm.
+
+3
+00:00:06.560 --> 00:00:08.780
+So it's almost impossible to hack.
+
+4
+00:00:08.820 --> 00:00:14.060
+This is India's first 5.56 km-long
+free-space quantum communication link,
+
+5
+00:00:14.100 --> 00:00:19.400
+built by Indian startup QNu Labs
+with BISAG-N and IIT Gandhinagar.
+
+6
+00:00:19.450 --> 00:00:23.820
+You may be wondering what a free-space
+quantum communication link actually is.
+
+7
+00:00:23.860 --> 00:00:26.990
+Any message you send online is locked
+with a secret key,
+
+8
+00:00:27.030 --> 00:00:28.860
+which is a digital password.
+
+9
+00:00:28.900 --> 00:00:32.260
+Only the person with that password
+can open the message.
+
+10
+00:00:32.300 --> 00:00:34.320
+QKD, or quantum key distribution,
+
+11
+00:00:34.360 --> 00:00:37.900
+is a quantum way to get that password
+safely to the other side.
+
+12
+00:00:37.940 --> 00:00:41.880
+The password is sent as photons,
+tiny particles of light.
+
+13
+00:00:41.920 --> 00:00:45.660
+And free-space means these photons
+don't travel through a fibre cable.
+
+14
+00:00:45.700 --> 00:00:50.220
+They cross open air in a beam of light
+to the receiver on the other side.
+
+15
+00:00:50.260 --> 00:00:52.540
+So what's wrong with cable, you ask?
+
+16
+00:00:52.580 --> 00:00:56.340
+In fibre cable, the signal gets weaker
+with distance.
+
+17
+00:00:56.380 --> 00:01:00.120
+And it's hard to lay cable across
+mountains, seas or borders.
+
+18
+00:01:00.160 --> 00:01:03.460
+But a free-space link works
+easily in all these places.
+
+19
+00:01:03.500 --> 00:01:07.980
+And the biggest thing: this technology
+will one day link Earth and satellites
+
+20
+00:01:08.020 --> 00:01:10.620
+and lay the foundation for a global
+quantum-secure internet.
+
+21
+00:01:10.660 --> 00:01:12.640
+Now, here's how it works.
+
+22
+00:01:12.700 --> 00:01:17.430
+First, the secret key is encoded
+in single photons of light and sent.
+
+23
+00:01:17.470 --> 00:01:19.930
+And here comes a crazy rule
+of quantum physics:
+
+24
+00:01:19.970 --> 00:01:24.250
+if you tamper with a photon
+or try to read it,
+
+25
+00:01:24.290 --> 00:01:26.090
+the photon is either destroyed
+
+26
+00:01:26.130 --> 00:01:27.670
+or its state changes,
+
+27
+00:01:27.710 --> 00:01:29.810
+and you end up with useless data.
+
+28
+00:01:29.850 --> 00:01:33.680
+In the same way, if a hacker secretly
+tries to read the key midway,
+
+29
+00:01:33.720 --> 00:01:36.780
+the photon's state changes,
+which pushes up the errors,
+
+30
+00:01:36.820 --> 00:01:40.480
+and an alarm goes off at both ends:
+someone is trying to hack.
+
+31
+00:01:40.520 --> 00:01:43.660
+The system throws out the old key
+and generates a new one.
+
+32
+00:01:43.700 --> 00:01:46.060
+So the hacker never gets the real key,
+
+33
+00:01:46.100 --> 00:01:48.160
+and your message is delivered safely.
+
+34
+00:01:48.200 --> 00:01:52.220
+That's why it's protected not by maths
+or software, but by the laws of physics.
+
+35
+00:01:52.280 --> 00:01:53.340
+And the most amazing part?
+
+36
+00:01:53.380 --> 00:01:56.940
+Despite open air and turbulence,
+its error rate stayed below 5%,
+
+37
+00:01:56.980 --> 00:02:01.400
+and it generated keys at roughly
+230 to 260 bits per second.
+
+38
+00:02:01.470 --> 00:02:04.510
+What's more, if the quantum channel
+breaks for any reason,
+
+39
+00:02:04.550 --> 00:02:08.930
+BISAG-N's Vedic Kavach keeps the system
+going with post-quantum cryptography.
+
+40
+00:02:08.970 --> 00:02:11.340
+So the link is never
+completely unprotected.
+
+41
+00:02:11.380 --> 00:02:13.640
+But why does this matter so much?
+
+42
+00:02:13.700 --> 00:02:17.640
+Future quantum computers could break
+many of today's encryption methods.
+
+43
+00:02:17.680 --> 00:02:20.660
+Then everyone's data, from banks
+to defence, will be at risk.
+
+44
+00:02:20.700 --> 00:02:23.080
+That's why India is working
+on this technology.
+
+45
+00:02:23.120 --> 00:02:26.990
+In 2021, India demonstrated a quantum
+link of just 300 metres.
+
+46
+00:02:27.030 --> 00:02:31.670
+Today it has successfully tested one
+that is 5.56 km long.
+
+47
+00:02:31.710 --> 00:02:35.580
+The next target is satellite-based
+quantum communication.
+
+48
+00:02:35.630 --> 00:02:37.910
+Honestly speaking, in this quantum race
+
+49
+00:02:37.950 --> 00:02:41.090
+India is no longer just watching from
+the sidelines. It's building.
+
+50
+00:02:41.130 --> 00:02:43.800
+And this is only the start
+of India's quantum revolution.

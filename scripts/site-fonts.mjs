@@ -11,7 +11,9 @@ const files={
   sans:'outfit-latin.woff2',
   display:'playfair-display-latin.woff2',
   italic:'playfair-display-italic-500-latin.woff2',
-  mono:'space-mono-400-latin.woff2'
+  mono:'space-mono-400-latin.woff2',
+  hindi:'poppins-600-devanagari.woff2',
+  hindiText:'poppins-400-devanagari.woff2'
 };
 const firstScreen={
   home:['sans','italic','mono'],
@@ -19,6 +21,8 @@ const firstScreen={
   category:['sans','display','mono'],
   blog:['sans','display','mono'],
   service:['sans','mono'],
+  video:['sans','italic'],
+  videoHindi:['sans','hindi','hindiText'],
   brand:['sans','display','mono'],
   error:['sans','display','mono']
 };
@@ -51,6 +55,7 @@ export const fontFamilyGroup=(html,route)=>{
   if(/\bcase-study-page\b/.test(bodyClass))return 'case';
   if(/\bcategory-page\b/.test(bodyClass))return 'category';
   if(/\bservice-page\b/.test(bodyClass))return 'service';
+  if(/\bve-page\b/.test(bodyClass))return route.startsWith('hi/')?'videoHindi':'video';
   if(/\bblog-page\b/.test(bodyClass))return 'blog';
   return 'brand';
 };

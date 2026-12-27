@@ -28,6 +28,10 @@ const REQUIRED_PROPERTIES = {
   FAQPage: ['mainEntity']
 };
 
+// A price is allowed in the markup when the visitor can read the same number on the page.
+const PRICE_FIELDS = ['price', 'minPrice', 'maxPrice'];
+const showsNumber = (text, value) => new RegExp('(?<![\\d.])' + value + '(?!\\d|\\.\\d)').test(text.replace(/(\d),(?=\d)/g, '$1'));
+
 const stripMarkup = html => html
   .replace(/<script[\s\S]*?<\/script>/gi, ' ')
   .replace(/<style[\s\S]*?<\/style>/gi, ' ')
@@ -169,7 +173,8 @@ export function runExtraChecks({ pages, root, origin, canonicalPath, issue }) {
 
         // Ratings, reviews and prices must describe something real. Flag them for a
         // human rather than assuming any given instance is legitimate.
-        for (const field of FABRICATION_FIELDS) {
+        for (const field of new Set([...FABRICATION_FIELDS, ...PRICE_FIELDS])) {
+          if (PRICE_FIELDS.includes(field) && /^\d+(?:\.\d+)?$/.test(String(node[field])) && node.priceCurrency && showsNumber(visible, node[field])) continue;
           if (node[field] !== undefined) {
             issue(page.route, 'schema-unverifiable', `${type}.${field} asserts a rating, review or price - confirm it is real and visible on the page`);
           }
