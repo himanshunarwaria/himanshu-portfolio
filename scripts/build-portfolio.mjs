@@ -137,7 +137,7 @@ const previewFor=id=>['AI-FILM/assets/previews','videos/home-films/previews'].ma
 const pad=n=>String(n).padStart(2,'0');
 // The films section opens with the concept films: series "home" (four large cards), then series
 // "more" (a strip of nine small ones). Client films follow. A concept film's tall cut is the default; portfolio.js opens the wide cut on landscape screens.
-const leadFilms=data.films.filter(film=>film.series!=='home'),homeFilms=data.films.filter(film=>film.series==='home'),moreFilms=data.films.filter(film=>film.series==='more');
+const leadFilms=data.films.filter(film=>!film.series),homeFilms=data.films.filter(film=>film.series==='home'),moreFilms=data.films.filter(film=>film.series==='more');
 for(const film of [...homeFilms,...moreFilms])for(const file of [film.video.wide.src,film.video.wide.poster])if(!fs.existsSync(path.join(root,file)))throw Error('Missing film file: '+file);
 const stripCard=p=>`<li><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play" aria-label="Play ${e(p.title)}">${img(p.image)}</a><h4>${e(p.title)}</h4><p><span aria-hidden="true">▶</span> ${e(p.discipline.split(' · ').pop())}</p></li>`;
 const seriesCard=p=>`<li class="film-series-card" data-reveal><a class="film-poster" href="${e(p.video.src)}" data-play="${p.id}" data-cursor="Play"${previewFor(p.id)?` data-preview="${e(previewFor(p.id))}"`:''} aria-label="Play ${e(p.title)}">${img(p.image)}<span class="film-hud" aria-hidden="true"><i></i>Preview</span><span class="play-mark" aria-hidden="true">▶</span></a><p class="eyebrow">${e(p.discipline)}</p><h4>${e(p.title)}</h4><p>${e(p.summary)}</p></li>`;
