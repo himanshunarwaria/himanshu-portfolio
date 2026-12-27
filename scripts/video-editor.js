@@ -9,6 +9,7 @@
   // ------------------------------------------------------------------ showreel
   // The poster is the first paint. The film is only fetched once the page has loaded, and never by
   // itself for reduced motion, Save-Data or a slow connection: those visitors get a play button.
+  var reel = null;
   var screen = document.querySelector('[data-reel]');
   if (screen) (function () {
     var film = screen.querySelector('video');
@@ -31,6 +32,11 @@
     film.muted = true;
     film.addEventListener('playing', function () { film.hidden = false; label(); });
     film.addEventListener('pause', label);
+    // While a video is open the reel rests, unless the visitor had already stopped it.
+    reel = {
+      rest: function () { film.pause(); },
+      resume: function () { if (visible && !stopped && film.getAttribute('src')) play(); }
+    };
     toggle.hidden = false;
     label();
     toggle.addEventListener('click', function () {
@@ -48,29 +54,72 @@
   })();
 
   // ------------------------------------------------------------- video players
-  var frames = all('.ve-frame');
-  frames.forEach(function (frame) {
+  // A click opens the video as large as the screen allows. The <video> itself moves into the window
+  // and back again, so nothing is downloaded twice and the page works without this script.
+  var source = byId('video-form-messages');
+  var words = source ? JSON.parse(source.textContent) : {};
+  var viewer = null;
+  var current = null;
+  function makeViewer() {
+    viewer = document.createElement('dialog');
+    viewer.className = 've-viewer';
+    viewer.innerHTML = '<button class="ve-viewer-close" type="button"></button><div class="ve-viewer-stage"></div><div class="ve-viewer-foot"><p></p><a class="ve-button" href="#project-contact"></a></div>';
+    viewer.querySelector('button').textContent = words.close;
+    viewer.querySelector('a').textContent = words.like;
+    viewer.querySelector('button').addEventListener('click', function () { viewer.close(); });
+    viewer.querySelector('a').addEventListener('click', function () { choose(current.need); current.button = null; viewer.close(); });
+    viewer.addEventListener('click', function (event) {
+      if (event.target === viewer || event.target.classList.contains('ve-viewer-stage')) viewer.close();
+    });
+    viewer.addEventListener('close', function () {
+      current.video.pause();
+      current.video.controls = false;
+      current.frame.insertBefore(current.video, current.frame.firstChild);
+      document.documentElement.style.overflow = '';
+      if (current.button) current.button.focus({ preventScroll: true });
+      if (reel) reel.resume();
+    });
+    document.body.appendChild(viewer);
+  }
+  all('.ve-frame').forEach(function (frame) {
     var video = frame.querySelector('video');
     var button = frame.querySelector('.ve-play');
+    if (typeof HTMLDialogElement === 'undefined' || !HTMLDialogElement.prototype.showModal) { button.remove(); return; }
     video.controls = false;
     button.addEventListener('click', function () {
+      if (!viewer) makeViewer();
+      var item = frame.closest('.ve-item');
+      var title = item.querySelector('h3,h4');
+      current = { frame: frame, video: video, button: button, need: item.dataset.need };
       video.poster = button.querySelector('img').currentSrc;
-      video.play(); video.focus();
-    });
-    video.addEventListener('play', function () {
       video.controls = true;
-      frame.classList.add('is-playing');
-      frames.forEach(function (other) {
-        var film = other.querySelector('video');
-        if (film !== video && !film.paused) film.pause();
-      });
+      if (video.textTracks.length) video.textTracks[0].mode = 'showing';
+      var stage = viewer.querySelector('.ve-viewer-stage');
+      stage.className = 've-viewer-stage ' + (item.classList.contains('ve-item--tall') ? 'is-tall' : 'is-wide');
+      stage.appendChild(video);
+      viewer.querySelector('p').textContent = title.textContent;
+      viewer.setAttribute('aria-label', title.textContent);
+      if (reel) reel.rest();
+      document.documentElement.style.overflow = 'hidden';
+      viewer.showModal();
+      video.focus({ preventScroll: true });
+      var attempt = video.play();
+      if (attempt) attempt.catch(function () { /* The controls are there to start it by hand. */ });
     });
-    video.addEventListener('ended', function () { frame.classList.remove('is-playing'); });
   });
+
+  // Picks the matching line in the form's list.
+  function choose(kind) {
+    var option = document.querySelector('#ve-need option[data-need="' + kind + '"]');
+    if (!option) return;
+    option.selected = true;
+    option.parentNode.dispatchEvent(new Event('input', { bubbles: true }));
+  }
 
   // Links from the homepage point at videos inside the closed list.
   function openTarget() {
-    var target = location.hash.length > 1 && byId(decodeURIComponent(location.hash.slice(1)));
+    var target = null;
+    try { target = byId(decodeURIComponent(location.hash.slice(1))); } catch (error) { /* A broken address has no target. */ }
     var box = target && (target.matches('details') ? target : target.closest('details'));
     if (!box || box.open) return;
     box.open = true;
@@ -90,9 +139,7 @@
 
   // --------------------------------------------------------------------- form
   var form = byId('video-form');
-  var source = byId('video-form-messages');
   if (!form || !source) return;
-  var words = JSON.parse(source.textContent);
   var need = form.elements.need;
   var status = form.querySelector('.ve-status');
   var submit = form.querySelector('button[type="submit"]');
@@ -100,12 +147,8 @@
   var fields = ['name', 'email', 'need', 'message'];
   form.noValidate = true;
 
-  all('[data-need]').forEach(function (link) {
-    if (link.tagName !== 'A') return;
-    link.addEventListener('click', function () {
-      var option = need.querySelector('option[data-need="' + link.dataset.need + '"]');
-      if (option) { option.selected = true; check('need'); }
-    });
+  all('a[data-need]').forEach(function (link) {
+    link.addEventListener('click', function () { choose(link.dataset.need); });
   });
 
   function value(name) { return form.elements[name].value.trim(); }
@@ -141,7 +184,7 @@
     var wrong = fields.filter(function (name) { return !check(name); });
     if (wrong.length) { say(''); form.elements[wrong[0]].focus(); return; }
     // Only a script fills the hidden field.
-    if (value('website')) return;
+    if (value('website')) { fail(words.unconfirmed); return; }
     var name = value('name');
     var email = value('email');
     var controller = new AbortController();

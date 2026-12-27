@@ -126,7 +126,7 @@
   if (auto && 'IntersectionObserver' in window) {
     const blocks = [
       '.service-section-heading', '.service-prose', '.service-fit', '.service-deliverables', '.service-process > li',
-      '.service-proof > li', '.service-faq', '.service-directory', '.service-contact', '.profile-photo', '.edit-card',
+      '.service-proof > li', '.service-faq', '.service-directory', '.service-contact', '.profile-photo',
       '.cs-section-head', '.cs-figure', '.cs-screens', '.cs-links > li', '.cs-invite', '.cs-next > *',
       '.cat-card', '.cat-invite', '.blog-card', '.section-block', '.process-step', '.highlight-box', '.faq-item',
       '.related-service-note'

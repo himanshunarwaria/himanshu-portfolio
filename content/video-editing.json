@@ -1,160 +1,647 @@
 {
   "updated": "2026-12-27",
-  "views": {"date": "2026-12-27"},
+  "views": {
+    "date": "2026-12-27"
+  },
   "prices": {
-    "en": {"currency": "USD", "ad2d": 1500, "ad3d": 2400, "explainer": 950, "short": 200, "monthly": 1500, "storyboard": 300, "round": 50, "minute": 400},
-    "hi": {"currency": "INR", "ad2d": 139000, "ad3d": 222000, "explainer": 88000, "short": 18500, "monthly": 139000, "storyboard": 28000, "round": 4600, "minute": 37000}
+    "en": {
+      "currency": "USD",
+      "ad2d": 1500,
+      "ad3d": 2400,
+      "explainer": 950,
+      "short": 200,
+      "monthly": 1500,
+      "storyboard": 300,
+      "round": 50,
+      "minute": 400
+    },
+    "hi": {
+      "currency": "INR",
+      "ad2d": 139000,
+      "ad3d": 222000,
+      "explainer": 88000,
+      "short": 18500,
+      "monthly": 139000,
+      "storyboard": 28000,
+      "round": 4600,
+      "minute": 37000
+    }
   },
   "videos": {
-    "iron-man-reactor": {"src": "videos/editing/iron-man-reactor.mp4", "poster": "images/video-editing/iron-man-reactor-graphic.webp", "shape": "tall", "client": true, "hindi": true, "length": "PT1M13S", "published": "2026-08-04", "youtube": "https://www.youtube.com/shorts/gUW9hG-Mf-k"},
-    "sarkhel-robot": {"src": "videos/editing/sarkhel-robot.mp4", "poster": "images/video-editing/sarkhel-robot.jpg", "shape": "tall", "client": true, "hindi": true, "length": "PT1M36S", "published": "2026-12-11", "youtube": "https://www.youtube.com/shorts/k__N1Y87iI0"},
-    "quantum-link": {"src": "videos/editing/quantum-link.mp4", "poster": "images/video-editing/quantum-link.jpg", "shape": "wide", "client": true, "hindi": true, "length": "PT2M44S"},
-    "tesla-roadster": {"src": "videos/editing/tesla-roadster.mp4", "poster": "images/video-editing/tesla-roadster.jpg", "shape": "wide", "client": true, "hindi": true, "length": "PT3M37S"},
-    "kaun-kaun": {"src": "videos/editing/kaun-kaun-ad.mp4", "poster": "images/video-editing/kaun-kaun-ad.jpg", "shape": "wide", "client": true, "hindi": true, "length": "PT24S"},
-    "ghadi": {"src": "videos/editing/ghadi-ad.mp4", "poster": "images/video-editing/ghadi-ad.jpg", "shape": "tall", "client": true, "hindi": true, "length": "PT24S"},
-    "raat-ko-neend": {"src": "videos/editing/raat-ko-neend-ad.mp4", "poster": "images/video-editing/raat-ko-neend-ad.jpg", "shape": "tall", "client": true, "hindi": true, "length": "PT24S"},
-    "flat-to-shelf": {"src": "videos/motion-films/flat-to-shelf-wide.mp4", "poster": "images/motion-films/flat-to-shelf-wide.webp", "shape": "wide", "length": "PT14S", "published": "2026-12-27"},
-    "paisa-paudha": {"src": "videos/motion-films/paisa-paudha-wide.mp4", "poster": "images/motion-films/paisa-paudha-wide.webp", "shape": "wide", "length": "PT14S", "published": "2026-12-27"},
-    "count-the-bounces": {"src": "videos/home-films/count-the-bounces-wide.mp4", "poster": "images/home-films/count-the-bounces-wide.webp", "shape": "wide", "length": "PT27S", "published": "2026-12-27"},
-    "power-cut": {"src": "videos/home-films/power-cut-tall.mp4", "poster": "images/home-films/power-cut-tall.webp", "shape": "tall", "length": "PT30S", "published": "2026-12-27"},
-    "understood-twice": {"src": "videos/motion-films/understood-twice-tall.mp4", "poster": "images/motion-films/understood-twice-tall.webp", "shape": "tall", "length": "PT12S", "published": "2026-12-27"},
-    "typing": {"src": "videos/home-films/typing-wide.mp4", "poster": "images/home-films/typing-wide.webp", "shape": "wide", "length": "PT24S"},
-    "the-roof-leaks": {"src": "videos/home-films/the-roof-leaks-wide.mp4", "poster": "images/home-films/the-roof-leaks-wide.webp", "shape": "wide", "length": "PT28S"},
-    "play-it-backwards": {"src": "videos/motion-films/play-it-backwards-wide.mp4", "poster": "images/motion-films/play-it-backwards-wide.webp", "shape": "wide", "length": "PT13S"},
-    "it-only-spins": {"src": "videos/motion-films/it-only-spins-wide.mp4", "poster": "images/motion-films/it-only-spins-wide.webp", "shape": "wide", "length": "PT15S"},
-    "principles": {"src": "videos/motion-films/principles-wide.mp4", "poster": "images/motion-films/principles-wide.webp", "shape": "wide", "length": "PT13S"},
-    "one-face": {"src": "videos/motion-films/one-face-wide.mp4", "poster": "images/motion-films/one-face-wide.webp", "shape": "wide", "length": "PT15S"},
-    "dont-pause": {"src": "videos/motion-films/dont-pause-wide.mp4", "poster": "images/motion-films/dont-pause-wide.webp", "shape": "wide", "length": "PT15S"},
-    "three-claps-and-a-wave": {"src": "videos/motion-films/three-claps-and-a-wave-wide.mp4", "poster": "images/motion-films/three-claps-and-a-wave-wide.webp", "shape": "wide", "length": "PT14S"}
+    "iron-man-reactor": {
+      "src": "videos/editing/iron-man-reactor.mp4",
+      "poster": "images/video-editing/iron-man-reactor-graphic.webp",
+      "shape": "tall",
+      "client": true,
+      "hindi": true,
+      "length": "PT1M13S",
+      "published": "2026-08-04",
+      "youtube": "https://www.youtube.com/shorts/gUW9hG-Mf-k"
+    },
+    "sarkhel-robot": {
+      "src": "videos/editing/sarkhel-robot.mp4",
+      "poster": "images/video-editing/sarkhel-robot.jpg",
+      "shape": "tall",
+      "client": true,
+      "hindi": true,
+      "length": "PT1M36S",
+      "published": "2026-12-11",
+      "youtube": "https://www.youtube.com/shorts/k__N1Y87iI0"
+    },
+    "quantum-link": {
+      "src": "videos/editing/quantum-link.mp4",
+      "poster": "images/video-editing/quantum-link.jpg",
+      "shape": "wide",
+      "client": true,
+      "hindi": true,
+      "length": "PT2M44S"
+    },
+    "tesla-roadster": {
+      "src": "videos/editing/tesla-roadster.mp4",
+      "poster": "images/video-editing/tesla-roadster.jpg",
+      "shape": "wide",
+      "client": true,
+      "hindi": true,
+      "length": "PT3M37S"
+    },
+    "kaun-kaun": {
+      "src": "videos/editing/kaun-kaun-ad.mp4",
+      "poster": "images/video-editing/kaun-kaun-ad.jpg",
+      "shape": "wide",
+      "client": true,
+      "hindi": true,
+      "length": "PT24S"
+    },
+    "ghadi": {
+      "src": "videos/editing/ghadi-ad.mp4",
+      "poster": "images/video-editing/ghadi-ad.jpg",
+      "shape": "tall",
+      "client": true,
+      "hindi": true,
+      "length": "PT24S"
+    },
+    "raat-ko-neend": {
+      "src": "videos/editing/raat-ko-neend-ad.mp4",
+      "poster": "images/video-editing/raat-ko-neend-ad.jpg",
+      "shape": "tall",
+      "client": true,
+      "hindi": true,
+      "length": "PT24S"
+    },
+    "flat-to-shelf": {
+      "src": "videos/motion-films/flat-to-shelf-wide.mp4",
+      "poster": "images/motion-films/flat-to-shelf-wide.webp",
+      "shape": "wide",
+      "length": "PT14S",
+      "published": "2026-12-27"
+    },
+    "paisa-paudha": {
+      "src": "videos/motion-films/paisa-paudha-wide.mp4",
+      "poster": "images/motion-films/paisa-paudha-wide.webp",
+      "shape": "wide",
+      "length": "PT14S",
+      "published": "2026-12-27"
+    },
+    "count-the-bounces": {
+      "src": "videos/home-films/count-the-bounces-wide.mp4",
+      "poster": "images/home-films/count-the-bounces-wide.webp",
+      "shape": "wide",
+      "length": "PT27S",
+      "published": "2026-12-27"
+    },
+    "power-cut": {
+      "src": "videos/home-films/power-cut-tall.mp4",
+      "poster": "images/home-films/power-cut-tall.webp",
+      "shape": "tall",
+      "length": "PT30S",
+      "published": "2026-12-27"
+    },
+    "understood-twice": {
+      "src": "videos/motion-films/understood-twice-tall.mp4",
+      "poster": "images/motion-films/understood-twice-tall.webp",
+      "shape": "tall",
+      "length": "PT12S",
+      "published": "2026-12-27"
+    },
+    "typing": {
+      "src": "videos/home-films/typing-wide.mp4",
+      "poster": "images/home-films/typing-wide.webp",
+      "shape": "wide",
+      "length": "PT24S"
+    },
+    "the-roof-leaks": {
+      "src": "videos/home-films/the-roof-leaks-wide.mp4",
+      "poster": "images/home-films/the-roof-leaks-wide.webp",
+      "shape": "wide",
+      "length": "PT28S"
+    },
+    "play-it-backwards": {
+      "src": "videos/motion-films/play-it-backwards-wide.mp4",
+      "poster": "images/motion-films/play-it-backwards-wide.webp",
+      "shape": "wide",
+      "length": "PT13S"
+    },
+    "it-only-spins": {
+      "src": "videos/motion-films/it-only-spins-wide.mp4",
+      "poster": "images/motion-films/it-only-spins-wide.webp",
+      "shape": "wide",
+      "length": "PT15S"
+    },
+    "principles": {
+      "src": "videos/motion-films/principles-wide.mp4",
+      "poster": "images/motion-films/principles-wide.webp",
+      "shape": "wide",
+      "length": "PT13S"
+    },
+    "one-face": {
+      "src": "videos/motion-films/one-face-wide.mp4",
+      "poster": "images/motion-films/one-face-wide.webp",
+      "shape": "wide",
+      "length": "PT15S"
+    },
+    "dont-pause": {
+      "src": "videos/motion-films/dont-pause-wide.mp4",
+      "poster": "images/motion-films/dont-pause-wide.webp",
+      "shape": "wide",
+      "length": "PT15S"
+    },
+    "three-claps-and-a-wave": {
+      "src": "videos/motion-films/three-claps-and-a-wave-wide.mp4",
+      "poster": "images/motion-films/three-claps-and-a-wave-wide.webp",
+      "shape": "wide",
+      "length": "PT14S"
+    }
   },
   "en": {
     "title": "Freelance Video Editor for YouTube & Ads | Himanshu Narwaria",
     "description": "Freelance video editor who also animates. Watch finished YouTube videos, Shorts and ads, see package prices, and hire me directly. Hindi and English.",
     "shareAlt": "A freelance video editor who also animates: Himanshu Narwaria, with frames from finished videos",
     "ui": {
-      "skip": "Skip to main content", "home": "Home", "services": "Services", "here": "Video editing", "breadcrumb": "Breadcrumb", "nav": "Primary navigation",
-      "work": "Work", "prices": "Prices", "about": "About", "hire": "Hire me", "otherLabel": "हिंदी", "otherTitle": "यह पेज हिंदी में पढ़ें",
-      "play": "Play", "pauseReel": "Pause the reel", "playReel": "Play the reel", "from": "from", "example": "See an example", "client": "Client work", "own": "My own film", "newTab": "opens in a new tab"
+      "skip": "Skip to main content",
+      "home": "Home",
+      "services": "Services",
+      "here": "Video editing",
+      "breadcrumb": "Breadcrumb",
+      "nav": "Primary navigation",
+      "work": "Work",
+      "prices": "Prices",
+      "about": "About",
+      "hire": "Hire me",
+      "otherLabel": "हिंदी",
+      "otherTitle": "यह पेज हिंदी में पढ़ें",
+      "play": "Play",
+      "pauseReel": "Pause the reel",
+      "playReel": "Play the reel",
+      "from": "from",
+      "example": "See an example",
+      "client": "Client work",
+      "own": "My own film",
+      "newTab": "opens in a new tab",
+      "close": "Close",
+      "like": "Hire me for one like this"
     },
     "hero": {
-      "label": "Himanshu Narwaria · Hindi and English", "labelMore": "Clients worldwide",
+      "label": "Himanshu Narwaria · Hindi and English",
+      "labelMore": "Working worldwide",
       "h1": "A freelance video editor who ",
       "accent": "also animates.",
-      "lead": "Shorts, YouTube explainers and ads. I cut your footage, add captions, graphics, 3D and sound, and send back a finished video.",
+      "lead": "Shorts, YouTube explainers and ads. I cut your footage, with captions, graphics and sound. No footage? I animate the whole film in 2D or 3D.",
       "watch": "Watch the work",
       "reelLabel": "Showreel: quick cuts from finished videos, without sound",
       "reelNote": "Mostly my own films, with some client work.",
-      "priceLabels": {"ad": "Animated ads", "explainer": "Explainers", "short": "Shorts"},
+      "priceLabels": {
+        "ad": "Animated ads",
+        "explainer": "Explainers",
+        "short": "Shorts"
+      },
       "proof": [
-        {"image": "proof-reactor", "video": "iron-man-reactor", "figure": "3.5M views", "text": "on a YouTube Short I edited"},
-        {"image": "proof-robot", "video": "sarkhel-robot", "figure": "1.39M views", "text": "in 16 days, on another Short"},
-        {"image": "proof-clock", "href": "#ads", "figure": "3 animated ads", "text": "for one travel company"}
+        {
+          "image": "proof-reactor",
+          "video": "iron-man-reactor",
+          "figure": "3.5M views",
+          "text": "on a YouTube Short I edited"
+        },
+        {
+          "image": "proof-robot",
+          "video": "sarkhel-robot",
+          "figure": "1.39M views",
+          "text": "in 16 days, on another Short"
+        },
+        {
+          "image": "proof-clock",
+          "href": "#client-ads",
+          "figure": "3 animated ads",
+          "text": "for one travel company"
+        }
       ],
       "proofNote": "Views counted on YouTube on 27 December 2026."
     },
     "work": {
       "heading": "Find the kind of video you need.",
-      "intro": "Watch the ones closest to yours. Each one says whether it was for a client. Most of my client work so far is in Hindi, and I edit in English too.",
+      "intro": "Each one says whether it was for a client. The client videos are in Hindi, with English subtitles. I edit in English too.",
       "groups": [
-        {"id": "shorts", "heading": "Shorts and YouTube", "price": "Shorts {short} · Explainers {explainer}", "layout": "ttw", "items": [
-          {"video": "iron-man-reactor", "title": "Iron Man reactor", "kind": "Short · 1:13", "text": "Quick cuts, short captions and labelled graphics explain how a homemade reactor works."},
-          {"video": "sarkhel-robot", "title": "Sarkhel robot", "kind": "Short · 1:36", "text": "Split screens, tracked callouts and a 3D model tell the story of a student-built fighting robot."},
-          {"video": "quantum-link", "title": "Quantum link", "kind": "Explainer · 2:44", "text": "A hard topic made easy to follow, with map animation, split screens and a 3D globe."}
-        ], "note": "The Shorts include footage that belongs to its owners. The edit, captions and graphics are mine."},
-        {"id": "ads", "heading": "Ads and product films", "price": "2D from {ad2d} · 3D from {ad3d}", "layout": "wtt", "items": [
-          {"video": "kaun-kaun", "title": "Kaun Kaun", "kind": "3D ad · 0:24", "text": "For Padma Shree Travels. A booking box turns into the family’s cab in one unbroken shot."},
-          {"video": "ghadi", "title": "Ghadi", "kind": "3D ad · 0:24", "text": "A giant clock rushes a Taj Mahal trip until the cab takes it away."},
-          {"video": "raat-ko-neend", "title": "Raat Ko Neend", "kind": "2D ad · 0:24", "text": "One phone screen tells the story, from a 10 pm worry to a sunrise drive."}
-        ]},
-        {"id": "products", "layout": "ww", "items": [
-          {"video": "flat-to-shelf", "title": "Flat to shelf", "kind": "Product film · 0:14 · No sound", "text": "A flat label curls into a cold brew can and ends as a shop listing. The brand is made up."},
-          {"video": "paisa-paudha", "title": "Paisa Paudha", "kind": "App film · 0:14 · No sound", "text": "A savings app where every saving grows a leaf. The app is made up."}
-        ]},
-        {"id": "home-films", "heading": "Short films of my own", "aside": "Made to be watched with sound.", "layout": "twt", "items": [
-          {"video": "power-cut", "title": "Power cut", "kind": "2D · 0:30", "text": "The lights go out, and a family plays with shadows on the wall."},
-          {"video": "count-the-bounces", "title": "Count the bounces", "kind": "3D · 0:27", "text": "Count how many times the ball hits the floor. It is harder than it looks."},
-          {"video": "understood-twice", "title": "Understood twice", "kind": "3D · 0:12", "text": "A cup of chai breaks, and two lamps turn the pieces into two words."}
-        ]}
+        {
+          "id": "ads",
+          "heading": "Ads and product films",
+          "price": "2D from {ad2d} · 3D from {ad3d}",
+          "layout": "ww",
+          "items": [
+            {
+              "video": "flat-to-shelf",
+              "title": "Flat to shelf",
+              "kind": "Product film · 0:14 · No sound",
+              "text": "A flat label curls into a cold brew can and ends as a shop listing. The brand is made up."
+            },
+            {
+              "video": "paisa-paudha",
+              "title": "Paisa Paudha (Money plant)",
+              "kind": "App film · 0:14 · No sound",
+              "text": "A savings app where every saving grows a leaf. The app is made up."
+            }
+          ]
+        },
+        {
+          "id": "client-ads",
+          "layout": "wtt",
+          "items": [
+            {
+              "video": "kaun-kaun",
+              "title": "Kaun Kaun (Who’s coming?)",
+              "kind": "3D ad · 0:24",
+              "text": "For Padma Shree Travels. A booking box turns into the family’s cab in one unbroken shot."
+            },
+            {
+              "video": "ghadi",
+              "title": "Ghadi (The clock)",
+              "kind": "3D ad · 0:24",
+              "text": "A giant clock rushes a Taj Mahal trip until the cab takes it away."
+            },
+            {
+              "video": "raat-ko-neend",
+              "title": "Raat Ko Neend (Sleep at night)",
+              "kind": "2D ad · 0:24",
+              "text": "One phone screen tells the story, from a 10 pm worry to a sunrise drive."
+            }
+          ]
+        },
+        {
+          "id": "shorts",
+          "heading": "Shorts and YouTube",
+          "price": "Shorts {short} · Explainers {explainer}",
+          "layout": "ttw",
+          "items": [
+            {
+              "video": "iron-man-reactor",
+              "title": "Iron Man reactor",
+              "kind": "Short · 1:13",
+              "text": "Quick cuts, short captions and labelled graphics explain how a homemade reactor works."
+            },
+            {
+              "video": "sarkhel-robot",
+              "title": "Sarkhel robot",
+              "kind": "Short · 1:36",
+              "text": "Split screens, tracked callouts and a 3D model tell the story of a student-built fighting robot."
+            },
+            {
+              "video": "quantum-link",
+              "title": "Quantum link",
+              "kind": "Explainer · 2:44",
+              "text": "A hard topic made easy to follow, with map animation, split screens and a 3D globe."
+            }
+          ],
+          "note": "My part in the Shorts is the edit, captions and graphics; the clips inside them belong to their makers. Sarkhel robot and Quantum link include 3D, which is priced on top."
+        },
+        {
+          "id": "home-films",
+          "heading": "Short films of my own",
+          "aside": "Made to be watched with sound.",
+          "layout": "twt",
+          "items": [
+            {
+              "video": "power-cut",
+              "title": "Power cut",
+              "kind": "2D · 0:30",
+              "text": "The lights go out, and a family plays with shadows on the wall."
+            },
+            {
+              "video": "count-the-bounces",
+              "title": "Count the bounces",
+              "kind": "3D · 0:27",
+              "text": "Count how many times the ball hits the floor. It is harder than it looks."
+            },
+            {
+              "video": "understood-twice",
+              "title": "Understood twice",
+              "kind": "3D · 0:12",
+              "text": "A cup of chai breaks, and two lamps turn the pieces into two words."
+            }
+          ]
+        }
       ],
-      "more": {"id": "more-films", "label": "See 9 more videos", "items": [
-        {"video": "tesla-roadster", "title": "Flying Tesla Roadster", "kind": "Explainer · 3:37"},
-        {"video": "the-roof-leaks", "title": "The roof leaks", "kind": "3D · 0:28"},
-        {"video": "typing", "title": "Typing…", "kind": "3D · 0:24"},
-        {"video": "play-it-backwards", "title": "Play it backwards", "kind": "3D · 0:13"},
-        {"video": "it-only-spins", "title": "It only spins", "kind": "2D · 0:15"},
-        {"video": "principles", "title": "Principles", "kind": "Moving type · 0:13 · No sound"},
-        {"video": "one-face", "title": "One face", "kind": "Science · 0:15 · No sound"},
-        {"video": "dont-pause", "title": "Don’t pause", "kind": "Illusion · 0:15"},
-        {"video": "three-claps-and-a-wave", "title": "Three claps and a wave", "kind": "Moving type · 0:14"}
-      ]},
+      "more": {
+        "id": "more-films",
+        "label": "See 9 more videos",
+        "items": [
+          {
+            "video": "tesla-roadster",
+            "title": "Flying Tesla Roadster",
+            "kind": "Explainer · 3:37"
+          },
+          {
+            "video": "the-roof-leaks",
+            "title": "The roof leaks",
+            "kind": "3D · 0:28"
+          },
+          {
+            "video": "typing",
+            "title": "Typing…",
+            "kind": "3D · 0:24"
+          },
+          {
+            "video": "play-it-backwards",
+            "title": "Play it backwards",
+            "kind": "3D · 0:13"
+          },
+          {
+            "video": "it-only-spins",
+            "title": "It only spins",
+            "kind": "2D · 0:15"
+          },
+          {
+            "video": "principles",
+            "title": "Principles",
+            "kind": "Moving type · 0:13 · No sound"
+          },
+          {
+            "video": "one-face",
+            "title": "One face",
+            "kind": "Science · 0:15 · No sound"
+          },
+          {
+            "video": "dont-pause",
+            "title": "Don’t pause",
+            "kind": "Illusion · 0:15"
+          },
+          {
+            "video": "three-claps-and-a-wave",
+            "title": "Three claps and a wave",
+            "kind": "Moving type · 0:14"
+          }
+        ]
+      },
       "photoCredit": "Photo in Sarkhel robot",
       "photoChanges": "cut out, cropped and colour-graded",
       "by": "by",
       "moonCredit": "Moon map in One face: NASA."
     },
     "samples": {
-      "heading": ["No free samples.", "The work is right here."],
-      "text": ["Watch it, check it, and decide. I don’t make free samples or test edits.", "Want to start small? Order one Short for {short}, or a storyboard for your ad for {storyboard}. If we make the film, the {storyboard} comes off its price."]
+      "heading": [
+        "The work is right here.",
+        "Check it and decide."
+      ],
+      "text": [
+        "I don’t make free samples or test edits.",
+        "Want to start small? Order one Short for {short}, or a storyboard for your ad for {storyboard}. If we make the film, the {storyboard} comes off its price."
+      ]
     },
     "pricing": {
       "heading": "What video editing costs.",
-      "intro": "The same price for everyone, in every country. If your job is different, I tell you the new price before I start.",
+      "intro": "The same price for everyone, in every country. If your job is longer or different, I give you a fixed price before I start.",
       "packages": [
-        {"need": "ad", "name": "Animated ad film", "for": "For brands and apps with something to launch", "prices": [["2D", "ad2d", true], ["3D", "ad3d", true]], "scope": ["Up to 30 seconds, wide and tall", "Idea, storyboard, animation and sound", "2 rounds of changes on the storyboard, 2 on the film", "Storyboard in 5 working days, then the film in 15 for 2D or 20 for 3D"], "examples": [["2D", "raat-ko-neend"], ["3D", "kaun-kaun"]]},
-        {"need": "explainer", "name": "Explainer", "for": "For YouTube channels, courses and product teams", "prices": [["", "explainer", false]], "scope": ["Up to 3 minutes, with up to 60 seconds of new 2D animation", "Cut from your footage, script and voice recording", "Captions, graphics, colour and sound", "2 rounds of changes", "First version in 10 working days"], "examples": [["", "quantum-link"]]},
-        {"need": "short", "name": "Short or social ad", "for": "For creators and brands with footage", "prices": [["", "short", false]], "scope": ["One vertical video, up to 90 seconds", "Cut from up to 30 minutes of your footage", "Captions, up to 6 simple graphics, and sound", "2 rounds of changes", "First version in 4 working days"], "examples": [["", "iron-man-reactor"]]}
+        {
+          "need": "ad",
+          "name": "Animated ad or product film",
+          "for": "For brands and apps with something to show",
+          "prices": [
+            [
+              "2D",
+              "ad2d",
+              true
+            ],
+            [
+              "3D",
+              "ad3d",
+              true
+            ]
+          ],
+          "scope": [
+            "Up to 30 seconds, wide and tall",
+            "Idea, storyboard, animation and sound",
+            "2 rounds of changes on the storyboard, 2 on the film",
+            "Storyboard in 5 working days, then the film in 15 for 2D or 20 for 3D"
+          ],
+          "examples": [
+            [
+              "2D",
+              "raat-ko-neend"
+            ],
+            [
+              "3D",
+              "kaun-kaun"
+            ]
+          ]
+        },
+        {
+          "need": "explainer",
+          "name": "Explainer",
+          "for": "For YouTube channels, courses and product teams",
+          "prices": [
+            [
+              "",
+              "explainer",
+              false
+            ]
+          ],
+          "scope": [
+            "Up to 3 minutes, with up to 60 seconds of new 2D animation",
+            "Cut from your footage, script and voice recording",
+            "Captions, graphics, colour and sound",
+            "2 rounds of changes",
+            "First version in 10 working days"
+          ],
+          "examples": [
+            [
+              "",
+              "quantum-link"
+            ]
+          ]
+        },
+        {
+          "need": "short",
+          "name": "Short or social ad",
+          "for": "For creators and brands with footage",
+          "prices": [
+            [
+              "",
+              "short",
+              false
+            ]
+          ],
+          "scope": [
+            "One vertical video, up to 90 seconds",
+            "Cut from up to 30 minutes of your footage",
+            "Captions, up to 6 simple graphics, and sound",
+            "2 rounds of changes",
+            "First version in 4 working days"
+          ],
+          "examples": [
+            [
+              "",
+              "iron-man-reactor"
+            ]
+          ]
+        }
       ],
       "choose": "Choose this",
-      "monthly": {"need": "monthly", "name": "8 Shorts a month", "text": "Two a week, in one style, after a first single Short. In the first month you pay half to start and half after the fourth Short.", "unit": "a month"},
+      "monthly": {
+        "need": "monthly",
+        "name": "8 Shorts a month",
+        "text": "Two a week, in one style, after one single Short. Each month you pay half to start and half after the fourth Short.",
+        "unit": "a month"
+      },
       "termsHeading": "The terms, in plain words",
       "terms": [
-        "You pay half to start and half when you approve. The clean files follow the final payment.",
+        "You pay half to start and half when you approve. You get the final files after the last payment.",
         "Days are working days. They start when I have your deposit and all your material, and pause while I wait for you.",
         "One round is one list of changes. A new script, idea or length is new work, priced before I start.",
         "Once you have paid, the rights I own in the final video are yours, in writing. Music, stock footage and fonts keep their own licences.",
         "You confirm that you have the right to use everything you send me.",
-        "If you stop, I keep the deposit for the work done. If I can’t deliver, you get it back."
+        "If you stop, I keep the deposit for the work done. If you stop an ad after the storyboard, I keep {storyboard} and return the rest. If I can’t deliver, you get your deposit back."
       ],
-      "currencyNote": ["Prices in rupees are on the", "Hindi page"]
+      "currencyNote": [
+        "Prices in rupees are on the",
+        "Hindi page"
+      ],
+      "storyboard": {
+        "need": "storyboard",
+        "name": "Storyboard only",
+        "text": "The idea and the key frames of your ad, in 5 working days. If we make the film, this comes off its price."
+      }
     },
     "who": {
       "heading": "You talk to me, and I do the work.",
       "photoAlt": "Himanshu Narwaria in a studio, talking",
       "text": [
         "I’m Himanshu Narwaria, a freelance video editor and motion designer in Agra, India. I edit YouTube videos, Shorts and animated ads in Hindi and English, for clients anywhere in the world.",
-        "One person is responsible for all of it. I use code and AI tools for some of the animation, and I tell you where.",
+        "One person is responsible for all of it. I use code and AI tools for some of the animation, and I tell you where before I start.",
         "Studio or agency? I can work under your name and sign an NDA. Ask me for a day rate."
       ],
-      "links": [["More about me", "about.html"], ["Padma Shree Travels case study", "padma-shree-travels.html"], ["My AI films", "AI-FILM/"], ["All services", "services.html"]]
+      "links": [
+        [
+          "More about me",
+          "about.html"
+        ],
+        [
+          "Padma Shree Travels case study",
+          "padma-shree-travels.html"
+        ],
+        [
+          "My AI films",
+          "AI-FILM/"
+        ],
+        [
+          "All services",
+          "services.html"
+        ]
+      ]
     },
     "steps": {
       "heading": "How it works.",
       "items": [
-        ["Tell me about the video", "What it is for, how long it should be, and when you need it. A link to a video you like helps."],
-        ["Get the price and dates in writing", "I reply within one working day, Monday to Friday. Work starts when you pay the first half."],
-        ["Check the first version", "For an ad, you check the storyboard first. Send all your changes in one list."],
-        ["Approve it and get your files", "You pay the other half, and the finished video is ready to upload."]
+        [
+          "Tell me about the video",
+          "What it is for, how long it should be, and when you need it. A link to a video you like helps."
+        ],
+        [
+          "Get the price and dates in writing",
+          "I reply within one working day, Monday to Friday. Work starts when I have the first half and all your material."
+        ],
+        [
+          "Check the first version",
+          "For an ad, you check the storyboard first. Send all your changes in one list."
+        ],
+        [
+          "Approve it and get your files",
+          "You pay the other half, and the finished video is ready to upload."
+        ]
       ]
     },
     "faq": {
       "heading": "Questions before you hire me.",
       "items": [
-        ["Do you work with clients outside India?", "Yes. Everything happens online, in English or Hindi. We agree on how you pay, and on call times that suit both of us, before I start."],
-        ["Can you edit longer YouTube videos?", "Yes. For videos of 8 to 15 minutes, send me a link to your footage and script and I will price the cut, captions and sound. New animation is priced on top."],
-        ["Can one long video become several Shorts?", "Yes. Each Short costs the same {short}, and I pick the moments that make sense on their own."],
-        ["What costs extra?", "A third round of changes is {round} on a Short and 15% of the price on anything else. On a Short, another shape is {round} and a 48-hour rush adds half the price. An extra minute of new animation in an explainer is {minute}. Voice artists, stock footage and paid music are charged at cost, and I ask you first."],
-        ["Do you film or record voices?", "I don’t film. A fully animated ad needs no footage at all. If you need a voice artist, tell me early and I will give you the cost first."],
-        ["Do you use AI?", "For some of the animation, yes, together with code. I tell you where before I start. If you don’t want any, say so in your message."]
+        [
+          "Do you work with clients outside India?",
+          "Yes. Everything happens online, in English or Hindi. Before you pay anything, you get the price, dates and terms in writing, with an invoice in US dollars. We also agree on how you pay and when we talk."
+        ],
+        [
+          "Can you edit longer videos?",
+          "Yes. For anything over 3 minutes, send me a link to your footage and script and I will price the cut, captions and sound. New animation is priced on top."
+        ],
+        [
+          "Can one long video become several Shorts?",
+          "Yes. They cost {short} each, or {monthly} for 8 a month, and I pick the moments that make sense on their own."
+        ],
+        [
+          "What costs extra?",
+          "A third round of changes is {round} on a Short and 15% of the price on anything else. On a Short, another shape is {round} and a 48-hour rush adds half the price. An extra minute of new animation in an explainer is {minute}. Voice artists, stock footage and paid music are charged at cost, and I ask you first."
+        ],
+        [
+          "Do you film or record voices?",
+          "I don’t film. A fully animated ad needs no footage at all. If you need a voice artist, tell me early and I will give you the cost first."
+        ],
+        [
+          "Do you use AI?",
+          "For some of the animation, yes, together with code. I tell you where before I start. If you don’t want any, say so in your message."
+        ]
       ]
     },
     "contact": {
       "heading": "Tell me about your video.",
       "text": "I read this myself. You will hear back within one working day, Monday to Friday.",
       "form": {
-        "honeypot": "Leave this field empty", "name": "Your name", "email": "Email", "need": "What do you need?", "choose": "Choose one", "message": "About the video",
+        "honeypot": "Leave this field empty",
+        "name": "Your name",
+        "email": "Email",
+        "need": "What do you need?",
+        "choose": "Choose one",
+        "message": "About the video",
         "help": "What it is for, how long, when you need it, and a link to a video you like.",
-        "options": [["ad", "Animated ad film"], ["explainer", "Explainer"], ["short", "Short or social ad"], ["monthly", "8 Shorts a month"], ["storyboard", "Storyboard for an ad"], ["long", "Longer YouTube video"], ["other", "Something else"]],
-        "submit": "Send", "subject": "Video enquiry"
+        "options": [
+          [
+            "ad",
+            "Animated ad or product film"
+          ],
+          [
+            "explainer",
+            "Explainer"
+          ],
+          [
+            "short",
+            "Short or social ad"
+          ],
+          [
+            "monthly",
+            "8 Shorts a month"
+          ],
+          [
+            "storyboard",
+            "Storyboard for an ad"
+          ],
+          [
+            "long",
+            "Longer video"
+          ],
+          [
+            "studio",
+            "Studio or agency work"
+          ],
+          [
+            "other",
+            "Something else"
+          ]
+        ],
+        "submit": "Send",
+        "subject": "Video enquiry"
       },
       "direct": "Or write to me directly",
       "whatsapp": "WhatsApp",
@@ -162,8 +649,12 @@
       "waText": "Hi Himanshu, I need a video.\nType (Short / explainer / ad):\nLength:\nWhen I need it:\nA video I like (link):"
     },
     "messages": {
-      "name": "Please enter your name.", "email": "Please enter an email address I can reply to.", "need": "Please choose one.", "message": "Please write a line or two about the video.",
-      "sending": "Sending…", "sent": "Thank you, {name}. Your message is in. I will reply to {email} within one working day, Monday to Friday.",
+      "name": "Please enter your name.",
+      "email": "Please enter an email address I can reply to.",
+      "need": "Please choose one.",
+      "message": "Please write a line or two about the video.",
+      "sending": "Sending…",
+      "sent": "Thank you, {name}. Your message is in. I will reply to {email} within one working day, Monday to Friday.",
       "rejected": "Your message was not sent. Your text is still here, so you can try again.",
       "unconfirmed": "I couldn’t confirm that your message arrived. Your text is still here.",
       "mail": "Send it from your email app instead."
@@ -174,131 +665,476 @@
     "description": "यूट्यूब, रील और एनिमेटेड विज्ञापन के लिए वीडियो एडिटर चाहिए? पहले काम देखिए, फिर रेट, और सीधे WhatsApp पर बात कीजिए। काम हिंदी और अंग्रेज़ी, दोनों में।",
     "shareAlt": "वीडियो एडिटर चाहिए? पहले मेरा काम देखिए। हिमांशु के बनाए वीडियो की झलक",
     "ui": {
-      "skip": "सीधे मुख्य हिस्से पर जाएँ", "home": "होम", "services": "सर्विस", "here": "वीडियो एडिटिंग", "breadcrumb": "आप यहाँ हैं", "nav": "मेन्यू",
-      "work": "काम", "prices": "रेट", "about": "मेरे बारे में", "hire": "WhatsApp करें", "otherLabel": "English", "otherTitle": "Read this page in English",
-      "play": "चलाएँ:", "pauseReel": "रील रोकें", "playReel": "रील चलाएँ", "from": "से शुरू", "example": "उदाहरण देखें", "client": "क्लाइंट का काम", "own": "मेरी अपनी फ़िल्म", "newTab": "नए टैब में खुलेगा"
+      "skip": "सीधे मुख्य हिस्से पर जाएँ",
+      "home": "होम",
+      "services": "सर्विस",
+      "here": "वीडियो एडिटिंग",
+      "breadcrumb": "आप यहाँ हैं",
+      "nav": "मेन्यू",
+      "work": "काम",
+      "prices": "रेट",
+      "about": "मेरे बारे में",
+      "hire": "WhatsApp करें",
+      "otherLabel": "English",
+      "otherTitle": "Read this page in English",
+      "play": "चलाएँ:",
+      "pauseReel": "रील रोकें",
+      "playReel": "रील चलाएँ",
+      "from": "से शुरू",
+      "example": "उदाहरण देखें",
+      "client": "क्लाइंट का काम",
+      "own": "मेरी अपनी फ़िल्म",
+      "newTab": "नए टैब में खुलेगा",
+      "close": "बंद करें",
+      "like": "ऐसा वीडियो चाहिए"
     },
     "hero": {
-      "label": "हिमांशु · हिंदी और अंग्रेज़ी", "labelMore": "दुनिया भर के क्लाइंट",
+      "label": "हिमांशु · हिंदी और अंग्रेज़ी",
+      "labelMore": "दुनिया में कहीं से भी",
       "h1": "वीडियो एडिटर चाहिए? ",
       "accent": "पहले मेरा काम देखिए।",
       "lead": "रील, यूट्यूब वीडियो और विज्ञापन। एडिटिंग, कैप्शन, एनिमेशन, 3D और साउंड, सब मैं ही करता हूँ। बीच में कोई एजेंसी नहीं।",
       "watch": "काम देखें",
       "reelLabel": "शोरील: तैयार वीडियो के छोटे-छोटे हिस्से, बिना आवाज़ के",
       "reelNote": "ज़्यादातर मेरी अपनी फ़िल्में, कुछ क्लाइंट का काम।",
-      "priceLabels": {"ad": "एनिमेटेड विज्ञापन", "explainer": "एक्सप्लेनर", "short": "रील / शॉर्ट"},
+      "priceLabels": {
+        "ad": "एनिमेटेड विज्ञापन",
+        "explainer": "एक्सप्लेनर",
+        "short": "रील / शॉर्ट"
+      },
       "proof": [
-        {"image": "proof-reactor", "video": "iron-man-reactor", "figure": "35 लाख व्यूज़", "text": "मेरे एडिट किए एक यूट्यूब शॉर्ट पर"},
-        {"image": "proof-robot", "video": "sarkhel-robot", "figure": "13.9 लाख व्यूज़", "text": "दूसरे शॉर्ट पर, सिर्फ़ 16 दिन में"},
-        {"image": "proof-clock", "href": "#ads", "figure": "3 एनिमेटेड विज्ञापन", "text": "एक ट्रैवल कंपनी के लिए"}
+        {
+          "image": "proof-reactor",
+          "video": "iron-man-reactor",
+          "figure": "35 लाख व्यूज़",
+          "text": "मेरे एडिट किए एक यूट्यूब शॉर्ट पर"
+        },
+        {
+          "image": "proof-robot",
+          "video": "sarkhel-robot",
+          "figure": "13.9 लाख व्यूज़",
+          "text": "एक और शॉर्ट पर, 16 दिन में"
+        },
+        {
+          "image": "proof-clock",
+          "href": "#client-ads",
+          "figure": "3 एनिमेटेड विज्ञापन",
+          "text": "एक ट्रैवल कंपनी के लिए"
+        }
       ],
-      "proofNote": "व्यूज़ यूट्यूब पर 27 दिसंबर 2026 को गिने गए।"
+      "proofNote": "ये यूट्यूब पर 27 दिसंबर 2026 तक के व्यूज़ हैं।"
     },
     "work": {
       "heading": "आपको कैसा वीडियो चाहिए?",
       "intro": "जो आपकी ज़रूरत के सबसे क़रीब हो, उसे ध्यान से देखिए। हर वीडियो पर लिखा है कि वह क्लाइंट का काम है या मेरी अपनी फ़िल्म।",
       "groups": [
-        {"id": "shorts", "heading": "रील, शॉर्ट और यूट्यूब", "price": "शॉर्ट {short} · एक्सप्लेनर {explainer}", "layout": "ttw", "items": [
-          {"video": "iron-man-reactor", "title": "Iron Man reactor", "kind": "शॉर्ट · 1:13", "text": "घर पर बने आयरन मैन रिएक्टर की कहानी। तेज़ कट, छोटे कैप्शन, और साइंस जो आसानी से समझ में आए।"},
-          {"video": "sarkhel-robot", "title": "Sarkhel robot", "kind": "शॉर्ट · 1:36", "text": "स्टूडेंट्स के बनाए फ़ाइटिंग रोबोट की कहानी, स्प्लिट स्क्रीन और 3D मॉडल के साथ।"},
-          {"video": "quantum-link", "title": "Quantum link", "kind": "एक्सप्लेनर · 2:44", "text": "मुश्किल टॉपिक, आसान वीडियो। मैप एनिमेशन, स्प्लिट स्क्रीन और 3D ग्लोब के साथ।"}
-        ], "note": "शॉर्ट्स में दूसरों का फ़ुटेज भी है, जिसके मालिक वही हैं। एडिटिंग, कैप्शन और ग्राफ़िक्स मेरे हैं।"},
-        {"id": "ads", "heading": "विज्ञापन और प्रोडक्ट फ़िल्में", "price": "2D {ad2d} से · 3D {ad3d} से", "layout": "wtt", "items": [
-          {"video": "kaun-kaun", "title": "कौन-कौन", "kind": "3D विज्ञापन · 0:24", "text": "Padma Shree Travels के लिए। बुकिंग बॉक्स देखते-देखते कैब बन जाता है। एक ही शॉट, कोई कट नहीं।"},
-          {"video": "ghadi", "title": "घड़ी", "kind": "3D विज्ञापन · 0:24", "text": "ताजमहल घूमने निकले, पर घड़ी पीछे पड़ी है। फिर कैब आती है।"},
-          {"video": "raat-ko-neend", "title": "रात को नींद", "kind": "2D विज्ञापन · 0:24", "text": "रात 10 बजे की टेंशन से सुबह के सफ़र तक, पूरी कहानी एक फ़ोन स्क्रीन पर।"}
-        ]},
-        {"id": "products", "layout": "ww", "items": [
-          {"video": "flat-to-shelf", "title": "Flat to shelf", "kind": "प्रोडक्ट फ़िल्म · 0:14 · बिना आवाज़", "text": "एक सपाट लेबल मुड़कर कोल्ड ब्रू का कैन बनता है और दुकान तक पहुँचता है। ब्रांड काल्पनिक है।"},
-          {"video": "paisa-paudha", "title": "पैसा पौधा", "kind": "ऐप फ़िल्म · 0:14 · बिना आवाज़", "text": "बचत का ऐप, जिसमें हर बचत पर एक नया पत्ता उगता है। ऐप काल्पनिक है।"}
-        ]},
-        {"id": "home-films", "heading": "मेरी अपनी छोटी फ़िल्में", "aside": "आवाज़ चालू करके देखिए।", "layout": "twt", "items": [
-          {"video": "power-cut", "title": "Power cut", "kind": "2D · 0:30", "text": "बत्ती गई, फ़ोन नीचे रखे गए, और दीवार पर परछाइयों का खेल शुरू।"},
-          {"video": "count-the-bounces", "title": "Count the bounces", "kind": "3D · 0:27", "text": "गेंद कितनी बार उछली? गिनकर बताइए। जितना लगता है, उतना आसान नहीं।"},
-          {"video": "understood-twice", "title": "Understood twice", "kind": "3D · 0:12", "text": "चाय का कप टूटता है, और दो लैंप उन्हीं टुकड़ों से दो शब्द बना देते हैं।"}
-        ]}
+        {
+          "id": "ads",
+          "heading": "विज्ञापन और प्रोडक्ट फ़िल्में",
+          "price": "2D {ad2d} से · 3D {ad3d} से",
+          "layout": "ww",
+          "items": [
+            {
+              "video": "flat-to-shelf",
+              "title": "Flat to shelf",
+              "kind": "प्रोडक्ट फ़िल्म · 0:14 · बिना आवाज़",
+              "text": "एक सपाट लेबल मुड़कर कोल्ड ब्रू का कैन बनता है और ऑनलाइन स्टोर की लिस्टिंग तक पहुँचता है। ब्रांड काल्पनिक है।"
+            },
+            {
+              "video": "paisa-paudha",
+              "title": "पैसा पौधा",
+              "kind": "ऐप फ़िल्म · 0:14 · बिना आवाज़",
+              "text": "बचत का ऐप, जिसमें हर बचत पर एक नया पत्ता उगता है। ऐप काल्पनिक है।"
+            }
+          ]
+        },
+        {
+          "id": "client-ads",
+          "layout": "wtt",
+          "items": [
+            {
+              "video": "kaun-kaun",
+              "title": "कौन-कौन",
+              "kind": "3D विज्ञापन · 0:24",
+              "text": "Padma Shree Travels के लिए। बुकिंग बॉक्स देखते-देखते कैब बन जाता है। एक ही शॉट, कोई कट नहीं।"
+            },
+            {
+              "video": "ghadi",
+              "title": "घड़ी",
+              "kind": "3D विज्ञापन · 0:24",
+              "text": "ताजमहल घूमने निकले, पर घड़ी पीछे पड़ी है। फिर कैब आती है।"
+            },
+            {
+              "video": "raat-ko-neend",
+              "title": "रात को नींद",
+              "kind": "2D विज्ञापन · 0:24",
+              "text": "रात 10 बजे की टेंशन से सुबह के सफ़र तक, पूरी कहानी एक फ़ोन स्क्रीन पर।"
+            }
+          ]
+        },
+        {
+          "id": "shorts",
+          "heading": "रील, शॉर्ट और यूट्यूब",
+          "price": "रील / शॉर्ट {short} · एक्सप्लेनर {explainer}",
+          "layout": "ttw",
+          "items": [
+            {
+              "video": "iron-man-reactor",
+              "title": "Iron Man reactor",
+              "kind": "शॉर्ट · 1:13",
+              "text": "घर पर बने आयरन मैन रिएक्टर की कहानी। तेज़ कट, छोटे कैप्शन, और साइंस जो आसानी से समझ में आए।"
+            },
+            {
+              "video": "sarkhel-robot",
+              "title": "Sarkhel robot",
+              "kind": "शॉर्ट · 1:36",
+              "text": "स्टूडेंट्स के बनाए फ़ाइटिंग रोबोट की कहानी, स्प्लिट स्क्रीन और 3D मॉडल के साथ।"
+            },
+            {
+              "video": "quantum-link",
+              "title": "Quantum link",
+              "kind": "एक्सप्लेनर · 2:44",
+              "text": "मुश्किल टॉपिक, आसान वीडियो। मैप एनिमेशन, स्प्लिट स्क्रीन और 3D ग्लोब के साथ।"
+            }
+          ],
+          "note": "इन शॉर्ट में कुछ फ़ुटेज दूसरों का है, और उस पर हक़ भी उन्हीं का है। एडिटिंग, कैप्शन और ग्राफ़िक्स मेरे हैं। Sarkhel robot और Quantum link में 3D भी है, जिसका पैसा अलग से जुड़ता है।"
+        },
+        {
+          "id": "home-films",
+          "heading": "मेरी अपनी छोटी फ़िल्में",
+          "aside": "आवाज़ चालू करके देखिए।",
+          "layout": "twt",
+          "items": [
+            {
+              "video": "power-cut",
+              "title": "Power cut",
+              "kind": "2D · 0:30",
+              "text": "बत्ती गई, फ़ोन नीचे रखे गए, और दीवार पर परछाइयों का खेल शुरू।"
+            },
+            {
+              "video": "count-the-bounces",
+              "title": "Count the bounces",
+              "kind": "3D · 0:27",
+              "text": "गेंद कितनी बार उछली? गिनकर बताइए। जितना लगता है, उतना आसान नहीं।"
+            },
+            {
+              "video": "understood-twice",
+              "title": "Understood twice",
+              "kind": "3D · 0:12",
+              "text": "चाय का कप टूटता है, और दो लैंप उन्हीं टुकड़ों से दो शब्द बना देते हैं।"
+            }
+          ]
+        }
       ],
-      "more": {"id": "more-films", "label": "9 और वीडियो देखें", "items": [
-        {"video": "tesla-roadster", "title": "Flying Tesla Roadster", "kind": "एक्सप्लेनर · 3:37"},
-        {"video": "the-roof-leaks", "title": "The roof leaks", "kind": "3D · 0:28"},
-        {"video": "typing", "title": "Typing…", "kind": "3D · 0:24"},
-        {"video": "play-it-backwards", "title": "Play it backwards", "kind": "3D · 0:13"},
-        {"video": "it-only-spins", "title": "It only spins", "kind": "2D · 0:15"},
-        {"video": "principles", "title": "Principles", "kind": "मूविंग टाइप · 0:13 · बिना आवाज़"},
-        {"video": "one-face", "title": "One face", "kind": "साइंस · 0:15 · बिना आवाज़"},
-        {"video": "dont-pause", "title": "Don’t pause", "kind": "नज़र का धोखा · 0:15"},
-        {"video": "three-claps-and-a-wave", "title": "Three claps and a wave", "kind": "मूविंग टाइप · 0:14"}
-      ]},
-      "photoCredit": "Sarkhel robot में इस्तेमाल फ़ोटो",
-      "photoChanges": "कटआउट, क्रॉप और कलर बदला गया",
-      "by": "फ़ोटो:",
-      "moonCredit": "One face में चाँद का नक्शा: NASA."
+      "more": {
+        "id": "more-films",
+        "label": "9 और वीडियो देखें",
+        "items": [
+          {
+            "video": "tesla-roadster",
+            "title": "Flying Tesla Roadster",
+            "kind": "एक्सप्लेनर · 3:37"
+          },
+          {
+            "video": "the-roof-leaks",
+            "title": "The roof leaks",
+            "kind": "3D · 0:28"
+          },
+          {
+            "video": "typing",
+            "title": "Typing…",
+            "kind": "3D · 0:24"
+          },
+          {
+            "video": "play-it-backwards",
+            "title": "Play it backwards",
+            "kind": "3D · 0:13"
+          },
+          {
+            "video": "it-only-spins",
+            "title": "It only spins",
+            "kind": "2D · 0:15"
+          },
+          {
+            "video": "principles",
+            "title": "Principles",
+            "kind": "टेक्स्ट एनिमेशन · 0:13 · बिना आवाज़"
+          },
+          {
+            "video": "one-face",
+            "title": "One face",
+            "kind": "साइंस · 0:15 · बिना आवाज़"
+          },
+          {
+            "video": "dont-pause",
+            "title": "Don’t pause",
+            "kind": "नज़र का धोखा · 0:15"
+          },
+          {
+            "video": "three-claps-and-a-wave",
+            "title": "Three claps and a wave",
+            "kind": "टेक्स्ट एनिमेशन · 0:14"
+          }
+        ]
+      },
+      "photoCredit": "Sarkhel robot में लगी फ़ोटो",
+      "photoChanges": "बैकग्राउंड हटाया, क्रॉप किया और कलर बदला गया",
+      "by": "· फ़ोटोग्राफ़र:",
+      "moonCredit": "One face में चाँद का नक़्शा: NASA।"
     },
     "samples": {
-      "heading": ["फ़्री सैंपल नहीं।", "काम यहीं है, देखकर तय कीजिए।"],
-      "text": ["मैं फ़्री सैंपल या टेस्ट एडिट नहीं बनाता। ऊपर लगा काम ही मेरा सैंपल है। पसंद आए, तो बात कीजिए।", "छोटे काम से शुरू करना चाहते हैं? {short} में एक शॉर्ट बनवाइए, या {storyboard} में अपने विज्ञापन का स्टोरीबोर्ड। फ़िल्म बनी, तो ये {storyboard} उसके रेट से घट जाएँगे।"]
+      "heading": [
+        "काम यहीं है।",
+        "देखकर तय कीजिए।"
+      ],
+      "text": [
+        "मैं फ़्री सैंपल या टेस्ट एडिट नहीं बनाता। ऊपर लगा काम ही मेरा सैंपल है। पसंद आए, तो बात कीजिए।",
+        "छोटे काम से शुरू करना चाहते हैं? {short} में एक रील या शॉर्ट बनवाइए, या {storyboard} में अपने विज्ञापन का स्टोरीबोर्ड। बाद में वही विज्ञापन मुझसे बनवाते हैं, तो ये {storyboard} उसके रेट में से कम हो जाएँगे।"
+      ]
     },
     "pricing": {
       "heading": "वीडियो एडिटिंग का रेट।",
-      "intro": "कीमत हर देश में एक ही है। काम इनसे अलग हो, तो शुरू करने से पहले नया रेट बता दूँगा।",
+      "intro": "रेट सबके लिए एक ही है, चाहे आप किसी भी देश में हों। काम इन पैकेज से लंबा या अलग हो, तो शुरू करने से पहले पक्का रेट बता दूँगा।",
       "packages": [
-        {"need": "ad", "name": "एनिमेटेड विज्ञापन", "for": "उन ब्रांड और ऐप के लिए, जो कुछ नया ला रहे हैं", "prices": [["2D", "ad2d", true], ["3D", "ad3d", true]], "scope": ["30 सेकंड तक, चौड़ा और खड़ा, दोनों साइज़", "आइडिया, स्टोरीबोर्ड, एनिमेशन और साउंड", "स्टोरीबोर्ड में 2 बार बदलाव, फ़िल्म में 2 बार", "स्टोरीबोर्ड 5 वर्किंग डे में, फिर 2D फ़िल्म 15 और 3D फ़िल्म 20 वर्किंग डे में"], "examples": [["2D", "raat-ko-neend"], ["3D", "kaun-kaun"]]},
-        {"need": "explainer", "name": "एक्सप्लेनर वीडियो", "for": "यूट्यूब चैनल, कोर्स और प्रोडक्ट टीम के लिए", "prices": [["", "explainer", false]], "scope": ["3 मिनट तक, जिसमें 60 सेकंड तक नया 2D एनिमेशन", "आपके फ़ुटेज, स्क्रिप्ट और आवाज़ की रिकॉर्डिंग से", "कैप्शन, ग्राफ़िक्स, कलर और साउंड", "2 बार बदलाव", "पहला वर्शन 10 वर्किंग डे में"], "examples": [["", "quantum-link"]]},
-        {"need": "short", "name": "एक रील / शॉर्ट", "for": "उन क्रिएटर और ब्रांड के लिए, जिनके पास फ़ुटेज है", "prices": [["", "short", false]], "scope": ["एक खड़ा वीडियो, 90 सेकंड तक", "आपके 30 मिनट तक के फ़ुटेज से", "कैप्शन, 6 तक आसान ग्राफ़िक्स, और साउंड", "2 बार बदलाव", "पहला वर्शन 4 वर्किंग डे में"], "examples": [["", "iron-man-reactor"]]}
+        {
+          "need": "ad",
+          "name": "एनिमेटेड विज्ञापन या प्रोडक्ट फ़िल्म",
+          "for": "नया प्रोडक्ट या ऐप लॉन्च कर रहे ब्रांड के लिए",
+          "prices": [
+            [
+              "2D",
+              "ad2d",
+              true
+            ],
+            [
+              "3D",
+              "ad3d",
+              true
+            ]
+          ],
+          "scope": [
+            "30 सेकंड तक, वर्टिकल (9:16) और हॉरिज़ॉन्टल (16:9), दोनों साइज़ में",
+            "आइडिया, स्टोरीबोर्ड, एनिमेशन और साउंड",
+            "स्टोरीबोर्ड में 2 बार बदलाव, विज्ञापन में 2 बार",
+            "स्टोरीबोर्ड 5 वर्किंग डे में, फिर 2D विज्ञापन 15 और 3D विज्ञापन 20 वर्किंग डे में"
+          ],
+          "examples": [
+            [
+              "2D",
+              "raat-ko-neend"
+            ],
+            [
+              "3D",
+              "kaun-kaun"
+            ]
+          ]
+        },
+        {
+          "need": "explainer",
+          "name": "एक्सप्लेनर वीडियो",
+          "for": "यूट्यूब चैनल, कोर्स और प्रोडक्ट टीम के लिए",
+          "prices": [
+            [
+              "",
+              "explainer",
+              false
+            ]
+          ],
+          "scope": [
+            "3 मिनट तक का वीडियो, जिसमें 60 सेकंड तक का नया 2D एनिमेशन",
+            "फ़ुटेज, स्क्रिप्ट और वॉइस रिकॉर्डिंग आपकी",
+            "कैप्शन, ग्राफ़िक्स, कलर और साउंड",
+            "2 बार बदलाव",
+            "पहला वर्शन 10 वर्किंग डे में"
+          ],
+          "examples": [
+            [
+              "",
+              "quantum-link"
+            ]
+          ]
+        },
+        {
+          "need": "short",
+          "name": "एक रील / शॉर्ट",
+          "for": "क्रिएटर और ब्रांड के लिए, जब फ़ुटेज तैयार हो",
+          "prices": [
+            [
+              "",
+              "short",
+              false
+            ]
+          ],
+          "scope": [
+            "एक वर्टिकल (9:16) वीडियो, 90 सेकंड तक",
+            "फ़ुटेज आपका, 30 मिनट तक",
+            "कैप्शन, साउंड और 6 सिंपल ग्राफ़िक्स तक",
+            "2 बार बदलाव",
+            "पहला वर्शन 4 वर्किंग डे में"
+          ],
+          "examples": [
+            [
+              "",
+              "iron-man-reactor"
+            ]
+          ]
+        }
       ],
       "choose": "यही चाहिए",
-      "monthly": {"need": "monthly", "name": "हर महीने 8 शॉर्ट", "text": "हफ़्ते में दो, एक ही स्टाइल में। पहले एक शॉर्ट बनवाइए, फिर महीने का काम। पहले महीने आधा पेमेंट शुरू में, आधा चौथे शॉर्ट के बाद।", "unit": "हर महीने"},
+      "monthly": {
+        "need": "monthly",
+        "name": "हर महीने 8 शॉर्ट",
+        "text": "हफ़्ते में दो रील या शॉर्ट, एक ही स्टाइल में। पहले एक बनवाइए, फिर महीने का पैकेज लीजिए। हर महीने आधा पेमेंट शुरू में, आधा चौथे शॉर्ट के बाद।",
+        "unit": "हर महीने"
+      },
       "termsHeading": "शर्तें, आसान शब्दों में",
       "terms": [
-        "आधा पेमेंट शुरू में, बाक़ी आधा जब आप वीडियो पास कर दें। फ़ाइनल फ़ाइलें पूरा पेमेंट होने के बाद मिलेंगी।",
-        "दिन यानी वर्किंग डे। गिनती तब शुरू होती है जब एडवांस और पूरा सामान मुझे मिल जाए, और आपके जवाब के इंतज़ार में रुकी रहती है।",
-        "एक बार बदलाव यानी बदलावों की एक लिस्ट। नई स्क्रिप्ट, नया आइडिया या नई लंबाई नया काम है, उसका रेट पहले बता दूँगा।",
-        "पूरा पेमेंट होने के बाद फ़ाइनल वीडियो में जो अधिकार मेरे हैं, वे लिखित में आपके। म्यूज़िक, स्टॉक फ़ुटेज और फ़ॉन्ट के अपने लाइसेंस रहते हैं।",
-        "जो भी आप भेजें, उसे इस्तेमाल करने का हक़ आपके पास होना चाहिए।",
-        "आप बीच में रुकें, तो एडवांस हो चुके काम के लिए मेरे पास रहेगा। मैं काम पूरा न कर पाऊँ, तो एडवांस वापस।"
+        "आधा पेमेंट एडवांस, बाक़ी आधा जब आप वीडियो पास कर दें। फ़ाइनल फ़ाइलें पूरा पेमेंट होने के बाद मिलेंगी।",
+        "दिन का मतलब वर्किंग डे। गिनती तब शुरू होगी, जब एडवांस और सारा मटीरियल मुझे मिल जाएगा। जितने दिन आपके जवाब का इंतज़ार रहेगा, वे गिनती में नहीं आएँगे।",
+        "एक बार बदलाव यानी सारे बदलाव एक ही लिस्ट में। स्क्रिप्ट, आइडिया या लंबाई बदली, तो वह नया काम है। उसका रेट पहले बता दूँगा।",
+        "पूरा पेमेंट होने के बाद, फ़ाइनल वीडियो पर मेरा जो भी हक़ (राइट्स) है, वह आपका हो जाएगा। यह मैं लिखकर दूँगा। म्यूज़िक, स्टॉक फ़ुटेज और फ़ॉन्ट पर उनके अपने लाइसेंस लागू रहेंगे।",
+        "आप जो भी भेजें, उसे इस्तेमाल करने का हक़ आपके पास है, यह पक्का करना आपकी ज़िम्मेदारी है।",
+        "आप काम बीच में रोक दें, तो एडवांस वापस नहीं होगा। वह तब तक हुए काम का पेमेंट है। विज्ञापन स्टोरीबोर्ड के बाद रोकें, तो {storyboard} रखकर बाक़ी एडवांस लौटा दूँगा। मैं काम पूरा न कर पाऊँ, तो पूरा एडवांस वापस कर दूँगा।"
       ],
-      "currencyNote": ["डॉलर में रेट के लिए", "English page देखें"]
+      "currencyNote": [
+        "डॉलर में रेट के लिए",
+        "अंग्रेज़ी पेज देखें"
+      ],
+      "storyboard": {
+        "need": "storyboard",
+        "name": "सिर्फ़ स्टोरीबोर्ड",
+        "text": "आपके विज्ञापन का आइडिया और मुख्य फ़्रेम, 5 वर्किंग डे में। बाद में वही विज्ञापन मुझसे बनवाते हैं, तो यह पैसा उसके रेट में से कम हो जाएगा।"
+      }
     },
     "who": {
-      "heading": "आप मुझसे बात करते हैं, और काम भी मैं ही करता हूँ।",
+      "heading": "बात भी मुझसे होगी, काम भी मैं ही करूँगा।",
       "photoAlt": "स्टूडियो में बात करते हुए हिमांशु",
       "text": [
         "मैं हिमांशु हूँ, आगरा से फ़्रीलांस वीडियो एडिटर और मोशन डिज़ाइनर। यूट्यूब वीडियो, रील और एनिमेटेड विज्ञापन बनाता हूँ, हिंदी और अंग्रेज़ी, दोनों में।",
-        "पूरे काम की ज़िम्मेदारी एक ही इंसान की है। कुछ एनिमेशन में कोड और AI टूल इस्तेमाल करता हूँ, और कहाँ किए, यह आपको बता देता हूँ।",
-        "स्टूडियो या एजेंसी हैं? मैं आपके नाम से काम कर सकता हूँ और NDA भी साइन कर सकता हूँ। एक दिन का रेट पूछ लीजिए।"
+        "शुरू से आख़िर तक पूरे काम की ज़िम्मेदारी मेरी है। कुछ एनिमेशन में कोड और AI टूल भी इस्तेमाल करता हूँ, और कहाँ, यह आपको पहले ही बता देता हूँ।",
+        "आप स्टूडियो या एजेंसी से हैं? मैं आपके नाम से काम कर सकता हूँ और NDA भी साइन कर सकता हूँ। एक दिन का रेट चाहिए, तो पूछ लीजिए।"
       ],
-      "links": [["मेरे बारे में और", "about.html"], ["Padma Shree Travels का काम", "padma-shree-travels.html"], ["मेरी AI फ़िल्में", "AI-FILM/"], ["सभी सर्विस", "services.html"]],
+      "links": [
+        [
+          "मेरे बारे में और",
+          "about.html"
+        ],
+        [
+          "Padma Shree Travels का काम",
+          "padma-shree-travels.html"
+        ],
+        [
+          "मेरी AI फ़िल्में",
+          "AI-FILM/"
+        ],
+        [
+          "सभी सर्विस",
+          "services.html"
+        ]
+      ],
       "linksNote": "ये पेज अंग्रेज़ी में हैं।"
     },
     "steps": {
-      "heading": "काम कैसे होता है।",
+      "heading": "काम ऐसे होता है।",
       "items": [
-        ["वीडियो के बारे में बताइए", "किसलिए है, कितना लंबा, और कब तक चाहिए। पसंद का कोई वीडियो हो, तो उसका लिंक भी भेजिए।"],
-        ["रेट और तारीख़ लिखित में लीजिए", "सोमवार से शुक्रवार, एक वर्किंग डे के अंदर जवाब मिलेगा। आधा पेमेंट होते ही काम शुरू।"],
-        ["पहला वर्शन देखिए", "विज्ञापन हो, तो पहले स्टोरीबोर्ड देखिए। जो बदलना हो, एक ही बार में बता दीजिए।"],
-        ["पास कीजिए और फ़ाइल लीजिए", "बाक़ी आधा पेमेंट कीजिए। फ़ाइनल वीडियो अपलोड के लिए तैयार मिलेगा।"]
+        [
+          "वीडियो के बारे में बताइए",
+          "किसलिए है, कितना लंबा, और कब तक चाहिए। पसंद का कोई वीडियो हो, तो उसका लिंक भी भेजिए।"
+        ],
+        [
+          "रेट और तारीख़ लिखित में लीजिए",
+          "एक वर्किंग डे के अंदर जवाब मिलेगा (सोमवार से शुक्रवार)। आधा पेमेंट और सारा मटीरियल मिलते ही काम शुरू।"
+        ],
+        [
+          "पहला वर्शन देखिए",
+          "विज्ञापन हो, तो पहले स्टोरीबोर्ड देखिए। जो भी बदलवाना हो, एक ही लिस्ट में लिखकर भेज दीजिए।"
+        ],
+        [
+          "पास कीजिए और फ़ाइल लीजिए",
+          "बाक़ी आधा पेमेंट कीजिए। फ़ाइनल वीडियो अपलोड के लिए तैयार मिलेगा।"
+        ]
       ]
     },
     "faq": {
-      "heading": "काम देने से पहले के सवाल।",
+      "heading": "मन में कोई सवाल है?",
       "items": [
-        ["मैं भारत से बाहर हूँ। क्या साथ काम हो सकता है?", "हाँ। पूरा काम ऑनलाइन होता है, हिंदी या अंग्रेज़ी में। पेमेंट का तरीक़ा और कॉल का समय काम शुरू होने से पहले तय कर लेंगे।"],
-        ["क्या आप लंबे यूट्यूब वीडियो भी एडिट करते हैं?", "हाँ। 8 से 15 मिनट के वीडियो के लिए फ़ुटेज और स्क्रिप्ट का लिंक भेजिए। कट, कैप्शन और साउंड का रेट बता दूँगा। नया एनिमेशन अलग से जुड़ेगा।"],
-        ["क्या एक लंबे वीडियो से कई शॉर्ट बन सकते हैं?", "हाँ। हर शॉर्ट का रेट वही {short} है। जो हिस्से अकेले भी समझ में आएँ, वे मैं चुन दूँगा।"],
-        ["किस चीज़ का अलग से पैसा लगेगा?", "तीसरी बार बदलाव: शॉर्ट पर {round}, बाक़ी काम पर रेट का 15%। शॉर्ट में दूसरा साइज़ {round}, और 48 घंटे में चाहिए तो रेट का आधा और। एक्सप्लेनर में एक मिनट और नया एनिमेशन {minute}। वॉइसओवर, स्टॉक फ़ुटेज और ख़रीदा हुआ म्यूज़िक जितने का आएगा, उतना ही, और पहले आपसे पूछकर।"],
-        ["क्या आप शूटिंग और वॉइसओवर भी करते हैं?", "शूटिंग नहीं। एडिटिंग आपके फ़ुटेज से होती है, और एनिमेटेड विज्ञापन बिना फ़ुटेज के भी बन जाता है। वॉइसओवर चाहिए, तो पहले बता दीजिए, उसका रेट अलग होगा।"],
-        ["क्या आप AI इस्तेमाल करते हैं?", "कुछ एनिमेशन में हाँ, कोड के साथ। कहाँ करूँगा, यह काम शुरू होने से पहले बता दूँगा। बिल्कुल नहीं चाहिए, तो मैसेज में लिख दीजिए।"],
-        ["फ़ुटेज कैसे भेजें?", "Google Drive का लिंक भेज दीजिए। सीधे WhatsApp पर वीडियो भेजने से क्वालिटी घट सकती है।"]
+        [
+          "मैं भारत से बाहर हूँ। क्या साथ काम हो सकता है?",
+          "हाँ। पूरा काम ऑनलाइन होता है, हिंदी या अंग्रेज़ी में। पेमेंट से पहले रेट, तारीख़ और शर्तें लिखित में मिलेंगी, इनवॉइस के साथ। पेमेंट का तरीक़ा और कॉल का समय भी पहले तय कर लेंगे।"
+        ],
+        [
+          "क्या आप लंबे वीडियो भी एडिट करते हैं?",
+          "हाँ। वीडियो 3 मिनट से लंबा हो, तो फ़ुटेज और स्क्रिप्ट का लिंक भेजिए। एडिटिंग, कैप्शन और साउंड का रेट बता दूँगा। नया एनिमेशन चाहिए, तो उसका पैसा अलग से जुड़ेगा।"
+        ],
+        [
+          "क्या एक लंबे वीडियो से कई रील या शॉर्ट बन सकते हैं?",
+          "हाँ। एक शॉर्ट {short} का है, और हर महीने 8 शॉर्ट {monthly} के। वीडियो में से ऐसे हिस्से मैं चुन लूँगा, जो अलग से देखने पर भी समझ में आएँ।"
+        ],
+        [
+          "किस चीज़ का अलग से पैसा लगेगा?",
+          "तीसरी बार बदलाव करवाएँ, तो शॉर्ट में {round} और बाक़ी काम में रेट का 15% अलग से लगेगा। शॉर्ट किसी दूसरे साइज़ में भी चाहिए, तो {round} और। शॉर्ट 48 घंटे में चाहिए, तो उसके रेट का 50% और। एक्सप्लेनर में 60 सेकंड से ज़्यादा नया एनिमेशन चाहिए, तो हर एक्स्ट्रा मिनट के {minute}। वॉइसओवर, स्टॉक फ़ुटेज और पेड म्यूज़िक जितने में आएँगे, उतना ही पैसा लगेगा, और वह भी पहले आपसे पूछकर।"
+        ],
+        [
+          "क्या आप शूटिंग और वॉइसओवर भी करते हैं?",
+          "शूटिंग मैं नहीं करता। एडिटिंग आपके फ़ुटेज से होती है, और एनिमेटेड विज्ञापन बिना फ़ुटेज के भी बन जाता है। वॉइसओवर चाहिए, तो शुरू में ही बता दीजिए। वॉइस आर्टिस्ट का ख़र्च पहले बता दूँगा।"
+        ],
+        [
+          "क्या आप AI इस्तेमाल करते हैं?",
+          "हाँ, कुछ एनिमेशन में, कोड के साथ। AI कहाँ इस्तेमाल होगा, यह काम शुरू होने से पहले बता दूँगा। AI बिल्कुल नहीं चाहिए, तो मैसेज में लिख दीजिए।"
+        ],
+        [
+          "फ़ुटेज कैसे भेजें?",
+          "Google Drive का लिंक भेज दीजिए। सीधे WhatsApp पर वीडियो भेजने से क्वालिटी घट सकती है।"
+        ]
       ]
     },
     "contact": {
-      "heading": "काम पसंद आया? अब अपना वीडियो बताइए।",
-      "text": "हर मैसेज मैं ख़ुद पढ़ता हूँ। सोमवार से शुक्रवार, एक वर्किंग डे के अंदर जवाब मिलेगा।",
+      "heading": "काम पसंद आया? अब अपने वीडियो के बारे में बताइए।",
+      "text": "हर मैसेज मैं ख़ुद पढ़ता हूँ। एक वर्किंग डे के अंदर जवाब मिलेगा (सोमवार से शुक्रवार)।",
       "form": {
-        "honeypot": "यह जगह ख़ाली छोड़ दें", "name": "आपका नाम", "email": "ईमेल", "need": "क्या बनवाना है?", "choose": "एक चुनिए", "message": "वीडियो के बारे में",
+        "honeypot": "यह जगह ख़ाली छोड़ दें",
+        "name": "आपका नाम",
+        "email": "ईमेल",
+        "need": "क्या बनवाना है?",
+        "choose": "एक चुनिए",
+        "message": "वीडियो के बारे में",
         "help": "किसलिए है, कितना लंबा, कब तक चाहिए, और पसंद के किसी वीडियो का लिंक।",
-        "options": [["ad", "एनिमेटेड विज्ञापन"], ["explainer", "एक्सप्लेनर वीडियो"], ["short", "एक रील / शॉर्ट"], ["monthly", "हर महीने 8 शॉर्ट"], ["storyboard", "विज्ञापन का स्टोरीबोर्ड"], ["long", "लंबा यूट्यूब वीडियो"], ["other", "कुछ और"]],
-        "submit": "भेजें", "subject": "वीडियो का काम"
+        "options": [
+          [
+            "ad",
+            "एनिमेटेड विज्ञापन या प्रोडक्ट फ़िल्म"
+          ],
+          [
+            "explainer",
+            "एक्सप्लेनर वीडियो"
+          ],
+          [
+            "short",
+            "एक रील / शॉर्ट"
+          ],
+          [
+            "monthly",
+            "हर महीने 8 शॉर्ट"
+          ],
+          [
+            "storyboard",
+            "विज्ञापन का स्टोरीबोर्ड"
+          ],
+          [
+            "long",
+            "लंबा वीडियो"
+          ],
+          [
+            "studio",
+            "स्टूडियो या एजेंसी का काम"
+          ],
+          [
+            "other",
+            "कुछ और"
+          ]
+        ],
+        "submit": "भेजें",
+        "subject": "वीडियो का काम"
       },
       "direct": "सबसे आसान रास्ता",
       "whatsapp": "WhatsApp पर बात करें",
@@ -307,12 +1143,22 @@
       "waText": "नमस्ते हिमांशु, मुझे वीडियो एडिटर चाहिए।\nवीडियो (रील / यूट्यूब / विज्ञापन):\nकितने वीडियो, और हर एक कितना लंबा:\nकब तक:\nपसंद का वीडियो (लिंक):"
     },
     "messages": {
-      "name": "अपना नाम लिखिए।", "email": "सही ईमेल लिखिए, ताकि जवाब दे सकूँ।", "need": "इनमें से एक चुनिए।", "message": "वीडियो के बारे में एक-दो लाइन लिखिए।",
-      "sending": "भेजा जा रहा है…", "sent": "धन्यवाद, {name}। आपका मैसेज मिल गया। सोमवार से शुक्रवार, एक वर्किंग डे के अंदर {email} पर जवाब मिलेगा।",
+      "name": "अपना नाम लिखिए।",
+      "email": "सही ईमेल लिखिए, ताकि जवाब दे सकूँ।",
+      "need": "इनमें से एक चुनिए।",
+      "message": "वीडियो के बारे में एक-दो लाइन लिखिए।",
+      "sending": "भेजा जा रहा है…",
+      "sent": "धन्यवाद, {name} जी। आपका मैसेज मिल गया। एक वर्किंग डे के अंदर {email} पर जवाब मिलेगा (सोमवार से शुक्रवार)।",
       "rejected": "मैसेज नहीं गया। आपका लिखा हुआ यहीं है, फिर से कोशिश कीजिए।",
       "unconfirmed": "पक्का नहीं हो पाया कि मैसेज पहुँचा या नहीं। आपका लिखा हुआ यहीं है।",
-      "mail": "ईमेल ऐप से भेजिए।"
+      "mail": "या ईमेल ऐप से भेजिए।"
     }
   },
-  "photo": {"work": "Bust of Admiral Kanhoji Angre", "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg", "by": "Krishna Chaitanya Velaga", "licence": "CC BY-SA 4.0", "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/"}
+  "photo": {
+    "work": "Bust of Admiral Kanhoji Angre",
+    "href": "https://commons.wikimedia.org/wiki/File:Bust_of_Admiral_Kanhoji_Angre_at_Visakha_Museum.jpg",
+    "by": "Krishna Chaitanya Velaga",
+    "licence": "CC BY-SA 4.0",
+    "licenceHref": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
 }

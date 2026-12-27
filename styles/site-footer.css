@@ -81,7 +81,7 @@
 .global-footer-base a:hover{color:var(--gf-ink);text-decoration:underline;text-underline-offset:.22em}
 
 @media(min-width:1440px){.global-footer{width:min(calc(100% - 8rem),82rem)}}
-@media(max-width:1000px){
+@media(max-width:1100px){
   .global-footer-inner{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
   .footer-identity{grid-column:1/-1}
 }

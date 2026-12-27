@@ -52,10 +52,12 @@ function build(lang){
     if(!v)throw Error('Unknown video: '+item.video);
     const [w,h]=/motion-films\/.*-wide/.test(v.poster)?[960,540]:size[v.shape];
     const track=trackFor(v,'en');
-    const tracks=v.hindi&&lang==='en'&&fs.existsSync(path.join(root,track))?`<track kind="subtitles" src="${pre+track}" srclang="en" label="English" default>`:'';
+    const tracks=v.hindi&&lang==='en'&&fs.existsSync(path.join(root,track))?`<track kind="subtitles" src="${pre+track}" srclang="en" label="English">`:'';
     const badge=v.client?ui.client:ui.own;
-    return `<li class="ve-item ve-item--${v.shape}" id="${item.video}"><figure><div class="ve-frame"><video src="${file(v.src)}" preload="none" playsinline controls aria-label="${e(item.title)}, ${e(item.kind)}">${tracks}</video><button class="ve-play" type="button" aria-label="${e(ui.play)} ${e(item.title)}"><img src="${file(v.poster)}" alt="${e(item.title)}, ${e(item.kind)}, ${e(badge)}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async"><span>${icon.play}</span></button></div><figcaption><${level}${latin(item.title)}>${e(item.title)}</${level}><p class="ve-kind"><b>${e(badge)}</b> ${e(item.kind)}</p>${item.text?`<p class="ve-about">${e(item.text)}</p>`:''}</figcaption></figure></li>`;
+    return `<li class="ve-item ve-item--${v.shape}" id="${item.video}" data-need="${needOf(item,v)}"><figure><div class="ve-frame"><video src="${file(v.src)}" preload="none" playsinline controls aria-label="${e(item.title)}, ${e(item.kind)}">${tracks}</video><button class="ve-play" type="button" aria-label="${e(ui.play)} ${e(item.title)}"><img src="${file(v.poster)}" alt="${e(item.title)}, ${e(item.kind)}, ${e(badge)}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async"><span>${icon.play}</span></button><noscript><video src="${file(v.src)}" poster="${file(v.poster)}" preload="none" playsinline controls>${tracks}</video></noscript></div><figcaption><${level}${latin(item.title)}>${e(item.title)}</${level}><p class="ve-kind"><b>${e(badge)}</b> ${e(item.kind.replace(/ · /g,'\u00a0· '))}</p>${item.text?`<p class="ve-about">${e(item.text)}</p>`:''}</figcaption></figure></li>`;
   };
+  // Which package a video leads to when the visitor asks for one like it.
+  const needOf=(item,v)=>/^PT[2-9]M/.test(v.length)?'explainer':v.youtube?'short':'ad';
   const group=g=>`
       <div class="ve-group" id="${g.id}">
         ${g.heading?`<div class="ve-group-head"><h3>${e(g.heading)}</h3>${g.price?`<a href="#prices">${fill(g.price)} <span aria-hidden="true">↓</span></a>`:`<p>${e(g.aside)}</p>`}</div>`:''}
@@ -72,7 +74,7 @@ function build(lang){
         <ul class="ve-row ve-row--three">
           ${t.work.more.items.map(i=>card(i,{level:'h3'})).join('\n          ')}
         </ul>
-        <p class="ve-note">${e(t.work.photoCredit)}: <a href="${e(c.href)}" ${external} lang="en">${e(c.work)}</a> ${e(t.work.by)} <span lang="en">${e(c.by)}</span>, <a href="${e(c.licenceHref)}" ${external} lang="en">${e(c.licence)}</a>, ${e(t.work.photoChanges)}. ${e(t.work.moonCredit)}</p>
+        <p class="ve-note">${e(t.work.photoCredit)}: <a href="${e(c.href)}" ${external} lang="en">${e(c.work)}</a> ${e(t.work.by)} <span lang="en">${e(c.by)}</span>, <a href="${e(c.licenceHref)}" ${external} lang="en">${e(c.licence)}</a>, ${e(t.work.photoChanges)}${lang==='hi'?'।':'.'} ${e(t.work.moonCredit)}</p>
       </details>
       <div class="ve-samples" id="no-free-samples"><h2>${t.samples.heading.map(x=>`<span>${e(x)}</span>`).join(' ')}</h2><div>${t.samples.text.map(x=>`<p>${fill(x)}</p>`).join('')}</div></div>
     </section>`;
@@ -117,12 +119,14 @@ function build(lang){
   const pack=k=>`<article class="ve-pack" data-reveal><h3>${e(k.name)}</h3><p class="ve-for">${e(k.for)}</p><div class="ve-prices">${k.prices.map(priceLine).join('')}</div><ul>${k.scope.map(x=>`<li>${e(x)}</li>`).join('')}</ul><p class="ve-example">${e(ui.example)}: ${k.examples.map(([kind,id])=>`<a href="#${id}">${kind?e(kind)+' ':''}<span${latin(titleOf(id))}>${e(titleOf(id))}</span></a>`).join(', ')}</p><a class="ve-choose" href="#project-contact" data-need="${k.need}">${e(pr.choose)}<span class="ve-sr">: ${e(k.name)}</span></a></article>`;
   const titleOf=id=>t.work.groups.flatMap(g=>g.items).find(i=>i.video===id).title;
   const m=pr.monthly;
+  const extra=(x,price,unit)=>`<div class="ve-extra"><h3>${e(x.name)}</h3><p>${e(x.text)}</p><p class="ve-price"><b>${price}</b>${unit?` <span>${e(unit)}</span>`:''}</p><a class="ve-choose" href="#project-contact" data-need="${x.need}">${e(pr.choose)}<span class="ve-sr">: ${e(x.name)}</span></a></div>`;
   const prices=`
     <section class="ve-pricing" id="prices" aria-labelledby="prices-title"><div class="ve-wrap">
       <div class="ve-head"><h2 id="prices-title">${e(pr.heading)}</h2><p>${e(pr.intro)}</p></div>
       <div class="ve-packs">${pr.packages.map(pack).join('')}</div>
-      <div class="ve-monthly"><h3>${e(m.name)}</h3><p>${e(m.text)}</p><p class="ve-price"><b>${money(p.monthly)}</b> <span>${e(m.unit)}</span></p><a class="ve-choose" href="#project-contact" data-need="${m.need}">${e(pr.choose)}<span class="ve-sr">: ${e(m.name)}</span></a></div>
-      <div class="ve-terms"><h3>${e(pr.termsHeading)}</h3><ul>${pr.terms.map(x=>`<li>${e(x)}</li>`).join('')}</ul><p>${e(pr.currencyNote[0])} <a href="${otherHref}" hreflang="${other}">${e(pr.currencyNote[1])}</a>${lang==='hi'?'।':'.'}</p></div>
+      ${extra(m,money(p.monthly),m.unit)}
+      ${extra(pr.storyboard,money(p.storyboard))}
+      <div class="ve-terms"><h3>${e(pr.termsHeading)}</h3><ul>${pr.terms.map(x=>`<li>${fill(x)}</li>`).join('')}</ul><p>${e(pr.currencyNote[0])} <a href="${otherHref}" hreflang="${other}">${e(pr.currencyNote[1])}</a>${lang==='hi'?'।':'.'}</p></div>
     </div></section>`;
 
   // ---------------------------------------------------------- the person, steps, questions
@@ -171,13 +175,14 @@ function build(lang){
     offer('ad3d',`${ad.name} (3D)`,ad.scope.join('. '),true),
     offer('explainer',explainer.name,explainer.scope.join('. ')),
     offer('short',short.name,short.scope.join('. ')),
-    {...offer('monthly',m.name,m.text),price:undefined,priceSpecification:{'@type':'UnitPriceSpecification',price:p.monthly,priceCurrency:p.currency,unitCode:'MON'}}
+    {...offer('monthly',m.name,m.text),price:undefined,priceSpecification:{'@type':'UnitPriceSpecification',price:p.monthly,priceCurrency:p.currency,unitCode:'MON'}},
+    offer('storyboard',pr.storyboard.name,pr.storyboard.text)
   ];
   const videos=t.work.groups.flatMap(g=>g.items).filter(i=>data.videos[i.video].published).map(i=>{
     const v=data.videos[i.video];
-    return {'@type':'VideoObject','@id':`${urls.en}#${i.video}`,name:i.title,description:i.text,thumbnailUrl:origin+'/'+v.poster,contentUrl:origin+'/'+v.src,uploadDate:v.published+'T00:00:00+05:30',duration:v.length,...(v.hindi?{inLanguage:'hi'}:{}),...(v.youtube?{sameAs:v.youtube,editor:ref}:{creator:ref})};
+    return {'@type':'VideoObject','@id':`${urls[lang]}#${i.video}`,name:i.title,description:i.text,thumbnailUrl:origin+'/'+v.poster,contentUrl:origin+'/'+v.src,uploadDate:v.published+'T00:00:00+05:30',duration:v.length,...(v.hindi?{inLanguage:'hi'}:{}),...(v.youtube?{sameAs:v.youtube,editor:ref}:{creator:ref})};
   });
-  const service={'@type':'Service','@id':urls.en+'#service',name:lang==='hi'?'वीडियो एडिटिंग और मोशन ग्राफ़िक्स':'Freelance video editing and motion graphics',serviceType:'Video editing',description:t.description,url:urls[lang],provider:ref,areaServed:{'@type':'Place',name:'Worldwide'},availableLanguage:['en','hi'],hasOfferCatalog:{'@type':'OfferCatalog',name:pr.heading,itemListElement:catalogue}};
+  const service={'@type':'Service','@id':urls[lang]+'#service',name:lang==='hi'?'वीडियो एडिटिंग और मोशन ग्राफ़िक्स':'Freelance video editing and motion graphics',serviceType:'Video editing',description:t.description,url:urls[lang],provider:ref,areaServed:{'@type':'Place',name:'Worldwide'},availableChannel:{'@type':'ServiceChannel',serviceUrl:urls[lang]+'#project-contact',availableLanguage:['en','hi']},hasOfferCatalog:{'@type':'OfferCatalog',name:pr.heading,itemListElement:catalogue}};
   const graph=[person,website,
     {'@type':'WebPage','@id':urls[lang]+'#webpage',url:urls[lang],name:t.title,description:t.description,inLanguage:lang,dateModified:data.updated,isPartOf:{'@id':website['@id']},primaryImageOfPage:origin+'/images/reel/showreel-wide.webp',mainEntity:{'@id':service['@id']},author:ref},
     service,
@@ -222,7 +227,7 @@ ${fontLinks(pre,lang==='hi'?'videoHindi':'video')}
   <link rel="stylesheet" href="${pre}styles/site-footer.css">
   <link rel="stylesheet" href="${pre}styles/accessibility-baseline.css">
   <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph},null,2).replace(/</g,'\\u003c')}</script>
-  <script defer src="${pre}scripts/video-editor.js"></script>
+  <script defer src="${pre}scripts/video-editor.js" onerror="document.documentElement.classList.add('ve-plain')"></script>
 ${analyticsTag}</head>
 <body class="ve-page" id="top">
   <a class="skip-link" href="#main-content">${e(ui.skip)}</a>
@@ -230,7 +235,7 @@ ${analyticsTag}</head>
   <main id="main-content" tabindex="-1">${hero}${work}${prices}${who}${steps}${faq}${contact}
   </main>
   <div lang="en">${globalFooter(pre)}</div>
-  <script type="application/json" id="video-form-messages">${JSON.stringify({...t.messages,to:email,subject:f.subject}).replace(/</g,'\\u003c')}</script>
+  <script type="application/json" id="video-form-messages">${JSON.stringify({...t.messages,to:email,subject:f.subject,close:ui.close,like:ui.like}).replace(/</g,'\\u003c')}</script>
 </body>
 </html>
 `;

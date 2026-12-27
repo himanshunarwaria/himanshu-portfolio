@@ -17,6 +17,11 @@
       "permanent": true
     },
     {
+      "source": "/hi",
+      "destination": "/hi/video-editing.html",
+      "permanent": false
+    },
+    {
       "source": "/social-media/social-gaj-kesari.html",
       "destination": "/social-media/social-gaj-kesri.html",
       "permanent": true

@@ -271,11 +271,11 @@ const main=`<main id="main-content" tabindex="-1">
     <div class="container">
     <div class="section-heading-row"><div><p class="eyebrow">01 / Films & motion</p><h2 id="films-title" data-split>Stories with<br>a little more movement.</h2></div><div data-reveal><p>Thirteen animated films of my own come first. Client films and AI scene studies follow.</p><a href="#client-films" class="text-link">Go to client films <span aria-hidden="true">↓</span></a></div></div>
     <div class="film-series" id="home-films" role="group" aria-labelledby="home-films-title">
-      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="home-films-title">Home, in four films</h3></div><div><p>Four short animated stories about home, with almost no words. Personal work, not made for a client. Best with the sound on.</p>${link('video-editing.html#home-films','See all four films large','class="text-link"')}</div></div>
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="home-films-title">Home, in four films</h3></div><div><p>Four short animated stories about home, with almost no words. Personal work, not made for a client. Best with the sound on.</p>${link('video-editing.html#home-films','See more of my films','class="text-link"')}</div></div>
       <ol class="film-series-grid">${homeFilms.map(seriesCard).join('')}</ol>
     </div>
     <div class="film-series" id="more-films" role="group" aria-labelledby="more-films-title">
-      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="more-films-title">Nine more short films</h3></div><div><p>Small ideas in motion, 12 to 15 seconds each. Personal work, and the two brands are made up.</p>${link('video-editing.html#more-films','See all nine large','class="text-link"')}</div></div>
+      <div class="film-series-head" data-reveal><div><p class="eyebrow">Concept films</p><h3 id="more-films-title">Nine more short films</h3></div><div><p>Small ideas in motion, 12 to 15 seconds each. Personal work, and the two brands are made up.</p>${link('video-editing.html#more-films','See more videos','class="text-link"')}</div></div>
       <ol class="film-strip" data-reveal>${moreFilms.map(stripCard).join('')}</ol>
     </div>
     <div class="film-series" id="client-films" role="group" aria-labelledby="client-films-title">

@@ -15,7 +15,7 @@ The homepage now demonstrates the work instead of describing it. The sequence is
 - **Website scenes.** The four live sites are full-width scenes in each site's own palette. A tall capture of the real site scrolls inside a browser frame as the page scrolls. On screens at least 961px wide and 620px tall the scenes stack as a sticky deck. This replaces the old secondary-screen controls.
 - **Brand creative rail.** Social Media, Listing and Ads share one horizontal rail with filters, arrow buttons, mouse drag with momentum, and native touch scrolling. Websites are no longer a filter because they have the scenes; `?work=websites` scrolls to them.
 - **Films.** The section opens like a curtain. Each poster plays a short silent loop while it is on screen. The full film still loads only after a play action, in the same native dialog as before.
-- **Concept films first.** Thirteen concept films (added 27 December 2026) open the Films section, which since that day comes straight after the hero, and open `video-editing.html`: the four of "Home, in four films" as large cards (`"series": "home"`), then nine more as a strip (`"series": "more"`). Each exists wide and tall in `videos/home-films/` or `videos/motion-films/` (H.264, 60 fps; wide 1080p, except The roof leaks at 900p, tall 720p; nearly all under 3 Mbps, so they play without stopping on mobile data), with posters in the matching `images/` folder. The homepage dialog plays the wide cut on landscape screens and the tall cut otherwise; the Video Editing page plays the shape its frame has. The homepage text comes from the film entries in `content/portfolio.json`, the Video Editing text from the `films` list in `content/services.json`. "Count the bounces" has no preview, and its text must not explain it: the film only works on people who do not know what is coming.
+- **Concept films first.** Thirteen concept films (added 27 December 2026) open the Films section, which since that day comes straight after the hero: the four of "Home, in four films" as large cards (`"series": "home"`), then nine more as a strip (`"series": "more"`). Each exists wide and tall in `videos/home-films/` or `videos/motion-films/` (H.264, 60 fps; wide 1080p, except The roof leaks at 900p, tall 720p; nearly all under 3 Mbps, so they play without stopping on mobile data), with posters in the matching `images/` folder. The homepage dialog plays the wide cut on landscape screens and the tall cut otherwise. The homepage text comes from the film entries in `content/portfolio.json`; the Video Editing page has its own (see below). "Count the bounces" has no preview, and its text must not explain it: the film only works on people who do not know what is coming.
 - **About and contact.** The portrait changes with pointer position or taps, the paragraph comes into focus as it is read, the four figures count up once, and past brands run as a marquee. Contact opens with the chess portrait and "Your move."
 - **Everywhere.** Headings rise word by word, blocks rise in as they are reached, a lime rule in the header shows reading progress, and a small label follows the pointer over things that open, play or drag. The system cursor is never hidden.
 - **Other pages.** `scripts/site-motion.mjs` adds the same layer to every page outside AI-FILM: cross-page transitions, automatic reveals for blocks below the fold, and a reading-progress rule on long pages.
@@ -27,6 +27,18 @@ The homepage now demonstrates the work instead of describing it. The sequence is
 - Save-Data or a 2G connection keeps the motion and skips extra media (film previews, the hero's tall capture, the portrait frames).
 - Only `transform`, `opacity` and `clip-path` are animated. One `requestAnimationFrame` loop runs, and only while something on screen needs it. There is no animation library, canvas or WebGL.
 - Existing behaviour is kept: filter, scroll and focus restore when returning from a case study; the dialog closes on Escape, returns focus and releases media; the contact form, saved draft, project-type buttons and Copy email work as before.
+
+## The Video Editing page
+
+`scripts/build-video-editing.mjs` writes `video-editing.html` and `hi/video-editing.html` from `content/video-editing.json` (run it after `build-seo-pages.mjs`, before `refresh-search-assets.mjs`). `styles/video-editor.css` and `scripts/video-editor.js` belong to these two pages only.
+
+- **Prices** live once, in `prices.en` (USD) and `prices.hi` (INR). Text uses them as `{short}`, `{explainer}`, `{round}` and so on, and the structured data uses the same numbers. It is one price worldwide: change both currencies together. `seo-checks.mjs` accepts a price in the markup only when the same number is visible on that page.
+- **YouTube view counts** carry the date they were counted. Update the figures, the date line and both languages together.
+- **Videos** are described once in `videos` and placed by name in each language's groups. A row mixes tall and wide videos at one height, so its layout name says the order: `ttw`, `wtt`, `twt`, `ww`. `published` is only filled in when the first publication date is known; it decides which videos get structured data.
+- **Subtitles**: a file at `videos/subtitles/<video file name>.en.vtt` is picked up by itself and shown on the English page.
+- **The showreel** is silent and loads after the page, never by itself for reduced motion, Save-Data or slow connections. New reel, new file name: `/videos/` is cached for 7 days.
+- The homepage links to `#home-films` and `#more-films`; keep both ids.
+- `content/services.json` keeps only this service's card text and date (`"page"` names the generator).
 
 ## Source files and regeneration
 
@@ -52,6 +64,7 @@ Run in this order after editing source content:
 node scripts/build-motion-media.mjs   # only when films, portraits or ribbon sources change
 node scripts/build-portfolio.mjs
 node scripts/build-seo-pages.mjs
+node scripts/build-video-editing.mjs
 node scripts/refresh-search-assets.mjs
 node scripts/audit-seo.mjs --check --report artifacts/kinetic/seo-report.json
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/validate-portfolio.ps1

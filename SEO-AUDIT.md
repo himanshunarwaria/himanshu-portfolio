@@ -105,6 +105,7 @@ Service copy lives in `content/services.json`; the shared identity and canonical
 ```powershell
 node scripts/build-portfolio.mjs
 node scripts/build-seo-pages.mjs
+node scripts/build-video-editing.mjs
 node scripts/refresh-search-assets.mjs
 node scripts/audit-seo.mjs --check --report artifacts/seo/after.json
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/validate-portfolio.ps1
