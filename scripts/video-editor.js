@@ -218,6 +218,7 @@
       submit.textContent = submitLabel;
       if (outcome === 'sent') {
         form.reset();
+        if (window.gtag) window.gtag('event', 'generate_lead', { lead_source: 'video editing' });
         say(words.sent.replace('{name}', name).replace('{email}', email), 'sent');
       } else fail(words[outcome]);
     });

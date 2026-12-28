@@ -58,7 +58,7 @@ export function globalFooter(prefix=''){
     </div>
     <div class="global-footer-base">
       <p>© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>
-      <a href="#top">Back to top</a>
+      <p class="footer-base-links"><a href="${prefix}privacy.html">Privacy</a> <a href="#top">Back to top</a></p>
     </div>
   </footer>`;
 }

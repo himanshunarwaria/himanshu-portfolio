@@ -74,6 +74,7 @@
 .directory-subtitle+.service-directory{margin-bottom:4rem}
 .service-prose p+p{margin-top:1.2rem}
 .service-prose{color:#5c6068}
+.service-page .privacy-updated{margin:0 0 3rem;color:#5c6068;font-size:.88rem}
 .service-prose>a{display:inline-block;margin-top:1.5rem}
 .service-work-links{display:flex;flex-wrap:wrap;gap:1rem 2rem;margin-top:2rem}
 .profile-photo{width:min(100%,24rem);justify-self:end}

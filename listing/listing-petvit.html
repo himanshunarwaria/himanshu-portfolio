@@ -87,6 +87,7 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
 <link rel="stylesheet" href="../styles/site-footer.css">
   <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
   <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/scripts/google-analytics.js"></script>
   <link rel="stylesheet" href="../styles/motion.css">
   <script defer src="../scripts/motion.js" data-auto></script>
 </head>
@@ -203,7 +204,7 @@ footer{border-top:1px solid var(--border);padding:3rem;display:flex;justify-cont
     </div>
     <div class="global-footer-base">
       <p>© <span data-current-year>2026</span> · Design, websites &amp; film · Agra, India</p>
-      <a href="#top">Back to top</a>
+      <p class="footer-base-links"><a href="../privacy.html">Privacy</a> <a href="#top">Back to top</a></p>
     </div>
   </footer>
 <script>document.documentElement.classList.add('js-loaded');const cursor=document.getElementById('cursor');let cx=-100,cy=-100,tx=-100,ty=-100;document.addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});function ac(){cx+=(tx-cx)*.12;cy+=(ty-cy)*.12;cursor.style.left=cx+'px';cursor.style.top=cy+'px';requestAnimationFrame(ac)}if(matchMedia('(pointer:fine)').matches)ac();document.querySelectorAll('a,.listing-img,.btn').forEach(el=>{el.addEventListener('mouseenter',()=>cursor.classList.add('hover'));el.addEventListener('mouseleave',()=>cursor.classList.remove('hover'))});const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{let n=0;entries.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),Math.min(n++,5)*60);io.unobserve(e.target)}})},{threshold:.08});reveals.forEach(r=>io.observe(r));</script>

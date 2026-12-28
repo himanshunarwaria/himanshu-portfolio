@@ -78,6 +78,7 @@
   color:inherit;
   text-decoration:none;
 }
+.global-footer .footer-base-links{display:flex;flex-wrap:wrap;gap:0 1.5rem}
 .global-footer-base a:hover{color:var(--gf-ink);text-decoration:underline;text-underline-offset:.22em}
 
 @media(min-width:1440px){.global-footer{width:min(calc(100% - 8rem),82rem)}}

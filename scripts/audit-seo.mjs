@@ -3,7 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {origin,canonicalPath} from './seo-config.mjs';
 import {runExtraChecks} from './seo-checks.mjs';
-import {analyticsPath} from './analytics.mjs';
+import {analyticsPath,googleAnalyticsPath} from './analytics.mjs';
 import {thirdPartyFonts} from './site-fonts.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -39,8 +39,10 @@ const pages=walk(root).map(file=>{
   if(!title)issue(route,'title','Missing title');
   if(!meta('description'))issue(route,'description','Missing meta description');
   if(h1s!==1)issue(route,'h1',`Expected one H1, found ${h1s}`);
-  const trackers=html.split(analyticsPath).length-1;
-  if(trackers!==1)issue(route,'analytics',`Expected one analytics script, found ${trackers}`);
+  for(const script of [analyticsPath,googleAnalyticsPath]){
+    const trackers=html.split(script).length-1;
+    if(trackers!==1)issue(route,'analytics',`Expected ${script} once, found ${trackers}`);
+  }
   if(thirdPartyFonts.test(html))issue(route,'third-party-fonts','Page still loads fonts from Google; run refresh-search-assets.mjs');
   if(!/\/fonts\.css"/.test(html))issue(route,'fonts-missing','Page does not load the self-hosted font stylesheet');
   if(indexable){

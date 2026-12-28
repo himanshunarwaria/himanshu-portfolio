@@ -241,6 +241,7 @@
         setIdle('Send brief');
         if (outcome === 'sent') {
           justSent = true;
+          if (window.gtag) window.gtag('event', 'generate_lead', { lead_source: 'project brief' });
           form.reset();
           form.elements.projectType.dispatchEvent(new Event('change', { bubbles: true }));
           try { localStorage.removeItem(storageKey); } catch (error) { /* Nothing was stored. */ }
