@@ -88,6 +88,35 @@
       "hindi": true,
       "length": "PT24S"
     },
+    "wrong-war": {
+      "src": "videos/product-films/wrong-war-wide.mp4",
+      "poster": "images/product-films/wrong-war-wide.webp",
+      "shape": "wide",
+      "need": "other",
+      "tracks": {
+        "en": [
+          [
+            "captions",
+            "en",
+            "English"
+          ]
+        ],
+        "hi": [
+          [
+            "subtitles",
+            "hi",
+            "हिंदी"
+          ],
+          [
+            "captions",
+            "en",
+            "English"
+          ]
+        ]
+      },
+      "length": "PT40S",
+      "published": "2026-12-28"
+    },
     "good-bye": {
       "src": "videos/product-films/good-bye-wide.mp4",
       "poster": "images/product-films/good-bye-wide.webp",
@@ -278,29 +307,50 @@
       "groups": [
         {
           "id": "documentary",
-          "heading": "Documentary",
-          "aside": "A true story in 40 seconds. Watch it with sound.",
-          "layout": "ww ve-row--lead",
+          "heading": "Documentaries",
+          "aside": "True stories in 40 seconds. Watch them with sound.",
+          "layout": "ww ve-row--lead ve-row--beside",
           "items": [
+            {
+              "video": "wrong-war",
+              "title": "Wrong war",
+              "kind": "Documentary · 0:40",
+              "text": "Why was the Taj Mahal covered? The internet says camouflage. The man in charge wrote down another reason. The old photos and films are real; the parts I built in 3D are labelled on screen.",
+              "credits": {
+                "label": "Sources and credits",
+                "items": [
+                  "Facts: M. S. Vats, “Repairs to the Taj Mahal”, Ancient India No. 1, 1946; C.B.I. Roundup, 29 July 1943; India-Burma Theater Roundup, 31 May 1945 (“approximately 4,000,000 candlepower” is Sgt. Paul Brundza’s figure); TIME, 20 December 1971.",
+                  "What the film does not claim: I found no wartime document that calls the 1940s scaffold camouflage, but someone may also have seen it that way. Sources differ on how much of the Taj Mahal was covered in 1971. That war was also the last stage of Bangladesh’s war of independence.",
+                  "Soldiers on the dome, dome in its scaffold: US Office of War Information, 1943, Library of Congress. Soldiers’ photo printed in C.B.I. Roundup as by T/Sgt. Steve Palinkas.",
+                  "Scaffold from the garden and from the air: photographer unknown, about 1943, from an album shared by John Atherton ([1](https://www.flickr.com/photos/gbaku/3687753113), [2](https://www.flickr.com/photos/gbaku/3687883393), [3](https://www.flickr.com/photos/gbaku/3688297227)), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Cropped and restored; camera movement and red pencil added.",
+                  "Pictures of 1971: made in 3D from [Taj Mahal before dawn](https://www.flickr.com/photos/jmorgan/4188504865) by Justin Morgan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). I found no free photo of the covered Taj Mahal. Moon: NASA’s Scientific Visualization Studio.",
+                  "Years before the war: John Murray, about 1855 and 1864, The Metropolitan Museum of Art. [Le Taj Mahal](https://commons.wikimedia.org/wiki/File:Le_Taj_Mahal_-_AI13061.webm), Roger Dumas, 1927, Musée départemental Albert-Kahn, Département des Hauts-de-Seine, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped and toned.",
+                  "Old film: US National Archives (Japanese film, 1943; US Navy, 1944; United News, US War Department and US Army, 1945).",
+                  "Rebuilt by me: the close bamboo, the inside of the dome, the water, the jars and the falling cloth. The book page is set again with the words of 1946. Some photo edges are extended.",
+                  "My changed versions of the CC BY-SA pictures above are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This does not include the music, sound effects or voice.",
+                  "Voice: computer voice (ElevenLabs). Music: “Reveal the Truth” by Philip Ayers. Music and sound effects from Epidemic Sound."
+                ]
+              }
+            },
             {
               "video": "good-bye",
               "title": "Good-bye",
               "kind": "Documentary · 0:40",
-              "text": "A train dispatcher’s last word, told with real pictures from Halifax, Canada, 1917. The telegraph in the opening is rebuilt in 3D."
+              "text": "A train dispatcher’s last word, told with real pictures from Halifax, Canada, 1917. The telegraph in the opening is rebuilt in 3D.",
+              "credits": {
+                "label": "Sources and credits",
+                "items": [
+                  "Telegraph key and watch: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345) by Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([licence page saved in 2019](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/)). Cropped, cut out, relit and recoloured.",
+                  "Map: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Later markings removed; light, fire and smoke added.",
+                  "Railway tracks: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Cropped, camera movement added.",
+                  "Portrait, street photo (Gauvin & Gentzel) and old film (W.G. MacLaughlan): Nova Scotia Archives. Newspaper: The New York Times, 10 December 1917, with a glow added.",
+                  "Cloud: Underwood & Underwood, US National Archives. The small ship in front is not the one that exploded.",
+                  "Rebuilt by me: the telegraph in the opening, the desk, the paper and the clicks. The light on the map shows the railway line, not how far the train came.",
+                  "Voice: computer voice (HeyGen). Music: “Down to Nothing” by Marten Moses and “Memiens” by Aerian. Music and sound effects from Epidemic Sound."
+                ]
+              }
             }
-          ],
-          "credits": {
-            "label": "Sources and credits",
-            "items": [
-              "Telegraph key and watch: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345) by Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([licence page saved in 2019](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/)). Cropped, cut out, relit and recoloured.",
-              "Map: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Later markings removed; light, fire and smoke added.",
-              "Railway tracks: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Cropped, camera movement added.",
-              "Portrait, street photo (Gauvin & Gentzel) and old film (W.G. MacLaughlan): Nova Scotia Archives. Newspaper: The New York Times, 10 December 1917, with a glow added.",
-              "Cloud: Underwood & Underwood, US National Archives. The small ship in front is not the one that exploded.",
-              "Rebuilt by me: the telegraph in the opening, the desk, the paper and the clicks. The light on the map shows the railway line, not how far the train came.",
-              "Voice: computer voice (HeyGen). Music: “Down to Nothing” by Marten Moses and “Memiens” by Aerian. Music and sound effects from Epidemic Sound."
-            ]
-          }
+          ]
         },
         {
           "id": "ads",
@@ -799,28 +849,49 @@
         {
           "id": "documentary",
           "heading": "डॉक्यूमेंट्री",
-          "aside": "40 सेकंड में एक सच्ची कहानी। आवाज़ चालू करके देखिए।",
-          "layout": "ww ve-row--lead",
+          "aside": "40 सेकंड में सच्ची कहानियाँ। आवाज़ चालू करके देखिए।",
+          "layout": "ww ve-row--lead ve-row--beside",
           "items": [
+            {
+              "video": "wrong-war",
+              "title": "Wrong war",
+              "kind": "डॉक्यूमेंट्री · 0:40 · अंग्रेज़ी में, हिंदी सबटाइटल के साथ",
+              "text": "ताज महल को क्यों ढका गया था? इंटरनेट कहता है, दुश्मन से छिपाने के लिए। पर काम के प्रभारी अफ़सर ने कोई और वजह लिखी थी। पुरानी तस्वीरें और फ़िल्में असली हैं; जो हिस्से मैंने 3D में बनाए, उन पर स्क्रीन पर लिखा है।",
+              "credits": {
+                "label": "तस्वीरें, आवाज़ और क्रेडिट",
+                "items": [
+                  "जानकारी के स्रोत: M. S. Vats, “Repairs to the Taj Mahal”, Ancient India No. 1, 1946; C.B.I. Roundup, 29 जुलाई 1943; India-Burma Theater Roundup, 31 मई 1945 (“क़रीब 40 लाख कैंडलपावर” का आँकड़ा Sgt. Paul Brundza का है); TIME, 20 दिसंबर 1971।",
+                  "फ़िल्म क्या दावा नहीं करती: मुझे युद्ध के समय का ऐसा कोई काग़ज़ नहीं मिला जो 1940 के दशक के मचान को छिपाने का तरीक़ा बताता हो, पर हो सकता है कि किसी ने उसे ऐसे भी देखा हो। 1971 में ताज महल का कितना हिस्सा ढका गया, इस पर स्रोत एकमत नहीं हैं। वह युद्ध बांग्लादेश के स्वतंत्रता संग्राम का आख़िरी दौर भी था।",
+                  "गुंबद पर सैनिक और मचान में गुंबद: US Office of War Information, 1943, Library of Congress। सैनिकों की फ़ोटो C.B.I. Roundup में T/Sgt. Steve Palinkas के नाम से छपी थी।",
+                  "बाग़ से और आसमान से मचान: फ़ोटोग्राफ़र अज्ञात, क़रीब 1943, John Atherton के साझा किए एल्बम से ([1](https://www.flickr.com/photos/gbaku/3687753113), [2](https://www.flickr.com/photos/gbaku/3687883393), [3](https://www.flickr.com/photos/gbaku/3688297227)), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)। क्रॉप और साफ़ किया; कैमरा मूवमेंट और लाल पेंसिल जोड़ी।",
+                  "1971 के दृश्य: Justin Morgan की फ़ोटो [Taj Mahal before dawn](https://www.flickr.com/photos/jmorgan/4188504865) से 3D में बनाए, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)। ढके हुए ताज महल की कोई मुफ़्त इस्तेमाल वाली फ़ोटो मुझे नहीं मिली। चाँद: NASA’s Scientific Visualization Studio।",
+                  "युद्ध से पहले के साल: John Murray, क़रीब 1855 और 1864, The Metropolitan Museum of Art। [Le Taj Mahal](https://commons.wikimedia.org/wiki/File:Le_Taj_Mahal_-_AI13061.webm), Roger Dumas, 1927, Musée départemental Albert-Kahn, Département des Hauts-de-Seine, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), क्रॉप किया और रंग बदला।",
+                  "पुरानी फ़िल्में: US National Archives (जापानी फ़िल्म, 1943; US Navy, 1944; United News, US War Department और US Army, 1945)।",
+                  "जो मैंने बनाया: पास से दिखने वाले बाँस, गुंबद का अंदरूनी हिस्सा, पानी, जार और गिरता हुआ कपड़ा। किताब का पन्ना 1946 के शब्दों से दोबारा बनाया गया है। कुछ तस्वीरों के किनारे बढ़ाए गए हैं।",
+                  "ऊपर की CC BY-SA तस्वीरों के मेरे बदले हुए रूप [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) के तहत साझा हैं। इसमें संगीत, साउंड इफ़ेक्ट और आवाज़ शामिल नहीं हैं।",
+                  "आवाज़: कंप्यूटर की आवाज़ (ElevenLabs)। संगीत: Philip Ayers का “Reveal the Truth”। संगीत और साउंड इफ़ेक्ट Epidemic Sound से।"
+                ]
+              }
+            },
             {
               "video": "good-bye",
               "title": "Good-bye",
               "kind": "डॉक्यूमेंट्री · 0:40 · अंग्रेज़ी में, हिंदी सबटाइटल के साथ",
-              "text": "कनाडा के हैलिफ़ैक्स शहर के एक रेलवे कर्मचारी का आख़िरी शब्द। 1917 की सच्ची कहानी, असली तस्वीरों के साथ। शुरुआत में दिखने वाला टेलीग्राफ़ 3D में बनाया गया है।"
+              "text": "कनाडा के हैलिफ़ैक्स शहर के एक रेलवे कर्मचारी का आख़िरी शब्द। 1917 की सच्ची कहानी, असली तस्वीरों के साथ। शुरुआत में दिखने वाला टेलीग्राफ़ 3D में बनाया गया है।",
+              "credits": {
+                "label": "तस्वीरें, आवाज़ और क्रेडिट",
+                "items": [
+                  "टेलीग्राफ़ कुंजी और घड़ी: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345), फ़ोटोग्राफ़र Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([2019 में सेव किया गया लाइसेंस पेज](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/))। क्रॉप किया, बैकग्राउंड हटाया, रोशनी और रंग बदले।",
+                  "नक़्शा: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। बाद में लगाए गए निशान हटाए; रोशनी, आग और धुआँ जोड़ा।",
+                  "रेल की पटरियाँ: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। क्रॉप किया, कैमरा मूवमेंट जोड़ा।",
+                  "पोर्ट्रेट, सड़क की फ़ोटो (Gauvin & Gentzel) और पुरानी फ़िल्म (W.G. MacLaughlan): Nova Scotia Archives। अख़बार: The New York Times, 10 दिसंबर 1917, शब्दों की चमक जोड़ी गई है।",
+                  "धुएँ का बादल: Underwood & Underwood, US National Archives। सामने दिख रहा छोटा जहाज़ वह नहीं है जिसमें धमाका हुआ।",
+                  "जो मैंने बनाया: शुरुआत का टेलीग्राफ़, मेज़, काग़ज़ और टिक-टिक की आवाज़। नक़्शे पर चलती रोशनी रेल लाइन दिखाती है, यह नहीं कि ट्रेन कहाँ तक पहुँची थी।",
+                  "आवाज़: कंप्यूटर की आवाज़ (HeyGen)। संगीत: Marten Moses का “Down to Nothing” और Aerian का “Memiens”। संगीत और साउंड इफ़ेक्ट Epidemic Sound से।"
+                ]
+              }
             }
-          ],
-          "credits": {
-            "label": "तस्वीरें, आवाज़ और क्रेडिट",
-            "items": [
-              "टेलीग्राफ़ कुंजी और घड़ी: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345), फ़ोटोग्राफ़र Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([2019 में सेव किया गया लाइसेंस पेज](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/))। क्रॉप किया, बैकग्राउंड हटाया, रोशनी और रंग बदले।",
-              "नक़्शा: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। बाद में लगाए गए निशान हटाए; रोशनी, आग और धुआँ जोड़ा।",
-              "रेल की पटरियाँ: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। क्रॉप किया, कैमरा मूवमेंट जोड़ा।",
-              "पोर्ट्रेट, सड़क की फ़ोटो (Gauvin & Gentzel) और पुरानी फ़िल्म (W.G. MacLaughlan): Nova Scotia Archives। अख़बार: The New York Times, 10 दिसंबर 1917, शब्दों की चमक जोड़ी गई है।",
-              "धुएँ का बादल: Underwood & Underwood, US National Archives। सामने दिख रहा छोटा जहाज़ वह नहीं है जिसमें धमाका हुआ।",
-              "जो मैंने बनाया: शुरुआत का टेलीग्राफ़, मेज़, काग़ज़ और टिक-टिक की आवाज़। नक़्शे पर चलती रोशनी रेल लाइन दिखाती है, यह नहीं कि ट्रेन कहाँ तक पहुँची थी।",
-              "आवाज़: कंप्यूटर की आवाज़ (HeyGen)। संगीत: Marten Moses का “Down to Nothing” और Aerian का “Memiens”। संगीत और साउंड इफ़ेक्ट Epidemic Sound से।"
-            ]
-          }
+          ]
         },
         {
           "id": "ads",

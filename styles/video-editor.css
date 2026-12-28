@@ -95,6 +95,12 @@ html{scroll-behavior:smooth;scroll-padding-top:4.25rem}
 /* The first video of the page gets the whole width. */
 .ve-row--lead>:first-child{grid-column:1/-1}
 .ve-row--lead>:first-child .ve-about{max-width:46rem}
+/* The second one stands beside its text. */
+@media(min-width:901px){
+  .ve-row--beside>:nth-child(2){grid-column:1/-1}
+  .ve-row--beside>:nth-child(2) figure{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;align-items:center}
+  .ve-row--beside>:nth-child(2) figcaption{padding-top:0}
+}
 .ve-item,.ve-group{scroll-margin-top:1.5rem}
 .ve-item:target .ve-frame{outline:3px solid var(--night);outline-offset:4px}
 .ve-frame{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:.4rem;background:var(--night)}
