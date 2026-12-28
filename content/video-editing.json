@@ -88,6 +88,35 @@
       "hindi": true,
       "length": "PT24S"
     },
+    "good-bye": {
+      "src": "videos/product-films/good-bye-wide.mp4",
+      "poster": "images/product-films/good-bye-wide.webp",
+      "shape": "wide",
+      "need": "other",
+      "tracks": {
+        "en": [
+          [
+            "captions",
+            "en",
+            "English"
+          ]
+        ],
+        "hi": [
+          [
+            "subtitles",
+            "hi",
+            "हिंदी"
+          ],
+          [
+            "captions",
+            "en",
+            "English"
+          ]
+        ]
+      },
+      "length": "PT40S",
+      "published": "2026-12-28"
+    },
     "pipedown": {
       "src": "videos/product-films/pipedown-wide.mp4",
       "poster": "images/product-films/pipedown-wide.webp",
@@ -247,6 +276,32 @@
       "heading": "Find the kind of video you need.",
       "intro": "Each one says whether it was for a client. The client videos are in Hindi, with English subtitles. I edit in English too.",
       "groups": [
+        {
+          "id": "documentary",
+          "heading": "Documentary",
+          "aside": "A true story in 40 seconds. Watch it with sound.",
+          "layout": "ww ve-row--lead",
+          "items": [
+            {
+              "video": "good-bye",
+              "title": "Good-bye",
+              "kind": "Documentary · 0:40",
+              "text": "A train dispatcher’s last word, told with real pictures from Halifax, Canada, 1917. The telegraph in the opening is rebuilt in 3D."
+            }
+          ],
+          "credits": {
+            "label": "Sources and credits",
+            "items": [
+              "Telegraph key and watch: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345) by Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([licence page saved in 2019](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/)). Cropped, cut out, relit and recoloured.",
+              "Map: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Later markings removed; light, fire and smoke added.",
+              "Railway tracks: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Cropped, camera movement added.",
+              "Portrait, street photo (Gauvin & Gentzel) and old film (W.G. MacLaughlan): Nova Scotia Archives. Newspaper: The New York Times, 10 December 1917, with a glow added.",
+              "Cloud: Underwood & Underwood, US National Archives. The small ship in front is not the one that exploded.",
+              "Rebuilt by me: the telegraph in the opening, the desk, the paper and the clicks. The light on the map shows the railway line, not how far the train came.",
+              "Voice: computer voice (HeyGen). Music: “Down to Nothing” by Marten Moses and “Memiens” by Aerian. Music and sound effects from Epidemic Sound."
+            ]
+          }
+        },
         {
           "id": "ads",
           "heading": "Ads and product films",
@@ -741,6 +796,32 @@
       "heading": "आपको कैसा वीडियो चाहिए?",
       "intro": "जो आपकी ज़रूरत के सबसे क़रीब हो, उसे ध्यान से देखिए। हर वीडियो पर लिखा है कि वह क्लाइंट का काम है या मेरी अपनी फ़िल्म।",
       "groups": [
+        {
+          "id": "documentary",
+          "heading": "डॉक्यूमेंट्री",
+          "aside": "40 सेकंड में एक सच्ची कहानी। आवाज़ चालू करके देखिए।",
+          "layout": "ww ve-row--lead",
+          "items": [
+            {
+              "video": "good-bye",
+              "title": "Good-bye",
+              "kind": "डॉक्यूमेंट्री · 0:40 · अंग्रेज़ी में, हिंदी सबटाइटल के साथ",
+              "text": "कनाडा के हैलिफ़ैक्स शहर के एक रेलवे कर्मचारी का आख़िरी शब्द। 1917 की सच्ची कहानी, असली तस्वीरों के साथ। शुरुआत में दिखने वाला टेलीग्राफ़ 3D में बनाया गया है।"
+            }
+          ],
+          "credits": {
+            "label": "तस्वीरें, आवाज़ और क्रेडिट",
+            "items": [
+              "टेलीग्राफ़ कुंजी और घड़ी: [Halifax Explosion Artifacts, Maritime Museum](https://www.flickr.com/photos/brownpau/44570489345), फ़ोटोग्राफ़र Paulo O, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([2019 में सेव किया गया लाइसेंस पेज](https://web.archive.org/web/20190120181551/https://www.flickr.com/photos/44124483743@N01/44570489345/))। क्रॉप किया, बैकग्राउंड हटाया, रोशनी और रंग बदले।",
+              "नक़्शा: [Plan of the City of Halifax](https://www.flickr.com/photos/lac-bac/8148373492), Royal Society of Canada, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। बाद में लगाए गए निशान हटाए; रोशनी, आग और धुआँ जोड़ा।",
+              "रेल की पटरियाँ: [View of Halifax from the waterfront](https://www.flickr.com/photos/lac-bac/8148373232), W.G. MacLaughlan, Library and Archives Canada, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)। क्रॉप किया, कैमरा मूवमेंट जोड़ा।",
+              "पोर्ट्रेट, सड़क की फ़ोटो (Gauvin & Gentzel) और पुरानी फ़िल्म (W.G. MacLaughlan): Nova Scotia Archives। अख़बार: The New York Times, 10 दिसंबर 1917, शब्दों की चमक जोड़ी गई है।",
+              "धुएँ का बादल: Underwood & Underwood, US National Archives। सामने दिख रहा छोटा जहाज़ वह नहीं है जिसमें धमाका हुआ।",
+              "जो मैंने बनाया: शुरुआत का टेलीग्राफ़, मेज़, काग़ज़ और टिक-टिक की आवाज़। नक़्शे पर चलती रोशनी रेल लाइन दिखाती है, यह नहीं कि ट्रेन कहाँ तक पहुँची थी।",
+              "आवाज़: कंप्यूटर की आवाज़ (HeyGen)। संगीत: Marten Moses का “Down to Nothing” और Aerian का “Memiens”। संगीत और साउंड इफ़ेक्ट Epidemic Sound से।"
+            ]
+          }
+        },
         {
           "id": "ads",
           "heading": "विज्ञापन और प्रोडक्ट फ़िल्में",

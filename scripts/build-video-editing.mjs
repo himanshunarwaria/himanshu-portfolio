@@ -30,6 +30,7 @@ const icon={
   pause:'<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>'
 };
 // Subtitles are optional: a video with content at videos/subtitles/<name>.<lang>.vtt gets a track.
+// A video can also list its own tracks per page language, as [kind, language, label].
 const trackFor=(video,lang)=>`videos/subtitles/${path.basename(video.src,'.mp4')}.${lang}.vtt`;
 
 function build(lang){
@@ -52,18 +53,21 @@ function build(lang){
     if(!v)throw Error('Unknown video: '+item.video);
     const [w,h]=/motion-films\/.*-wide/.test(v.poster)?[960,540]:size[v.shape];
     const track=trackFor(v,'en');
-    const tracks=v.hindi&&lang==='en'&&fs.existsSync(path.join(root,track))?`<track kind="subtitles" src="${pre+track}" srclang="en" label="English">`:'';
+    const tracks=v.tracks?v.tracks[lang].map(([kind,code,label])=>`<track kind="${kind}" src="${file(trackFor(v,code))}" srclang="${code}" label="${e(label)}">`).join(''):v.hindi&&lang==='en'&&fs.existsSync(path.join(root,track))?`<track kind="subtitles" src="${pre+track}" srclang="en" label="English">`:'';
     const badge=v.client?ui.client:ui.own;
     return `<li class="ve-item ve-item--${v.shape}" id="${item.video}" data-need="${needOf(item,v)}"><figure><div class="ve-frame"><video src="${file(v.src)}" preload="none" playsinline controls aria-label="${e(item.title)}, ${e(item.kind)}">${tracks}</video><button class="ve-play" type="button" aria-label="${e(ui.play)} ${e(item.title)}"><img src="${file(v.poster)}" alt="${e(item.title)}, ${e(item.kind)}, ${e(badge)}" width="${w}" height="${h}"${lazy?' loading="lazy"':''} decoding="async"><span>${icon.play}</span></button><noscript><video src="${file(v.src)}" poster="${file(v.poster)}" preload="none" playsinline controls>${tracks}</video></noscript></div><figcaption><${level}${latin(item.title)}>${e(item.title)}</${level}><p class="ve-kind"><b>${e(badge)}</b> ${e(item.kind.replace(/ · /g,'\u00a0· '))}</p>${item.text?`<p class="ve-about">${e(item.text)}</p>`:''}</figcaption></figure></li>`;
   };
   // Which package a video leads to when the visitor asks for one like it.
-  const needOf=(item,v)=>/^PT[2-9]M/.test(v.length)?'explainer':v.youtube?'short':'ad';
+  const needOf=(item,v)=>v.need||(/^PT[2-9]M/.test(v.length)?'explainer':v.youtube?'short':'ad');
+  // Credits may hold links, written [label](address).
+  const linked=text=>e(text).replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g,(all,label,href)=>`<a href="${href}" ${external}${latin(label)}>${label}</a>`);
+  const credits=c=>`\n        <details class="ve-credits"><summary>${e(c.label)}</summary><ul>${c.items.map(x=>`<li>${linked(x)}</li>`).join('')}</ul></details>`;
   const group=g=>`
       <div class="ve-group" id="${g.id}">
         ${g.heading?`<div class="ve-group-head"><h3>${e(g.heading)}</h3>${g.price?`<a href="#prices">${fill(g.price)} <span aria-hidden="true">↓</span></a>`:`<p>${e(g.aside)}</p>`}</div>`:''}
         <ul class="ve-row ve-row--${g.layout}">
           ${g.items.map(i=>card(i)).join('\n          ')}
-        </ul>${g.note?`\n        <p class="ve-note">${e(g.note)}</p>`:''}
+        </ul>${g.note?`\n        <p class="ve-note">${e(g.note)}</p>`:''}${g.credits?credits(g.credits):''}
       </div>`;
   const c=data.photo;
   const work=`

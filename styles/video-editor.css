@@ -128,6 +128,12 @@ html{scroll-behavior:smooth;scroll-padding-top:4.25rem}
 .ve-kind b::after{content:'\00a0\00a0·\00a0'}
 .ve-about{max-width:34rem;margin-top:.4rem;color:var(--soft);font-size:1rem;line-height:1.5}
 .ve-group>.ve-note{margin-top:1.25rem}
+.ve-credits{max-width:46rem;margin-top:.9rem;color:var(--soft);font-size:.9rem;line-height:1.6}
+.ve-credits summary{width:fit-content;padding:.5rem 0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+.ve-credits summary:hover{color:var(--night)}
+.ve-credits ul{margin-top:.4rem;padding:0;list-style:none}
+.ve-credits li+li{margin-top:.5rem}
+.ve-credits a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.2em}
 .ve-more{margin-top:3rem}
 .ve-more summary{display:flex;width:fit-content;min-height:3.25rem;align-items:center;padding:.6rem 1.5rem;border:1px solid var(--night);border-radius:999px;font-weight:500;list-style:none;cursor:pointer;transition:background-color .2s,color .2s}
 .ve-more summary::-webkit-details-marker{display:none}

@@ -93,7 +93,8 @@
       current = { frame: frame, video: video, button: button, need: item.dataset.need };
       video.poster = button.querySelector('img').currentSrc;
       video.controls = true;
-      if (video.textTracks.length) video.textTracks[0].mode = 'showing';
+      // Subtitles translate, so they start by themselves. Captions in the film's own language wait for the CC button.
+      if (video.textTracks.length && video.textTracks[0].kind === 'subtitles') video.textTracks[0].mode = 'showing';
       var stage = viewer.querySelector('.ve-viewer-stage');
       stage.className = 've-viewer-stage ' + (item.classList.contains('ve-item--tall') ? 'is-tall' : 'is-wide');
       stage.appendChild(video);
