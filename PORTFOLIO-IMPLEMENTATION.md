@@ -40,6 +40,15 @@ The homepage now demonstrates the work instead of describing it. The sequence is
 - The homepage links to `#home-films` and `#more-films`; keep both ids.
 - `content/services.json` keeps only this service's card text and date (`"page"` names the generator).
 
+## The blog
+
+`scripts/build-blog.mjs` writes `blog/` from `content/blog.json` and one text file per article in `content/blog/`. Newest articles go first in the JSON. `content/blog/PLAYBOOK.md` says how articles are researched, written and checked; `content/blog/TOPICS.md` is the plan. The site-wide footer and the homepage "From the notebook" links are typed by hand in `site-footer.mjs` and `build-portfolio.mjs`.
+
+- **Prices** in an article are written `{{price:short}}` and filled in from `content/video-editing.json`, so rebuild the blog after a price change.
+- **Structured data** is built from the entry; the six articles from April 2026 carry their own `schema`. Questions marked `faq-q` and `faq-a` become FAQ data by themselves.
+- **Share images**: `node scripts/build-blog-cards.mjs` makes the missing ones in `images/blog/` (needs Chrome).
+- **Check** before publishing: `node scripts/check-blog.mjs <slug>`.
+
 ## Source files and regeneration
 
 `content/portfolio.json` remains the source for categories, projects, galleries and films. A project marked `"homepage": false` appears on its category page but not in the homepage rail. `content/case-studies.json` supplies each website scene's role and build line. Only use verified assets and project claims when extending either.

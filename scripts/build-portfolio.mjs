@@ -344,7 +344,7 @@ const main=`<main id="main-content" tabindex="-1">
     <div class="past-work"><p class="eyebrow">Selected past brand work</p><ul data-brand-marquee>${brands.map(brand=>`<li>${e(brand)}</li>`).join('')}</ul></div>
   </div></section>
 
-  <aside class="notes-section" id="blog" aria-labelledby="notes-title"><div class="container notes-layout"><div><p class="eyebrow">From the notebook</p><h2 id="notes-title">A little of the thinking.</h2></div><div>${link('blog/social-media-design-process-explained.html','Inside my social design process')}${link('blog/amazon-listing-design-guide-increase-conversions.html','What makes a useful product listing?')}${link('blog/social-media-packages-smm-agency.html','Planning a social media scope')}${link('blog/','All articles','class="text-link"')}</div></div></aside>
+  <aside class="notes-section" id="blog" aria-labelledby="notes-title"><div class="container notes-layout"><div><p class="eyebrow">From the notebook</p><h2 id="notes-title">A little of the thinking.</h2></div><div>${link('blog/video-editing-cost.html','What video editing costs')}${link('blog/video-ad-length.html','How long a video ad should be')}${link('blog/motion-graphics-vs-animation.html','Motion graphics or animation?')}${link('blog/','All articles','class="text-link"')}</div></div></aside>
 
   <section class="section contact-section" id="contact" aria-labelledby="contact-title">
     <div class="container contact-move"><figure class="contact-move-portrait"><img src="images/hero/portrait-chess.webp" alt="Himanshu Narwaria considering his next move at a chessboard" width="720" height="900" loading="lazy" decoding="async"></figure><p class="contact-move-line" aria-hidden="true"><span>Your</span><span><em>move.</em></span></p></div>

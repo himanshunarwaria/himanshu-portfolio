@@ -22,6 +22,10 @@ const collection=new Set(['ads.html','banners.html','websites.html','social-medi
 const serviceRoutes=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/services.json'),'utf8')).map(s=>[s.slug+'.html',s.updated||modified]));
 // The Hindi version of the Video Editing page shares its date.
 serviceRoutes.set('hi/video-editing.html',serviceRoutes.get('video-editing.html'));
+// An article's date in the sitemap is its own "dateModified"; the blog index changes with the newest one.
+const blogDates=new Map(JSON.parse(fs.readFileSync(path.join(root,'content/blog.json'),'utf8')).articles.map(a=>['blog/'+a.slug+'.html',a.dateModified]));
+blogDates.set('blog/index.html',[...blogDates.values()].sort().pop());
+const latest=(...dates)=>dates.filter(Boolean).sort().pop();
 const indexable=[];let changed=0;
 for(const file of walk(root)){
   const route=path.relative(root,file).split(path.sep).join('/');
@@ -82,7 +86,7 @@ for(const file of walk(root)){
       html=html.replace('</head>',`<link rel="stylesheet" href="${prefix}styles/seo-links.css">\n</head>`);
       html=html.replace(/<footer\b/,`<aside class="related-service-note" aria-label="Related services"><p>${e(context.text)}</p><div>${context.links.map(([label,href])=>`<a href="${href}">${e(label)} <span aria-hidden="true">↗</span></a>`).join('')}</div></aside>\n<footer`);
     }
-    indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'?modified:serviceRoutes.get(route)||oldMap.get(pathname)});
+    indexable.push({url:origin+pathname,lastmod:route==='index.html'||route==='about.html'||route==='services.html'?modified:serviceRoutes.get(route)||latest(oldMap.get(pathname),blogDates.get(route))});
   }
   html=withFonts(withAnalytics(html),route);
   html=withMotion(html,route);

@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "slug": "video-editing-cost",
+      "title": "How Much Does Video Editing Cost? Rates for 2026–27",
+      "pageTitle": "How Much Does Video Editing Cost? 2026–27 Rates",
+      "category": "Video Editing",
+      "description": "Freelance video editing rates per hour, per finished minute and per video, with every source linked, a free calculator and one editor’s full price list.",
+      "excerpt": "What freelance editors charge per hour, per minute and per video, where each number comes from, and how to work out a budget for your own video.",
+      "keywords": "video editing cost, video editor rates, how much does video editing cost, video editing cost per minute, freelance video editor rates, YouTube video editing price",
+      "ogTitle": "How Much Does Video Editing Cost? Rates for 2026–27",
+      "ogImage": "https://www.himanshunarwaria.in/images/blog/video-editing-cost.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "articleSection": "Video Editing",
+      "contextual": {
+        "href": "../video-editing.html#prices",
+        "label": "See my video editing prices"
+      },
+      "related": [
+        {
+          "href": "video-ad-length.html"
+        },
+        {
+          "href": "motion-graphics-vs-animation.html"
+        }
+      ],
+      "scripts": [
+        "blog-cost.js"
+      ]
+    },
+    {
+      "slug": "video-ad-length",
+      "title": "How Long Should a Video Ad Be? Official Limits for 7 Platforms",
+      "pageTitle": "How Long Should a Video Ad Be? Limits for 7 Platforms",
+      "category": "Video Ads",
+      "description": "The best video ad length for Meta, YouTube, TikTok, LinkedIn, Snapchat, Pinterest and Amazon, taken from each platform’s own ad pages in December 2026.",
+      "excerpt": "Fifteen seconds is the safest choice. Here is what each platform’s own ad pages allow and recommend, and how to get several lengths out of one film.",
+      "keywords": "video ad length, how long should a video ad be, YouTube ad length, Instagram ad length, TikTok ad length, LinkedIn video ad length",
+      "ogTitle": "How Long Should a Video Ad Be? Official Limits for 7 Platforms",
+      "ogImage": "https://www.himanshunarwaria.in/images/blog/video-ad-length.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "articleSection": "Video Ads",
+      "contextual": {
+        "href": "../video-editing.html#ads",
+        "label": "Watch my ads and product films"
+      },
+      "related": [
+        {
+          "href": "video-editing-cost.html"
+        },
+        {
+          "href": "motion-graphics-vs-animation.html"
+        },
+        {
+          "href": "amazon-listing-design-guide-increase-conversions.html"
+        }
+      ]
+    },
+    {
+      "slug": "motion-graphics-vs-animation",
+      "title": "Motion Graphics vs Animation vs Video Editing: Which Do You Need?",
+      "pageTitle": "Motion Graphics vs Animation vs Video Editing Explained",
+      "category": "Motion Graphics",
+      "description": "Motion graphics, animation and video editing overlap, but you hire for them differently. Plain definitions, three short films, prices and four questions.",
+      "excerpt": "Three words people mix up, explained with three short films, so you can ask for the right thing and compare prices fairly.",
+      "keywords": "motion graphics vs animation, motion graphics vs video editing, what is motion graphics, motion graphics vs motion design, motion graphics vs vfx, motion graphics cost",
+      "ogTitle": "Motion Graphics vs Animation vs Video Editing: Which Do You Need?",
+      "ogImage": "https://www.himanshunarwaria.in/images/blog/motion-graphics-vs-animation.png",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "articleSection": "Motion Graphics",
+      "contextual": {
+        "href": "../video-editing.html#work",
+        "label": "Watch my motion graphics and animation"
+      },
+      "related": [
+        {
+          "href": "video-editing-cost.html"
+        },
+        {
+          "href": "video-ad-length.html"
+        }
+      ]
+    },
+    {
       "slug": "amazon-listing-design-guide-increase-conversions",
       "title": "The Complete Amazon Listing Design Guide to Increase Conversions",
       "pageTitle": "The Complete Amazon Listing Design Guide to Increase Conversions — Himanshu Narwaria",

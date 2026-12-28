@@ -16,6 +16,14 @@ const json=value=>JSON.stringify(value,null,2).replace(/</g,'\\u003c');
 const strip=s=>s.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
 const arrow='<span aria-hidden="true">↗</span>';
 const blogUrl=origin+'/blog/';
+// Articles never carry a price as typed text: {{price:short}} becomes the figure in
+// content/video-editing.json, so an article cannot disagree with the Video Editing page.
+const videoPrices=JSON.parse(fs.readFileSync(path.join(root,'content/video-editing.json'),'utf8')).prices.en;
+const withPrices=(text,where)=>text.replace(/\{\{price:(\w+)\}\}/g,(all,key)=>{
+  if(typeof videoPrices[key]!=='number')throw Error(`Unknown price "${key}" in ${where}`);
+  return '$'+videoPrices[key].toLocaleString('en-US');
+});
+const plain=s=>strip(s).replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&');
 const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const readable=iso=>{const [y,m,d]=iso.split('-').map(Number);return `${d} ${months[m-1]} ${y}`;};
 const compact=iso=>{const [y,m,d]=iso.split('-').map(Number);return `${d} ${months[m-1].slice(0,3)} ${y}`;};
@@ -86,11 +94,29 @@ function tableOfContents(body){
     .map(([,id,label])=>({id,label:strip(label)}));
 }
 
-function article(entry,index){
+// Older articles carry a hand-written "schema" in blog.json. Without one it is built here.
+const author={'@type':'Person','@id':person['@id'],name:person.name,url:person.url};
+const buildSchema=(entry,canonical,words)=>({
+  '@context':'https://schema.org','@type':'BlogPosting',
+  headline:entry.title,description:entry.description,inLanguage:'en',
+  author,publisher:author,url:canonical,
+  datePublished:entry.datePublished,dateModified:entry.dateModified,
+  mainEntityOfPage:{'@type':'WebPage','@id':canonical},
+  keywords:entry.keywords.split(',').map(k=>k.trim()),
+  articleSection:entry.articleSection,wordCount:words,image:entry.ogImage
+});
+// Questions marked up as <h3 class="faq-q"> + <div class="faq-a">, taken from the visible text.
+const faqSchema=body=>{
+  const items=[...body.matchAll(/<h3 class="faq-q">([\s\S]*?)<\/h3>\s*<div class="faq-a">([\s\S]*?)<\/div>/g)];
+  return items.length?{'@type':'FAQPage',mainEntity:items.map(([,q,a])=>({'@type':'Question',name:plain(q),acceptedAnswer:{'@type':'Answer',text:plain(a)}}))}:null;
+};
+
+function article(entry){
   const prefix='../';
   const file='blog/'+entry.slug+'.html';
   const canonical=origin+'/'+file;
-  let body=fs.readFileSync(path.join(root,'content/blog',entry.slug+'.html'),'utf8').trim();
+  let body=fs.readFileSync(path.join(root,'content/blog',entry.slug+'.html'),'utf8').replace(/\r\n/g,'\n').trim();
+  body=withPrices(body,entry.slug);
   // Wide tables scroll inside their own container instead of pushing the page sideways.
   body=body.replace(/<table[\s\S]*?<\/table>/g,table=>`<div class="article-table-scroll" tabindex="0" role="region" aria-label="Comparison table">\n  ${table}\n</div>`);
 
@@ -140,8 +166,8 @@ ${body.split('\n').map(line=>line?'            '+line:line).join('\n')}
 
         <div class="article-end">
           <p class="article-context">Working on something similar? <a href="${e(entry.contextual.href)}">${entry.contextual.label} ${arrow}</a></p>
-          <section class="article-related" aria-labelledby="related-heading-${index}">
-            <h2 id="related-heading-${index}">Read next</h2>
+          <section class="article-related" aria-labelledby="related-heading">
+            <h2 id="related-heading">Read next</h2>
             <ul>${related.map(item=>`<li><a href="${e(item.href)}"><span class="related-title">${e(item.title)}</span><span class="related-mark" aria-hidden="true">↗</span></a></li>`).join('')}</ul>
           </section>
           <a class="article-all" href="${prefix}blog/">All articles ${arrow}</a>
@@ -167,13 +193,13 @@ ${serviceNote}`;
     twitterDescription:entry.twitterDescription,
     twitterImage:entry.twitterImage,
     prefix,
-    graph:entry.schema,
-    extraLd:json({'@context':'https://schema.org',...breadcrumb})
+    graph:entry.schema||buildSchema(entry,canonical,words),
+    extraLd:json({'@context':'https://schema.org',...(faqSchema(body)?{'@graph':[breadcrumb,faqSchema(body)]}:breadcrumb)})
   });
 
   fs.writeFileSync(path.join(root,file),shell({
     headHtml,content,prefix,
-    scripts:`  <script src="${prefix}scripts/blog.js" defer></script>\n  <script src="${prefix}protect.js"></script>\n`
+    scripts:`${(entry.scripts||[]).map(name=>`  <script src="${prefix}scripts/${name}" defer></script>\n`).join('')}  <script src="${prefix}scripts/blog.js" defer></script>\n  <script src="${prefix}protect.js"></script>\n`
   }));
   return {slug:entry.slug,words,minutes,sections:toc.length,related:related.length};
 }
@@ -181,8 +207,8 @@ ${serviceNote}`;
 const stats=articles.map(article);
 
 // ---- Index ----
-const indexTitle='Notes & Insights — Design, Social Media & Amazon Listings | Himanshu Narwaria';
-const indexDescription='Practical writing on social media design, Amazon listing design, and freelance design practice by Himanshu Narwaria, designer and developer in Agra, India.';
+const indexTitle='Notes on Video Editing, Ads and Design | Himanshu Narwaria';
+const indexDescription='Practical guides to video editing, video ads, motion graphics, social media and Amazon listings, by Himanshu Narwaria, a freelance editor and designer.';
 const cards=articles.map((entry,i)=>{
   const {minutes}=stats[i];
   return `        <article class="blog-card">
@@ -197,7 +223,7 @@ const indexGraph={'@context':'https://schema.org','@graph':[person,website,
   {'@type':'Blog','@id':blogUrl+'#blog',url:blogUrl,name:'Notes & insights',description:indexDescription,inLanguage:'en',publisher:{'@id':person['@id']},
     // image and mainEntityOfPage are spelled out so refresh-search-assets.mjs leaves these alone
     // (its normaliser would otherwise point every nested post at the index URL).
-    blogPost:articles.map(a=>({'@type':'BlogPosting','@id':origin+'/blog/'+a.slug+'.html','headline':a.schema.headline,url:origin+'/blog/'+a.slug+'.html',datePublished:a.datePublished,dateModified:a.dateModified,author:{'@id':person['@id']},image:a.ogImage,mainEntityOfPage:{'@type':'WebPage','@id':origin+'/blog/'+a.slug+'.html'}}))},
+    blogPost:articles.map(a=>({'@type':'BlogPosting','@id':origin+'/blog/'+a.slug+'.html','headline':a.schema?a.schema.headline:a.title,url:origin+'/blog/'+a.slug+'.html',datePublished:a.datePublished,dateModified:a.dateModified,author:{'@id':person['@id']},image:a.ogImage,mainEntityOfPage:{'@type':'WebPage','@id':origin+'/blog/'+a.slug+'.html'}}))},
   {'@type':'CollectionPage','@id':blogUrl+'#webpage',url:blogUrl,name:indexTitle,description:indexDescription,inLanguage:'en',isPartOf:{'@id':website['@id']},about:{'@id':person['@id']},mainEntity:{'@id':blogUrl+'#blog'}},
   {'@type':'BreadcrumbList',itemListElement:[['Home','/'],['Blog','/blog/']].map(([name,url],position)=>({'@type':'ListItem',position:position+1,name,item:origin+url}))}
 ]};
@@ -211,7 +237,7 @@ const indexContent=`  ${header('../','blog')}
     <div class="blog-index-head">
       <p class="blog-eyebrow">The notebook</p>
       <h1>Notes &amp; insights.</h1>
-      <p>Practical writing on the work itself — social media design, Amazon listings, and the business of running a design practice.</p>
+      <p>Practical writing on the work itself: video editing, ads, motion graphics, social media, Amazon listings, and what they cost.</p>
       <p class="blog-count">${String(articles.length).padStart(2,'0')} published articles</p>
     </div>
     <div class="blog-grid">
@@ -220,7 +246,7 @@ ${cards}
   </main>`;
 
 fs.writeFileSync(path.join(root,'blog/index.html'),shell({
-  headHtml:head({title:indexTitle,description:indexDescription,keywords:'design blog, social media design, amazon listing design, freelance design, Himanshu Narwaria',
+  headHtml:head({title:indexTitle,description:indexDescription,keywords:'video editing blog, video ads, motion graphics, social media design, amazon listing design, Himanshu Narwaria',
     canonical:blogUrl,ogTitle:'Notes & insights',ogDescription:indexDescription,ogImage:origin+'/'+shareImage,ogType:'website',prefix:'../',graph:indexGraph}),
   content:indexContent,prefix:'../'
 }));

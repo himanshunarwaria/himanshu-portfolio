@@ -286,3 +286,51 @@
   .blog-article-shell{display:block}
   .article-body{max-width:none}
 }
+
+/* ---------- Article extras: short answer, figures, range chart, cost calculator ---------- */
+.article-body .short-answer{padding:1.35rem 1.5rem;border:1px solid var(--ink);border-radius:.4rem}
+.article-body .short-answer p{font-size:1.02rem;line-height:1.7}
+.article-body .short-answer p+p{margin-top:.75rem}
+.article-body .short-answer-label{font-weight:600}
+.article-body .source-note{font-size:.875rem;line-height:1.65;color:var(--ink-soft)}
+.article-body h3.faq-q{margin-top:0;font-size:1.05rem}
+.article-body .faq-item:first-of-type{border-top:1px solid var(--line)}
+
+.article-body figure{margin-top:2rem}
+.article-body figure video{display:block;width:100%;height:auto;border-radius:.4rem;background:var(--ink)}
+.article-body figure figcaption{margin-top:.75rem;font-size:.875rem;line-height:1.6;color:var(--ink-soft)}
+
+/* Bars are placed on a 0 to 60 second scale by --from and --to; the dashed line marks 15 seconds. */
+.range-chart{--max:60}
+.range-chart-title{font-weight:600;line-height:1.4}
+.article-body .range-chart-plot{margin-top:1.25rem;padding-left:0;list-style:none}
+.article-body .range-chart-plot li{display:grid;grid-template-columns:11.5rem minmax(0,1fr);align-items:center;gap:0 1rem;margin-top:0;min-height:2.6rem}
+.range-chart-name{font-size:.875rem;line-height:1.3}
+.range-chart-track{position:relative;height:2.6rem;border-left:1px solid var(--rule)}
+.range-chart-track::after{content:'';position:absolute;top:0;bottom:0;left:calc(15 / var(--max) * 100%);border-left:1px dashed var(--ink-faint)}
+.range-chart-bar{position:absolute;top:50%;left:calc(var(--from) / var(--max) * 100%);width:calc((var(--to) - var(--from)) / var(--max) * 100%);min-width:4px;height:.75rem;margin-top:-.375rem;border-radius:4px;background:var(--ink)}
+.range-chart-value{position:absolute;z-index:1;top:50%;left:calc(var(--to) / var(--max) * 100% + .5rem);transform:translateY(-50%);padding-inline:.2rem;background:var(--paper);font-size:.8rem;line-height:1.3;white-space:nowrap}
+.range-chart-axis{display:grid;grid-template-columns:11.5rem minmax(0,1fr);gap:0 1rem;margin-top:.35rem;font-size:.78rem;line-height:1.3;color:var(--ink-soft)}
+.range-chart-axis span{grid-column:2;position:relative;display:block;height:1.2rem}
+.range-chart-axis b{position:absolute;left:calc(var(--at) / var(--max) * 100%);transform:translateX(-50%);font-weight:400;white-space:nowrap}
+.range-chart-axis b:first-child{transform:none}
+.range-chart-axis b:last-child{transform:translateX(-100%)}
+.range-chart-axis b.is-mark{color:var(--ink);font-weight:600}
+
+.cost-calc{margin-top:2rem;padding:1.5rem;border:1px solid var(--rule);border-radius:.4rem;background:var(--surface)}
+.cost-calc-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.25rem}
+.cost-calc label{display:block;font-size:.9rem;font-weight:500}
+.cost-calc select,.cost-calc input{display:block;width:100%;min-height:2.9rem;margin-top:.4rem;padding:.5rem .75rem;border:1px solid var(--ink-soft);border-radius:.35rem;background:var(--paper);color:var(--ink);font:inherit;font-size:1rem}
+.cost-calc select:focus-visible,.cost-calc input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cost-calc output{display:block;margin-top:1.35rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+.cost-calc-total{display:block;font-family:var(--display);font-size:clamp(1.6rem,1.2rem + 1.6vw,2.2rem);line-height:1.2}
+.cost-calc-detail{display:block;margin-top:.4rem;font-size:.9rem;color:var(--ink-soft)}
+
+@media (max-width:40rem){
+  .article-body .range-chart-plot li{grid-template-columns:minmax(0,1fr);gap:0;padding-top:.7rem}
+  .range-chart-track{height:1.7rem}
+  .range-chart-axis{grid-template-columns:minmax(0,1fr)}
+  .range-chart-axis span{grid-column:1}
+  .cost-calc{padding:1.15rem}
+  .cost-calc-fields{grid-template-columns:minmax(0,1fr)}
+}
