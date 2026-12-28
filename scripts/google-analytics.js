@@ -1,8 +1,9 @@
 /* Google Analytics, on the live site only.
    ID comes from Google Analytics: Admin > Data streams > the website > Measurement ID.
-   While it is empty nothing loads and nothing is sent. */
+   The Tag Manager container GTM-WXQ35PG5 is the same Google tag; load one of them, never both.
+   Without an ID nothing loads and nothing is sent. */
 (function () {
-  var ID = '';
+  var ID = 'G-39VC1PSZNK';
   if (!/^G-[A-Z0-9]{6,}$/.test(ID) || location.hostname !== 'www.himanshunarwaria.in') return;
   // The visitor's browser asks sites not to share their data.
   if (navigator.globalPrivacyControl) return;
